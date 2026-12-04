@@ -7993,5 +7993,973 @@
     "https://www.businesstoday.in/technology/news/story/upi-ends-2025-on-a-high-with-record-monthly-and-annual-transactions-with-plans-for-future-initiatives-509218-2026-01-02"
    ]
   ]
+ },
+ {
+  "id": "asian-paints-q2-fy27-price-led-growth-margin-squeeze",
+  "added": "2026-12-04",
+  "title": "Asian Paints Q2 FY27: sales up 16.9% on price, but gross margin falls 349 bps and PBDIT margin drops to 15.6%",
+  "publisher": "Asian Paints Ltd (quarterly results and investor presentation)",
+  "published": "Oct 2026",
+  "sector": "Consumer",
+  "kicker": "Growth turned price-led: value grew 14.5% on 6.4% volume, yet raw-material inflation outran the price hikes and margins compressed.",
+  "read_mins": 10,
+  "url": "https://www.indianchemicalnews.com/general/asian-paints-posts-q2-fy27-pat-at-rs-1068-cr-32475",
+  "numbers": [
+   [
+    "₹9,954 cr",
+    "Consolidated net sales (+16.9%)"
+   ],
+   [
+    "15.6%",
+    "PBDIT margin (-202 bps)"
+   ],
+   [
+    "6.4% / 14.5%",
+    "Decorative volume / value growth"
+   ],
+   [
+    "₹1,068 cr",
+    "Net profit (+7.5%)"
+   ]
+  ],
+  "summary": [
+   "Consolidated net sales rose 16.9% to ₹9,953.9 crore. PBDIT rose only 3.6% to ₹1,557.1 crore, so the margin fell 202 bps to 15.6%.",
+   "Domestic decorative volume grew 6.4% and value 14.5%. The value-volume gap flipped from negative a year ago to +8.1 points, a sign of price-led growth.",
+   "Gross margin fell 349 bps to 39.6%. Raw-material inflation was about 25% in Q1 and 3% in Q2, against price increases of about 7% and 5%.",
+   "Industrial coatings grew 31.8% and international 29.5%, but international PBT fell 31% to ₹52.7 crore. Inventory rose 26% from March and H1 operating cash flow fell about 45%."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Asian Paints reported Q2 FY27 (July to September 2026) on 31 October 2026. Consolidated net sales grew 16.9% to ₹9,953.9 crore. Net profit rose 7.5% to ₹1,067.6 crore. Management called Q2 a seasonally softer quarter.",
+     "The growth mix changed sharply. A year ago, decorative volume grew 10.9% but value only 6.0%, because of downtrading and price cuts. In Q2 FY27, volume grew 6.4% and value 14.5%. Price hikes, not mix or volume, now drive the top line.",
+     "Costs moved faster than prices. Cost of materials consumed rose about 35% to ₹5,084.3 crore. Gross margin fell 349 bps to 39.6%. Management announced another round of staggered price increases, including about 3.5% in November."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Revenue grows in double digits everywhere. Profit growth lags in almost every segment, which shows input-cost pressure across the group."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "Q2 FY26",
+      "Q2 FY27",
+      "Change"
+     ],
+     "rows": [
+      [
+       "Consolidated net sales (₹ cr)",
+       "8,513.7",
+       "9,953.9",
+       "+16.9%"
+      ],
+      [
+       "PBDIT (₹ cr)",
+       "1,503.4",
+       "1,557.1",
+       "+3.6%"
+      ],
+      [
+       "PBDIT margin",
+       "17.7%",
+       "15.6%",
+       "-202 bps"
+      ],
+      [
+       "Gross margin",
+       "~43.1%",
+       "39.6%",
+       "-349 bps"
+      ],
+      [
+       "Standalone PBDIT margin",
+       "18.5%",
+       "17.1%",
+       "-140 bps"
+      ],
+      [
+       "Net profit (₹ cr)",
+       "993.6",
+       "1,067.6",
+       "+7.5%"
+      ],
+      [
+       "International sales (₹ cr)",
+       "~846",
+       "1,095.6",
+       "+29.5%"
+      ],
+      [
+       "International PBT (₹ cr)",
+       "~76",
+       "52.7",
+       "-31%"
+      ]
+     ],
+     "note": "Source: Asian Paints Q2 FY27 results (31 Oct 2026) via INDmoney, Indian Television and Indian Chemical News. Prior-year international figures back-calculated from reported growth."
+    }
+   },
+   {
+    "h": "Decorative volume growth is decelerating",
+    "p": [
+     "Volume growth peaked at 12.4% in Q4 FY26 and has slowed for two quarters. The Q2 FY27 figure is the lowest in five quarters."
+    ],
+    "line": {
+     "title": "Domestic decorative volume growth, YoY",
+     "unit": "%",
+     "points": [
+      [
+       "Q2 FY26",
+       10.9
+      ],
+      [
+       "Q3 FY26",
+       7.9
+      ],
+      [
+       "Q4 FY26",
+       12.4
+      ],
+      [
+       "Q1 FY27",
+       9.0
+      ],
+      [
+       "Q2 FY27",
+       6.4
+      ]
+     ],
+     "note": "Source: Asian Paints quarterly results via Multibagg (investor presentation), Kotak Neo (Q3 FY26) and INDmoney (Q4 FY26)."
+    }
+   },
+   {
+    "h": "Where the growth came from",
+    "bars": {
+     "title": "Q2 FY27 YoY sales growth by business",
+     "unit": "%",
+     "items": [
+      [
+       "PPG Asian Paints (industrial JV)",
+       33.7
+      ],
+      [
+       "Industrial coatings (value)",
+       31.8
+      ],
+      [
+       "International",
+       29.5
+      ],
+      [
+       "Asian Paints PPG (industrial JV)",
+       28.0
+      ],
+      [
+       "Bath fittings",
+       18.5
+      ],
+      [
+       "Decorative (value)",
+       14.5
+      ],
+      [
+       "Kitchen",
+       13.0
+      ],
+      [
+       "White Teak",
+       -11.8
+      ]
+     ],
+     "note": "Source: Asian Paints Q2 FY27 results via Indian Television and Indian Chemical News."
+    }
+   },
+   {
+    "h": "Revenue mix by entity",
+    "share": {
+     "title": "Q2 FY27 consolidated net sales by entity",
+     "unit": "%",
+     "items": [
+      [
+       "Standalone (India, mostly decorative)",
+       84.6
+      ],
+      [
+       "International subsidiaries",
+       11.0
+      ],
+      [
+       "Other subsidiaries and adjustments",
+       4.4
+      ]
+     ],
+     "note": "Source: Standalone ₹8,423.6 cr and international ₹1,095.6 cr of consolidated ₹9,953.9 cr. Residual is our calculation."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: contribution margin and pricing power",
+    "p": [
+     "In paints, materials and traded goods (titanium dioxide, monomers, crude derivatives) were about 62% of Q2 sales (₹6,196 crore of ₹9,954 crore). So gross margin is the key variable. When input costs jump, the leader passes them through with a lag. Q1 FY27 inflation of about 25% against a 7% price hike shows the lag. In Q2, price hikes (about 5%) caught up with inflation (about 3%), but the cumulative gap stayed open.",
+     "Operating leverage partly offset the gross margin hit. Employee cost fell from 8.1% to 7.8% of sales and other expenses from 17.6% to 16.4%. That is fixed-cost absorption from 16.9% revenue growth. It recovered about 145 bps of the 349 bps gross-margin loss."
+    ],
+    "list": [
+     "Value-volume gap of +8.1 points means price/mix is now the main growth lever.",
+     "Price elasticity is the risk: volume slowed from 9.0% to 6.4% as prices rose.",
+     "Competitive intensity (new capacity-led entrants) caps how fast prices can rise.",
+     "Fixed-cost leverage cushions margins only while revenue grows in double digits.",
+     "Management guides a full-year PBDIT margin of 18-20%, so H2 needs a sharp recovery."
+    ]
+   },
+   {
+    "h": "How the PBDIT margin moved",
+    "p": [
+     "Gross margin explains all of the decline. Opex leverage gave back about 1.45 points."
+    ],
+    "bridge": {
+     "title": "Consolidated PBDIT margin, Q2 FY26 to Q2 FY27",
+     "unit": "%",
+     "start": 17.7,
+     "start_label": "Q2 FY26 margin",
+     "end_label": "Q2 FY27 margin",
+     "items": [
+      [
+       "Gross margin compression",
+       -3.49
+      ],
+      [
+       "Employee cost leverage",
+       0.27
+      ],
+      [
+       "Other expenses leverage",
+       1.18
+      ],
+      [
+       "Rounding and other items",
+       -0.06
+      ]
+     ],
+     "note": "Illustrative decomposition from reported cost lines as a share of net sales (employee ₹686.2→₹775.6 cr; other expenses ₹1,495.3→₹1,630.5 cr). Gross margin change as reported."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "PBDIT grew 3.6% on 16.9% sales growth, so incremental PBDIT margin was only about 3.7% (₹53.7 crore on ₹1,440 crore of extra sales). This is negative operating leverage at the gross-profit line. Net profit grew faster (7.5%) because other income rose 24.7% to ₹247.8 crore. That is treasury income, not core earnings.",
+     "Working capital deteriorated. Inventory rose to ₹7,262.8 crore, about 26% above March, partly festive stock and partly higher-cost raw material. In H1, inventory absorbed ₹1,519.1 crore of cash against a ₹708.4 crore release a year earlier. Operating cash flow fell about 45% to ₹1,899.8 crore. Cash conversion (OCF/PAT) for H1 fell to roughly 0.7x from about 1.7x.",
+     "Capital allocation continues. The Dahej VAE emulsion plant (1.5 lakh tonnes a year) was commissioned on 17 September 2026, which backward-integrates a key input. H1 capex on PP&E was ₹604.8 crore. Cash and liquid investments of about ₹5,500-5,800 crore against borrowings of about ₹2,900 crore leave the balance sheet net cash."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Value growth of 14.5% is mostly price. If input costs ease, price cuts could reverse it fast, as in FY26.",
+     "Net profit growth relies on other income; core PBDIT grew only 3.6%.",
+     "The inventory build may hide high-cost stock that will flow through H2 margins.",
+     "Growth by entity uses different bases (sales, value, PBT); the revenue mix residual is our calculation."
+    ]
+   }
+  ],
+  "so_what": [
+   "Paint demand is now price-led; watch volume elasticity in H2.",
+   "Margin recovery to the 18-20% guide depends on further price hikes landing.",
+   "Backward integration (VAE) is a structural gross-margin lever.",
+   "Cash conversion is the hidden weak spot this half."
+  ],
+  "case_angle": "If you were advising the CEO on a 3.5% price hike in a slowing-volume market with aggressive new entrants, which SKUs and regions would you price first, and how would you protect share?",
+  "glossary": [
+   [
+    "PBDIT",
+    "Profit before depreciation, interest and tax, excluding other income; Asian Paints' operating-profit metric."
+   ],
+   [
+    "Value-volume gap",
+    "Value growth minus volume growth; positive means price or mix is rising."
+   ],
+   [
+    "Gross margin",
+    "Net sales minus material costs, as a percentage of net sales."
+   ],
+   [
+    "Operating leverage",
+    "Faster profit growth than revenue growth because fixed costs are spread over more sales."
+   ],
+   [
+    "VAE",
+    "Vinyl acetate ethylene emulsion, a binder used in paints."
+   ],
+   [
+    "Constant currency",
+    "Growth restated at prior-period exchange rates."
+   ],
+   [
+    "Cash conversion",
+    "Operating cash flow divided by net profit."
+   ],
+   [
+    "Staggered price increase",
+    "Price hikes applied in steps across products and months."
+   ]
+  ],
+  "sources": [
+   [
+    "Asian Paints Q2 FY27 results analysis - INDmoney",
+    "https://www.indmoney.com/blog/stocks/asian-paints-q2-results-analysis"
+   ],
+   [
+    "Asian Paints posts Q2 FY27 PAT at Rs 1,068 cr - Indian Chemical News",
+    "https://www.indianchemicalnews.com/general/asian-paints-posts-q2-fy27-pat-at-rs-1068-cr-32475"
+   ],
+   [
+    "Asian Paints posts 16.9% revenue growth - Indian Television",
+    "https://indiantelevision.com/mam/asian-paints-posts-16-9-per-cent-revenue-growth-as-price-hikes-cushion-margin-pressure/"
+   ],
+   [
+    "Asian Paints decorative value growth (investor presentation) - Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/asian-paints-decorative-value-growth-ppt-cmwxo9hpt00042mo17yat0b7q"
+   ]
+  ]
+ },
+ {
+  "id": "tata-power-q2-fy27-record-pat-curtailment",
+  "added": "2026-12-04",
+  "title": "Tata Power Q2 FY27: record ₹1,652 cr PAT and revenue up 26%, but EBITDA margin falls to 21% and curtailment hits 11%",
+  "publisher": "Tata Power Company Ltd (media release and analyst call)",
+  "published": "Nov 2026",
+  "sector": "Energy",
+  "kicker": "The utility is becoming a renewables platform, but grid curtailment, a loss-making EPC arm and 3.4x leverage limit the earnings quality.",
+  "read_mins": 10,
+  "url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-delivers-highest-ever-quarterly-profit-driven-by-broad-based-growth-across-businesses",
+  "numbers": [
+   [
+    "₹1,652 cr",
+    "Record quarterly PAT (+33%)"
+   ],
+   [
+    "₹19,886 cr",
+    "Revenue (+26%)"
+   ],
+   [
+    "₹4,245 cr",
+    "EBITDA (+5%)"
+   ],
+   [
+    "3.40x",
+    "Net debt to underlying EBITDA"
+   ]
+  ],
+  "summary": [
+   "Revenue grew 26% to ₹19,886 crore, but EBITDA grew only 5% to ₹4,245 crore. Implied EBITDA margin fell from 25.6% to 21.3%.",
+   "Reported PAT hit a record ₹1,652 crore (+33%). PAT before exceptional items was ₹1,521 crore (+22%), helped by a jump in JV and associate profits.",
+   "Renewable generation EBITDA rose 26% to ₹1,095 crore. Operational solar and wind capacity reached 7.2 GW, but curtailment rose to 11% from 8.8% in Q1.",
+   "Net debt rose to ₹62,681 crore. H1 capex was about ₹10,000 crore against a full-year plan of about ₹25,000 crore."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Tata Power reported Q2 FY27 results in November 2026. Revenue rose 26% to ₹19,886 crore and EBITDA 5% to ₹4,245 crore. Reported PAT rose 33% to a record ₹1,652 crore. The CEO said all businesses contributed.",
+     "The mix shifted. The thermal and hydro cluster's EBITDA jumped from ₹486 crore to ₹790 crore, and Mundra turned positive. Renewable generation EBITDA rose 26%. But solar EPC and rooftop EBITDA fell 48%, as large-project EPC swung to a ₹13 crore loss.",
+     "Growth is capital-heavy. The company spent about ₹10,000 crore in H1, of which about ₹6,000 crore went to renewables. It added 645 MW of utility-scale capacity in H1 and has 4.9 GW under construction and in the pipeline. It approved ₹11,871 crore for the 1,800 MW Shirwata pumped-storage project."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Revenue growth was strong, but low-margin EPC and manufacturing revenue diluted margins. Leverage keeps creeping up."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "Q2 FY26",
+      "Q2 FY27",
+      "Change"
+     ],
+     "rows": [
+      [
+       "Revenue (₹ cr)",
+       "15,769",
+       "19,886",
+       "+26%"
+      ],
+      [
+       "EBITDA (₹ cr)",
+       "4,032",
+       "4,245",
+       "+5%"
+      ],
+      [
+       "Implied EBITDA margin",
+       "25.6%",
+       "21.3%",
+       "-4.3 pts"
+      ],
+      [
+       "Reported PAT (₹ cr)",
+       "1,245",
+       "1,652",
+       "+33%"
+      ],
+      [
+       "Share of JV/associate profit (₹ cr)",
+       "129",
+       "487",
+       "+277%"
+      ],
+      [
+       "Net debt (₹ cr)",
+       "54,001",
+       "62,681",
+       "+16%"
+      ],
+      [
+       "Solar PLF",
+       "18.0%",
+       "19.2%",
+       "+1.2 pts"
+      ],
+      [
+       "Wind PLF",
+       "30.4%",
+       "37.7%",
+       "+7.3 pts"
+      ]
+     ],
+     "note": "Source: Tata Power Q2 FY27 media release (Nov 2026) and Finology analysis of the results."
+    }
+   },
+   {
+    "h": "Five quarters of PAT",
+    "p": [
+     "PAT has risen in four of the last five quarters. Q2 FY27 includes about ₹131 crore of net exceptional gains."
+    ],
+    "line": {
+     "title": "Consolidated reported PAT by quarter",
+     "unit": "₹ cr",
+     "points": [
+      [
+       "Q2 FY26",
+       1245
+      ],
+      [
+       "Q3 FY26",
+       1194
+      ],
+      [
+       "Q4 FY26",
+       1416
+      ],
+      [
+       "Q1 FY27",
+       1401
+      ],
+      [
+       "Q2 FY27",
+       1652
+      ]
+     ],
+     "note": "Source: Tata Power quarterly media releases (Q3 FY26 via The Wire/PTI; Q4 FY26 via Free Press Journal; Q1 FY27 via Finology; Q2 FY27 release)."
+    }
+   },
+   {
+    "h": "Which businesses earn the EBITDA",
+    "bars": {
+     "title": "Q2 FY27 EBITDA by business",
+     "unit": "₹ cr",
+     "items": [
+      [
+       "Renewable generation",
+       1095
+      ],
+      [
+       "Odisha discoms",
+       820
+      ],
+      [
+       "Thermal, coal and hydro cluster",
+       790
+      ],
+      [
+       "TP Solar (cell and module)",
+       512
+      ],
+      [
+       "Rooftop solar",
+       193
+      ],
+      [
+       "Mundra, coal and shipping",
+       174
+      ],
+      [
+       "Large-project EPC",
+       -13
+      ]
+     ],
+     "note": "Source: Tata Power Q2 FY27 results via Finology. Management clusters overlap and should not be summed to the group total."
+    }
+   },
+   {
+    "h": "EBITDA mix by cluster",
+    "share": {
+     "title": "Q2 FY27 cluster EBITDA mix",
+     "unit": "%",
+     "items": [
+      [
+       "Transmission and distribution",
+       41.0
+      ],
+      [
+       "Renewables",
+       40.5
+      ],
+      [
+       "Thermal, coal and hydro",
+       18.5
+      ]
+     ],
+     "note": "Source: Cluster EBITDA ₹1,752 / ₹1,728 / ₹790 cr (Finology). Shares are our calculation on the ₹4,270 cr cluster total, before eliminations."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: a sum-of-the-parts lens",
+    "p": [
+     "Tata Power is several businesses with different economics. Regulated T&D earns a fixed return on equity and is bond-like. Renewable generation earns contracted tariffs over 25 years but carries curtailment and PLF risk. Manufacturing (TP Solar) and EPC are cyclical, working-capital-heavy businesses priced on module spreads. Investors value each on a different multiple.",
+     "Q2 shows why the lens matters. The headline 5% EBITDA growth hides +26% in renewable generation, +19% in Odisha discoms and a collapse in EPC. A sum-of-the-parts view rewards the annuity businesses and discounts the cyclical ones."
+    ],
+    "list": [
+     "Regulated T&D: value on regulated equity and allowed ROE.",
+     "Renewable generation: value on contracted EBITDA, PLF and curtailment.",
+     "TP Solar: value on spread per watt and ALMM protection.",
+     "EPC: value on order book and execution margin, now negative.",
+     "Thermal/Mundra: value as cash cow with tariff-pass-through risk."
+    ]
+   },
+   {
+    "h": "How EBITDA moved year on year",
+    "p": [
+     "Thermal and renewables drove the gain. A swing in corporate and eliminations took most of it back."
+    ],
+    "bridge": {
+     "title": "Group EBITDA, Q2 FY26 to Q2 FY27",
+     "unit": "₹ cr",
+     "start": 4032,
+     "start_label": "Q2 FY26 EBITDA",
+     "end_label": "Q2 FY27 EBITDA",
+     "items": [
+      [
+       "Thermal, coal and hydro cluster",
+       304
+      ],
+      [
+       "Renewables cluster",
+       153
+      ],
+      [
+       "T&D cluster",
+       73
+      ],
+      [
+       "Corporate, eliminations and other",
+       -317
+      ]
+     ],
+     "note": "Source: cluster EBITDA from Finology's analysis of Tata Power results. The last item is the balancing figure between cluster sums and reported group EBITDA."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Margin dilution is a mix effect. Revenue rose ₹4,117 crore but EBITDA only ₹213 crore, an incremental margin of about 5%. Low-margin pass-through revenue (fuel cost in generation, EPC and module sales) grew faster than annuity EBITDA. Operating expenses rose about 30% against 26% revenue growth.",
+     "Leverage is rising with capex. Net debt rose ₹8,680 crore in a year to ₹62,681 crore; net debt to equity is 1.27x and net debt to underlying EBITDA 3.40x (3.34x at FY26-end). Renewables cluster net debt alone is ₹35,608 crore. With about ₹15,000 crore of capex still planned for H2, leverage will rise further unless new capacity starts earning.",
+     "Renewable returns depend on grid access. Curtailment rose to 11% in Q2 from 8.8% in Q1, due to transmission limits in Gujarat and Rajasthan. Each point of curtailment cuts generation revenue roughly in proportion. Management still guides 2.5 GW of additions for the year and about ₹4,500 crore of annual EBITDA from 7.1 GW at normal PLF; it booked ₹2,231 crore in H1."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Record PAT includes about ₹131 crore of exceptional gains and a near-fourfold jump in JV and associate profits.",
+     "The 2.5 GW addition target stands although Q1 and Q2 targets were missed.",
+     "Curtailment and evacuation delays could push the ₹4,500 crore renewable EBITDA run-rate out.",
+     "Cluster EBITDA figures overlap, so the bridge and mix use our arithmetic on management segments."
+    ]
+   }
+  ],
+  "so_what": [
+   "Tata Power's equity story is shifting to renewable annuity EBITDA.",
+   "Grid evacuation, not panel supply, is now the binding constraint for Indian renewables.",
+   "EPC and manufacturing are cyclical drags inside an otherwise utility-like portfolio.",
+   "Leverage near 3.4x limits the room for more capex without equity or asset recycling."
+  ],
+  "case_angle": "Tata Power plans about ₹25,000 crore of capex this year with net debt at 3.4x EBITDA. Would you recommend a stake sale in the renewables arm, a slower build-out or more pumped storage, and why?",
+  "glossary": [
+   [
+    "PLF",
+    "Plant load factor: actual generation as a share of maximum possible generation."
+   ],
+   [
+    "Curtailment",
+    "Renewable output the grid refuses to take, usually because of transmission limits."
+   ],
+   [
+    "AT&C losses",
+    "Aggregate technical and commercial losses: energy not billed or not collected by a discom."
+   ],
+   [
+    "PSP",
+    "Pumped storage project: hydro storage that pumps water uphill when power is cheap."
+   ],
+   [
+    "ALMM",
+    "Approved List of Models and Manufacturers, a government list that protects domestic solar modules and cells."
+   ],
+   [
+    "BESS",
+    "Battery energy storage system."
+   ],
+   [
+    "Sum-of-the-parts",
+    "Valuing each business separately and adding them up."
+   ],
+   [
+    "Net debt to EBITDA",
+    "Borrowings minus cash, divided by EBITDA; a leverage measure."
+   ]
+  ],
+  "sources": [
+   [
+    "Tata Power delivers highest-ever quarterly profit (media release)",
+    "https://www.tatapower.com/news-and-media/media-releases/tata-power-delivers-highest-ever-quarterly-profit-driven-by-broad-based-growth-across-businesses"
+   ],
+   [
+    "Tata Power Q2 FY27 results analysis - Finology",
+    "https://ticker.finology.in/discover/market-update/tata-power-q2-fy27-results-analysis"
+   ],
+   [
+    "Tata Power keeps 2.5 GW plan despite 11% curtailment - Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/tata-power-keeps-renewable-target-concall-cmwkiwzf9001q2drx5w53lco3"
+   ],
+   [
+    "Tata Power's Q2 revenue rises 26% - Mercom India",
+    "https://mercomindia.com/tata-powers-q2-revenue-rises-26-as-renewable-business-expands"
+   ]
+  ]
+ },
+ {
+  "id": "bain-ivca-india-private-equity-report-2026",
+  "added": "2026-12-04",
+  "title": "Bain-IVCA India Private Equity Report 2026: PE-VC falls 17% to $36 bn as buyouts shrink and deal sizes fall 25%",
+  "publisher": "Bain & Company and IVCA",
+  "published": "May 2026",
+  "sector": "Private Capital",
+  "kicker": "Indian private capital moved from scale to selectivity: more, smaller deals, buyouts down 55% over two years, and exits held up only through strategic sales and buybacks.",
+  "read_mins": 11,
+  "url": "https://www.bain.com/insights/india-private-equity-report-2026/",
+  "numbers": [
+   [
+    "~$36 bn",
+    "PE-VC investment 2025 (-17%)"
+   ],
+   [
+    "~1,675",
+    "Deals (+10%)"
+   ],
+   [
+    "$23 mn",
+    "Average deal size (from $30 mn)"
+   ],
+   [
+    "~$34 bn",
+    "Exit value (+3%)"
+   ]
+  ],
+  "summary": [
+   "Total PE-VC investment in 2025 fell about 17% to $36 billion. Deal volume rose about 10%, so the average deal size fell about 25% to $23 million.",
+   "Traditional PE fell 33% to $19.6 billion, while VC and growth rose 18% to $16.2 billion. Average PE ticket fell from about $209 million to about $118 million.",
+   "Exits rose 3% to about $34 billion. Public market exits fell about 28% to $14 billion; strategic sales rose to about $7.4 billion.",
+   "Consumer and retail investment rose about 2.6x and fintech about 2.2x. Healthcare fell 44% and IT/ITeS about 30%. EV/EBITDA multiples fell 20-30% across sectors."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Bain & Company and the Indian Venture and Alternate Capital Association (IVCA) released the India Private Equity Report 2026 in May 2026. It covers calendar 2025. The headline: total PE-VC investment fell about 17% to $36 billion, but deal count rose about 10%. Bain calls this a shift from scale to selectivity.",
+     "Large buyouts disappeared. PE deals of $100 million or more fell from 30 to 16, and sub-$100 million deals rose from 68 to 117. Buyout value fell about 55% across 2024 and 2025. About $3 billion of large financial-services deals were signed but excluded pending RBI approval.",
+     "Exits were stable but changed channel. Exit value rose 3% to about $34 billion even as exit count fell from 360 to 290. Public market exits fell, and a single buyback (Schneider Electric India's parent buying out Temasek, about $6.4 billion) propped up the total."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Capital is spreading thinner. PE deal count rose 25% while PE value fell 33%."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "2024",
+      "2025",
+      "Change"
+     ],
+     "rows": [
+      [
+       "Total PE-VC investment ($ bn)",
+       "42.9",
+       "~36",
+       "-17%"
+      ],
+      [
+       "PE investment ($ bn)",
+       "29.2",
+       "19.6",
+       "-33%"
+      ],
+      [
+       "VC and growth investment ($ bn)",
+       "13.7",
+       "16.2",
+       "+18%"
+      ],
+      [
+       "PE deal count",
+       "146",
+       "182",
+       "+25%"
+      ],
+      [
+       "Average PE deal size ($ mn)",
+       "~209",
+       "~118",
+       "-44%"
+      ],
+      [
+       "Average deal size, all ($ mn)",
+       "30.4",
+       "23.1",
+       "-24%"
+      ],
+      [
+       "Exit value ($ bn)",
+       "~33",
+       "~34",
+       "+3%"
+      ],
+      [
+       "Exit count",
+       "360",
+       "290",
+       "-19%"
+      ]
+     ],
+     "note": "Source: Bain & Company and IVCA, India Private Equity Report 2026 (May 2026), via the IVCA-hosted PDF and PRESS Insider."
+    }
+   },
+   {
+    "h": "Where capital moved, by sector",
+    "bars": {
+     "title": "2025 YoY change in PE-VC investment by sector",
+     "unit": "%",
+     "items": [
+      [
+       "Consumer and retail",
+       158
+      ],
+      [
+       "Fintech",
+       116
+      ],
+      [
+       "Manufacturing and industrials",
+       60
+      ],
+      [
+       "Software/SaaS",
+       20
+      ],
+      [
+       "Consumer tech",
+       -13
+      ],
+      [
+       "IT/ITeS",
+       -30
+      ],
+      [
+       "Healthcare",
+       -44
+      ]
+     ],
+     "note": "Source: Bain-IVCA India Private Equity Report 2026. Manufacturing 'about 60%' and software 'about 1.2x' are approximate as reported."
+    }
+   },
+   {
+    "h": "Valuations reset",
+    "bars": {
+     "title": "LTM EV/EBITDA multiples, 2025",
+     "unit": "x",
+     "items": [
+      [
+       "Consumer and retail",
+       34
+      ],
+      [
+       "Real estate",
+       29
+      ],
+      [
+       "AMS",
+       28
+      ],
+      [
+       "Healthcare",
+       26
+      ],
+      [
+       "IT/ITeS",
+       18
+      ]
+     ],
+     "note": "Source: Bain-IVCA India Private Equity Report 2026. 2024 multiples were 41x, 37x, 34x, 32x and 25x respectively."
+    }
+   },
+   {
+    "h": "How investors got their money out",
+    "share": {
+     "title": "2025 exit value by mode",
+     "unit": "%",
+     "items": [
+      [
+       "Public markets (IPO and block deals)",
+       41
+      ],
+      [
+       "Strategic sales",
+       21
+      ],
+      [
+       "Buybacks",
+       21
+      ],
+      [
+       "Sponsor-to-sponsor secondaries",
+       17
+      ]
+     ],
+     "note": "Source: Bain-IVCA India Private Equity Report 2026. Buyback and secondary shares are derived from reported shares of the ~$34 bn total."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: the PE value-creation and exit framework",
+    "p": [
+     "PE returns come from three levers: EBITDA growth, multiple expansion and leverage. In 2025, the multiple lever turned negative. LTM EV/EBITDA fell from 41x to 34x in consumer and from 25x to 18x in IT/ITeS. Funds entering now buy at lower multiples, which helps future IRR, but funds exiting at these multiples lose part of their return.",
+     "Exit routes decide distributions (DPI), and LPs now ask for DPI before they commit to the next fund. Public-market exits fell about 28%. Strategic sales and buybacks filled the gap, but these are lumpy and need a corporate buyer. About 33% of surveyed funds named IPO market challenges as a reason for weak 2025 exits."
+    ],
+    "list": [
+     "Entry multiple compression helps new vintages and hurts exiting ones.",
+     "Smaller tickets mean more minority growth deals and fewer control buyouts.",
+     "Family businesses and carve-outs still give 41% of buyout volume.",
+     "Domestic LPs are now 50-55% of active investors in India.",
+     "First-quartile funds raise about 180% of their predecessor fund; fourth-quartile funds about 75%."
+    ]
+   },
+   {
+    "h": "Why total investment fell",
+    "p": [
+     "PE lost $9.6 billion. VC and growth added $2.5 billion back."
+    ],
+    "bridge": {
+     "title": "PE-VC investment, 2024 to 2025",
+     "unit": "$ bn",
+     "start": 42.9,
+     "start_label": "2024 total",
+     "end_label": "2025 total (~$36 bn)",
+     "items": [
+      [
+       "Traditional PE",
+       -9.6
+      ],
+      [
+       "VC and growth",
+       2.5
+      ]
+     ],
+     "note": "Source: Bain-IVCA India Private Equity Report 2026 (PE $29.2→$19.6 bn; VC/growth $13.7→$16.2 bn)."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "The deal-size math explains the headline. Deal count rose about 10% to roughly 1,675, while average size fell from $30.4 million to $23.1 million. Value equals count times average size, so a 24% fall in size outweighed the volume gain. In PE, about 70% of deals were below $100 million, up from about 50%.",
+     "Sector rotation follows domestic consumption and capex. Consumer and retail rose about 2.6x, led by Haldiram's ($1.6 billion, Alpha Wave and Temasek) and Haier India ($818 million). Manufacturing and industrials rose about 60%, helped by PLI schemes (about $20 billion committed across 14 sectors) and public capex of about $130 billion. Healthcare fell 44% as average ticket size nearly halved to about $23 million.",
+     "India's share of Asia-Pacific PE-VC was about 20%, down from about 21%, while APAC value fell about 10% and global buyouts rose about 44%. So India lost share in a year when global buyout capital came back. Fundraising stayed strong: ChrysCapital Fund X raised about $2.2 billion, the largest domestic PE fund to date."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "About $3 billion of signed financial-services deals are excluded pending RBI approval, which flatters the decline.",
+     "The buyback channel is one deal: Schneider Electric India's ~$6.4 billion transaction.",
+     "Sector growth rates come off different bases; a 2.6x rise in consumer may reflect one or two large deals.",
+     "The report gives no dry powder or realised return data, so the health of fund economics is unclear."
+    ]
+   }
+  ],
+  "so_what": [
+   "Expect more minority and growth deals, fewer mega-buyouts, in Indian PE.",
+   "Consumer, fintech and manufacturing are the favoured themes for 2026.",
+   "DPI and exit channels, not entry, are now the binding constraint for GPs.",
+   "Lower entry multiples make 2025-26 a potentially strong vintage."
+  ],
+  "case_angle": "You advise a mid-market Indian PE fund raising Fund IV with weak DPI. Which sectors and deal types would you prioritise, and which exit routes would you build into each deal from day one?",
+  "glossary": [
+   [
+    "PE-VC",
+    "Private equity and venture capital: investment in private or listed firms by funds."
+   ],
+   [
+    "Buyout",
+    "Acquisition of a controlling stake, often with debt."
+   ],
+   [
+    "DPI",
+    "Distributions to paid-in capital: cash returned to LPs divided by capital called."
+   ],
+   [
+    "LP",
+    "Limited partner: an investor in a PE fund, such as a pension or sovereign fund."
+   ],
+   [
+    "EV/EBITDA",
+    "Enterprise value divided by EBITDA; the standard valuation multiple."
+   ],
+   [
+    "Sponsor-to-sponsor",
+    "Sale of a portfolio company from one PE fund to another."
+   ],
+   [
+    "Carve-out",
+    "Sale of a division of a larger company as a standalone business."
+   ],
+   [
+    "PIPE",
+    "Private investment in public equity: a fund buying a stake in a listed company."
+   ]
+  ],
+  "sources": [
+   [
+    "India Private Equity Report 2026 - Bain & Company",
+    "https://www.bain.com/insights/india-private-equity-report-2026/"
+   ],
+   [
+    "India Private Equity Report 2026 (IVCA-hosted PDF)",
+    "https://static.levocdn.com/WGLBUT82/IVCABainreportindiaprivateequityreport2026-7460621613080252416.pdf"
+   ],
+   [
+    "India PE investments cool as big buyouts slow - PRESS Insider",
+    "https://pressinsider.com/news/india-pe-investments-dive-33-as-big-buyouts-slow-says-report/"
+   ]
+  ]
  }
 ]
