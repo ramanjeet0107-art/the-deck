@@ -1071,7 +1071,7 @@ function readMins(id){ return Math.max(3,Math.round(articleWords(id)/200)); }
 /* ---------- STORY ART: a consulting-diagram illustration per story type ---------- */
 const ART_KIND = {"Pricing":"pricing","Market entry":"entry","M&A":"mna","report":"report"};
 function art(kind, cls=""){
-  const Y="#2F6B55", L="#1C2723", D="rgba(28,39,35,.22)";
+  const Y="#8E1F3E", L="#1A1410", D="rgba(26,20,16,.22)";
   if(kind==="pricing") return `<svg class="art ${cls}" viewBox="0 0 320 150" aria-hidden="true">
     <path d="M10 130H310" stroke="${D}" stroke-width="1.5"/>
     ${[40,80,120,160,200,240,280].map(x=>`<path d="M${x} 126V134" stroke="${D}" stroke-width="1.5"/>`).join("")}
@@ -1761,9 +1761,9 @@ const url = id => SITE.replace(/\/$/,"")+"/p/"+id;
 
 /* cover art per topic: geometric, pine + highlighter */
 function cover(tag,seed){
-  const Y="#2F6B55",L="#1C2723",D="rgba(28,39,35,.08)",W="#1C2723"; let r=seed*9301%233280;
+  const Y="#8E1F3E",L="#1A1410",D="rgba(26,20,16,.07)",W="#1A1410"; let r=seed*9301%233280;
   const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
-  const bg=`<defs><linearGradient id="gq${seed}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1ECE2"/><stop offset="1" stop-color="#E7E0D2"/></linearGradient></defs><rect width="320" height="200" fill="url(#gq${seed})"/>`+Array.from({length:6},(_,i)=>`<path d="M0 ${30+i*32}H320" stroke="${D}" stroke-width="1"/>`).join("");
+  const bg=`<defs><linearGradient id="gq${seed}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EADB"/><stop offset="1" stop-color="#EFDFCA"/></linearGradient></defs><rect width="320" height="200" fill="url(#gq${seed})"/>`+Array.from({length:6},(_,i)=>`<path d="M0 ${30+i*32}H320" stroke="${D}" stroke-width="1"/>`).join("");
   let g="";
   const sp=Array.from({length:7},()=>`<circle cx="${(rnd()*300+10)|0}" cy="${(rnd()*180+10)|0}" r="${(rnd()*3+1.5).toFixed(1)}" fill="${rnd()>.7?Y:L}" opacity=".7"/>`).join("");
   if(tag==="Pricing"){ let y=160,x=30,s=""; for(let i=0;i<5;i++){s+=`H${x+=46}V${y-=16+rnd()*14}`;} g=`<path d="M20 160${s}" fill="none" stroke="${L}" stroke-width="2" stroke-linejoin="round"/><path d="M${x} ${y}V${y-34}H300" fill="none" stroke="${Y}" stroke-width="2.5"/><circle cx="300" cy="${y-34}" r="10" fill="${Y}"/>`; }
@@ -1792,7 +1792,7 @@ const level = () => Math.floor(E.xp/100)+1;
 function goals(){
   const st=(typeof quizState!=="undefined"&&quizState[TODAY_KEY])||{}; const poll=rotated(POLLS)[0];
   return [
-    ["Swipe 12 shorts", seenToday()>=12, "shorts", `${Math.min(12,seenToday())}/12`],
+    ["Swipe 15 shorts", seenToday()>=15, "shorts", `${Math.min(15,seenToday())}/15`],
     ["Read today's deep story", !!E.read[today()], "today", ""],
     ["Play Decode", (st.step||0)>=4, "decode", `${Math.min(4,st.step||0)}/4`],
     ["Make your call", votes[poll.id]!==undefined, "yourcall", ""]
@@ -1803,7 +1803,7 @@ function checkGoals(){ const g=goals(), done=g.filter(x=>x[1]).length;
   const gc=$("#goalsCard"); if(gc) gc.outerHTML=goalsHTML(); }
 function goalsHTML(){ const g=goals(), done=g.filter(x=>x[1]).length, C=2*Math.PI*32;
   return `<div class="goals" id="goalsCard"><div class="ring"><svg viewBox="0 0 78 78"><circle cx="39" cy="39" r="32" fill="none" stroke="var(--tint)" stroke-width="9"/><circle cx="39" cy="39" r="32" fill="none" stroke="${done===4?"var(--ok)":"var(--hl)"}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-done/4)}" style="transition:stroke-dashoffset .6s"/></svg><b>${done}/4</b></div>
-  <div><h3>${done===4?"Done for today. Nice work.":"Today's goals"}</h3><div class="gl">${g.map(([t,d,tab,c])=>`<button class="${d?"d":""}" data-tab="${tab}"><i></i><span>${t}</span>${c&&!d?`<em>${c}</em>`:""}</button>`).join("")}</div></div></div>`; }
+  <div><h3>${done===4?"Done for today. Nice work.":"Today's goals"}</h3><p class="ne">Next edition ${nextEd()}</p><div class="gl">${g.map(([t,d,tab,c])=>`<button class="${d?"d":""}" data-tab="${tab}"><i></i><span>${t}</span>${c&&!d?`<em>${c}</em>`:""}</button>`).join("")}</div></div></div>`; }
 
 function confetti(){ if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const cols=["#C9A75A","#101A17","#8DB0A2","#E0742B","#fff"];
@@ -1826,7 +1826,7 @@ const ic = {
 const main=$("main");
 main.insertAdjacentHTML("afterbegin",`<section class="view" id="v-shorts"></section>`);
 $("#v-reports").insertAdjacentHTML("afterend",`<section class="view" id="v-explore"></section><section class="view" id="v-case"></section>`);
-const NAVT=[["today","Today",I.today],["shorts","Shorts",ic.shorts],["explore","Explore",ic.explore],["decode","Decode",I.decode],["you","You",I.you]];
+const NAVT=[["today","Today",I.today],["shorts","Shorts",ic.shorts],["reports","Reports",I.reports],["decode","Decode",I.decode],["explore","Explore",ic.explore]];
 $("#nav").innerHTML=NAVT.map(([k,l,s])=>`<button data-tab="${k}">${s}${l}</button>`).join("");
 
 const IMGB="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/";
@@ -1835,7 +1835,7 @@ const IMG={"cng-hike":"0d8bfd6f-5400-482a-9aa6-2c00d5990dc2/ai_generated_d025412
 let ITEMS = SHORTS.map(([id,tag,title,body,why],i)=>({id,tag,title,body,why,date:"2026-11-0"+(1+(i%9)),url:url(id),image:""}));
 const pic=(it,i)=> it.image?`<img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.remove()">${cover(it.tag,i+3)}`:cover(it.tag,i+3);
 function todays(){ const dates=[...new Set(ITEMS.map(x=>x.date))].sort().reverse(); const latest=ITEMS.filter(x=>x.date===dates[0]);
-  const pool=latest.length>=6?latest:ITEMS.slice().sort((a,b)=>b.date.localeCompare(a.date)); return pool.slice(0,12); }
+  const pool=latest.length>=6?latest:ITEMS.slice().sort((a,b)=>b.date.localeCompare(a.date)); return pool.slice(0,30); }
 function ordered(){ const pref=E.topics||[]; const t=todays(); const lead=t.find(x=>x.article);
   const rest=t.filter(x=>x!==lead).sort((a,b)=>(pref.includes(b.tag)?1:0)-(pref.includes(a.tag)?1:0)); return lead?[lead,...rest]:rest; }
 const fullBtn=it=> it.article?`<button class="full" data-art="${esc(it.id)}">Full story ${ic.arrow}</button>`:`<a class="full" href="${esc(it.url||url(it.id))}" target="_blank" rel="noopener" data-fullread="${esc(it.id)}">Full story ${ic.arrow}</a>`;
@@ -1843,8 +1843,8 @@ function renderShorts(){
   const list=ordered(), n=list.length;
   $("#v-shorts").innerHTML=`<div class="feed" id="feed">${list.map((it,i)=>`
    <div class="short" data-sid="${esc(it.id)}"><article class="sc">
-     <div class="sc-art">${pic(it,i)}<span class="sc-n">${i+1}/${n}</span><span class="sc-tag">${it.article?"Story of the day":esc(it.tag)}</span>${i===0?`<span class="hint">${ic.up} Swipe up</span>`:""}</div>
-     <div class="sc-b"><h3>${esc(it.title)}</h3><p>${esc(it.body)}</p><div class="why"><b>Why it matters</b>${esc(it.why)}</div>
+     <div class="sc-art">${pic(it,i)}<span class="sc-n">${i+1} of ${n}</span>${it.image&&it.credit?`<span class="cred">${esc(it.credit)}</span>`:""}<span class="sc-tag">${it.article?"Story of the day":esc(it.tag)}</span>${i===0?`<span class="hint">${ic.up} Swipe up</span>`:""}</div>
+     <div class="sc-b"><h3 data-short="${esc(it.id)}">${esc(it.title)}</h3><p data-short="${esc(it.id)}">${esc(it.body)}</p><div class="why"><b>Why it matters</b>${esc(it.why)}</div>
        <div class="sc-act">
          <button class="ab lk ${E.likes[it.id]?"on":""}" data-like="${esc(it.id)}" aria-label="Like">${ic.heart(E.likes[it.id])}</button>
          <button class="ab sv ${isSaved(it.id)?"on":""}" data-ssave="${esc(it.id)}" aria-label="Save">${bm(isSaved(it.id))}</button>
@@ -1852,11 +1852,11 @@ function renderShorts(){
          ${fullBtn(it)}
        </div></div></article></div>`).join("")}
    <div class="short"><div class="end"><div class="big" style="color:#E0742B">${ic.fire.replace("<svg",'<svg width="64" height="64"')}</div>
-     <h3>You're all caught up</h3><p>${streak()} day streak · Level ${level()}. A new deck lands every morning at 7 AM.</p>
+     <h3>You're all caught up</h3><p>${streak()} day streak · Level ${level()}. Next edition: ${nextEd()}.</p>
      <button class="btn y" data-tab="decode">Play today's Decode</button><button class="btn o" style="color:#fff" data-tab="today">Back to Today</button></div></div></div>`;
   sizeFeed();
   const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; const id=e.target.dataset.sid; if(!id) return;
-    const arr=E.seen[today()]||(E.seen[today()]=[]); if(!arr.includes(id)){ arr.push(id); E.seen={[today()]:arr}; saveE(); if(arr.length<=12) addXP(2); } }),{root:$("#feed"),threshold:.6});
+    const arr=E.seen[today()]||(E.seen[today()]=[]); if(!arr.includes(id)){ arr.push(id); E.seen={[today()]:arr}; saveE(); if(arr.length<=30) addXP(1); } }),{root:$("#feed"),threshold:.6});
   document.querySelectorAll("#feed .short[data-sid]").forEach(c=>io.observe(c));
 }
 function sizeFeed(){ const h=window.innerHeight-$(".mast").offsetHeight-$(".nav").offsetHeight-6; document.documentElement.style.setProperty("--feedH",Math.max(460,h)+"px"); }
@@ -1877,7 +1877,7 @@ function renderExplore(){
 /* in-app reader for new daily deep stories */
 function openArt(id){ const it=ITEMS.find(x=>x.id===id); if(!it||!it.article) return; const a=it.article;
   $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></div>
-   <div class="dk-w"><div class="dk-img">${pic(it,0)}</div><h1>${esc(it.title)}</h1>${a.dek?`<p class="dk-dek">${esc(a.dek)}</p>`:""}
+   <div class="dk-w"><div class="dk-img">${pic(it,0)}</div>${it.image&&it.credit?`<p class="cred2">Photo: ${esc(it.credit)}</p>`:""}<h1>${esc(it.title)}</h1>${a.dek?`<p class="dk-dek">${esc(a.dek)}</p>`:""}
    <div class="why" style="margin:18px 0"><b>In 30 seconds</b>${esc(it.body)}</div>
    ${(a.sections||[]).map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
    ${(a.terms||[]).length?`<h2>Jargon decoded</h2><dl>${a.terms.map(([t,d])=>`<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`:""}
@@ -1914,13 +1914,58 @@ function renderCase(){ const v=$("#v-case"); if(!v) return;
 }
 
 
+/* ---------- SHORT DETAIL: tap any short to read its full story ---------- */
+function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return; if(it.article) return openArt(id);
+  const full=(it.full&&it.full.length)?it.full:[it.body];
+  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></div>
+   <div class="dk-w">${it.image?`<div class="dk-img">${pic(it,0)}</div>${it.credit?`<p class="cred2">Photo: ${esc(it.credit)}</p>`:""}`:""}<p class="kick">${esc(it.tag)} · ${esc(fmtD(it.date))}</p><h1>${esc(it.title)}</h1>
+   ${full.map(p=>`<p>${esc(p)}</p>`).join("")}<div class="why"><b>Why it matters</b>${esc(it.why)}</div>
+   ${it.url?`<p class="srcl">Source: <a href="${esc(it.url)}" target="_blank" rel="noopener">read the original report</a></p>`:""}</div>`;
+  $("#dk").classList.add("on"); $("#dk").scrollTop=0; }
+const fmtD=d=>{ try{ return new Date(d+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); }catch(e){ return d; } };
+const nextEd=()=>{ const n=new Date(); const t=new Date(n); t.setHours(7,0,0,0); if(n>=t) t.setDate(t.getDate()+1); return (t.getDate()===n.getDate()?"today":"tomorrow")+", 7:00 AM"; };
+
+/* ---------- REPORTS: the technical library (data/reports.json) ---------- */
+let REPORTS2=[], repSector="All", repQ="";
+function renderReports(){ const v=$("#v-reports"); if(!v) return;
+  const list=REPORTS2.slice().sort((a,b)=>String(b.added||"").localeCompare(String(a.added||"")));
+  const sectors=["All",...new Set(list.map(r=>r.sector).filter(Boolean))];
+  const q=repQ.toLowerCase(), f=list.filter(r=>(repSector==="All"||r.sector===repSector)&&(!q||(r.title+" "+r.publisher+" "+(r.kicker||"")).toLowerCase().includes(q)));
+  const lead=f[0];
+  v.innerHTML=`<div class="view-head"><p class="kick">The technical desk</p><h2>Reports, decoded</h2><p>Company and industry reports broken down the way a consultant reads them: the numbers, the frameworks, the jargon. ${list.length} in the library, a new one every Sunday.</p></div>
+   <input class="srch" id="repQ" type="search" placeholder="Search a company, sector or publisher" value="${esc(repQ)}" aria-label="Search reports">
+   <div class="chips">${sectors.map(s=>`<button class="chip ${s===repSector?"on":""}" data-rsec="${esc(s)}">${esc(s)}</button>`).join("")}</div>
+   ${!list.length?`<p class="empty">The library is being filled. The first breakdowns arrive shortly.</p>`:!f.length?`<p class="empty">No reports match.</p>`:""}
+   ${lead?`<button class="rlead" data-rep="${esc(lead.id)}"><p class="kick">${esc(lead.publisher)} · ${esc(lead.published||"")} · ${esc(lead.sector||"")}</p><h3>${esc(lead.title)}</h3><p class="rk">${esc(lead.kicker||"")}</p>
+     ${(lead.numbers||[]).length?`<div class="nums">${lead.numbers.slice(0,3).map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`:""}<span class="more">Read the breakdown · ${esc(lead.read_mins||8)} min</span></button>`:""}
+   ${f.slice(1).map(r=>`<button class="rrow" data-rep="${esc(r.id)}"><p class="kick">${esc(r.publisher)} · ${esc(r.published||"")}</p><h4>${esc(r.title)}</h4><p class="rk">${esc(r.kicker||"")}</p>
+     ${(r.numbers||[]).length?`<p class="rn">${r.numbers.slice(0,2).map(([v,l])=>`<b>${esc(v)}</b> ${esc(l)}`).join("<i>·</i>")}</p>`:""}</button>`).join("")}`;
+  const inp=$("#repQ"); inp&&inp.addEventListener("input",()=>{ repQ=inp.value; const pos=inp.selectionStart; renderReports(); const n=$("#repQ"); n.focus(); n.setSelectionRange(pos,pos); });
+}
+function tableHTML(t){ return `<div class="scroll"><table class="dt"><thead><tr>${t.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i&&/^[\s₹$€£+\-−~≈(]*[\d.,]+/.test(String(c))?"n":""}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${t.note?`<p class="tn">${esc(t.note)}</p>`:""}`; }
+function barsHTML(b){ const mx=Math.max(...b.items.map(x=>Math.abs(+x[1])||0))||1;
+  return `<figure class="bars2"><figcaption>${esc(b.title||"")}${b.unit?` <span>(${esc(b.unit)})</span>`:""}</figcaption>${b.items.map(([l,v])=>`<div class="br"><span class="bl">${esc(l)}</span><span class="bt"><i style="width:${Math.max(2,Math.abs(+v)/mx*100)}%"></i></span><span class="bv">${esc(v)}</span></div>`).join("")}${b.note?`<p class="tn">${esc(b.note)}</p>`:""}</figure>`; }
+function openReport(id){ const r=REPORTS2.find(x=>x.id===id); if(!r) return;
+  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>Technical breakdown</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></div>
+   <div class="dk-w rep"><p class="kick">${esc(r.publisher)} · ${esc(r.published||"")} · ${esc(r.sector||"")}</p><h1>${esc(r.title)}</h1><p class="dk-dek">${esc(r.kicker||"")}</p>
+   ${(r.numbers||[]).length?`<div class="nums big">${r.numbers.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`:""}
+   ${(r.summary||[]).length?`<div class="box"><b>The short version</b><ul>${r.summary.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
+   ${(r.sections||[]).map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${s.table?tableHTML(s.table):""}${s.bars?barsHTML(s.bars):""}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
+   ${(r.so_what||[]).length?`<h2>So what, for a consultant</h2><ol>${r.so_what.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:""}
+   ${r.case_angle?`<div class="box"><b>In a case interview</b><p>${esc(r.case_angle)}</p></div>`:""}
+   ${(r.glossary||[]).length?`<h2>Glossary</h2><dl>${r.glossary.map(([t,d])=>`<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`:""}
+   ${(r.sources||[]).length?`<h2>Sources</h2><ul class="dk-src">${r.sources.map(([t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>`:""}</div>`;
+  $("#dk").classList.add("on"); $("#dk").scrollTop=0;
+  if(!E.read[today()]){ E.read[today()]=id; addXP(10,"report read"); } }
+
 /* ---------- live data: data/shorts.json and data/case.json (written every night) ---------- */
 function storyCard(){ const it=ITEMS.filter(x=>x.article).sort((a,b)=>b.date.localeCompare(a.date))[0]; if(!it) return "";
   return `<button class="sod" data-art="${esc(it.id)}"><div class="sod-i">${pic(it,0)}</div><div class="sod-t"><span class="k">Story of the day · ${esc(it.tag)}</span><b>${esc(it.title)}</b><span class="m">${esc(it.body.split(". ")[0])}.</span></div></button>`; }
 async function loadLive(){ if(location.protocol==="file:") return;
   try{ const r=await fetch("data/shorts.json",{cache:"no-store"}); if(r.ok){ const d=await r.json(); if(Array.isArray(d)&&d.length){ ITEMS=d.map(x=>({...x,url:x.url||""})); } } }catch(e){}
+  try{ const r=await fetch("data/reports.json",{cache:"no-store"}); if(r.ok){ const d=await r.json(); if(Array.isArray(d)) REPORTS2=d; } }catch(e){}
   try{ const r=await fetch("data/case.json",{cache:"no-store"}); if(r.ok){ const c=await r.json(); if(c&&c.title){ Object.assign(CASE,c); if(E.caseId!==c.title){ E.caseId=c.title; E.caseDone=0; E.caseNote=""; saveE(); } } } }catch(e){}
-  renderShorts(); renderExplore(); renderCase(); renderToday(); }
+  renderShorts(); renderExplore(); renderCase(); renderReports(); renderToday(); }
 
 /* ---------- masthead, sheet, badges ---------- */
 const BADGES = [
@@ -1974,8 +2019,11 @@ const _v=vote; vote=function(id,i){ const had=votes[id]!==undefined; _v(id,i); i
 const _aq=answerQuiz; answerQuiz=function(i){ const st=quizState[TODAY_KEY], s=st.step||0, had=st.answers[s]!==undefined; _aq(i); if(!had&&s<4) addXP(5); };
 
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-art],[data-dkclose],[data-cstep],[data-like],[data-ssave],[data-copy],[data-chip],[data-sheet],[data-obt],[data-obnext],[data-obdone],[data-fullread]"); if(!el) return; const d=el.dataset;
-  if(d.art){ openArt(d.art); }
+  const el=e.target.closest("[data-short],[data-rep],[data-rsec],[data-art],[data-dkclose],[data-cstep],[data-like],[data-ssave],[data-copy],[data-chip],[data-sheet],[data-obt],[data-obnext],[data-obdone],[data-fullread]"); if(!el) return; const d=el.dataset;
+  if(d.short){ openShort(d.short); }
+  else if(d.rep){ openReport(d.rep); }
+  else if(d.rsec){ repSector=d.rsec; renderReports(); }
+  else if(d.art){ openArt(d.art); }
   else if(d.dkclose!==undefined){ closeArt(); }
   else if(d.cstep){ caseStep=Math.max(0,Math.min(3,caseStep+ +d.cstep)); if(caseStep===3&&!E.caseDone){E.caseDone=1;addXP(20,"case solved");} renderCase(); window.scrollTo(0,0); }
   else if(d.like){ E.likes[d.like]=!E.likes[d.like]; saveE(); el.classList.toggle("on",E.likes[d.like]); el.innerHTML=ic.heart(E.likes[d.like]); if(E.likes[d.like]) addXP(1); }
@@ -1992,7 +2040,7 @@ window.addEventListener("resize",()=>{ if($("#v-shorts").classList.contains("on"
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeSheet();
   if($("#v-shorts").classList.contains("on")&&(e.key==="ArrowDown"||e.key==="ArrowUp")&&!$("#article").classList.contains("open")){ e.preventDefault(); const f=$("#feed"); f.scrollBy({top:(e.key==="ArrowDown"?1:-1)*f.clientHeight,behavior:"smooth"}); } });
 
-renderShorts(); renderExplore(); renderCase(); renderToday(); renderYou(); syncMast();
+renderShorts(); renderExplore(); renderCase(); renderReports(); renderToday(); renderYou(); syncMast();
 go(location.hash.slice(1)||"today");
 loadLive();
 if("serviceWorker" in navigator && location.protocol==="https:") navigator.serviceWorker.register("sw.js").catch(()=>{});
@@ -2156,5 +2204,107 @@ html,body{background:var(--canvas)}
 .dk{background:var(--paper)}.dk-bar{background:rgba(255,253,248,.94)}
 .hl{background:linear-gradient(transparent 55%,#EADFC2 55%,#EADFC2 92%,transparent 92%)}
 </style>
+
+<style>
+/* v6 FT/Economist register.
+   VOICE: a serious business paper, dense and calm.  IDEA: the app behaves like a printed pink-paper edition.
+   PICTURE: line charts, tables and bar rows, not decoration.  COLOUR: ivory paper, black ink, one claret accent, deep teal for data.
+   TYPE: Newsreader for headlines and long reading, Inter for labels and UI.  LAYOUT: hairline rules, square corners, no shadows. */
+:root{--canvas:#FBF3E8;--paper:#FFF9F1;--ink:#1A1410;--ink2:#4D4540;--mute:#8E857D;--rule:#E5D8C6;--tint:#F4E8D8;--hl:#F2DFC2;
+ --claret:#8E1F3E;--teal:#0F5B63;--ok:#0F5B63;--lift:none}
+html,body{background:var(--canvas)}
+*{border-radius:0}
+.mast{border-bottom:2px solid var(--ink);margin:0 20px;padding-left:0;padding-right:0}
+.mast h1{font-size:30px!important;letter-spacing:-.02em!important}
+.kick{font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--claret);margin-bottom:6px}
+.view-head .kick{margin-bottom:2px}
+.view-head h2{font-size:36px!important;line-height:1.05}
+.view-head p{font-family:var(--serif);font-size:17px;color:var(--ink2)}
+/* cards become ruled blocks */
+.goals,.qt button,.prog,.cbox,.sod,.casec,.hero,.tile,.sc,.end,.join-band,.ex,.rlead{box-shadow:none!important;border-radius:0!important}
+.goals{border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);background:transparent;padding:14px 0}
+.ne{font-size:12.5px;color:var(--mute);margin:-2px 0 6px}
+.ring svg circle:first-child{stroke:var(--rule)!important}
+.ring circle:last-child{stroke:var(--claret)!important;stroke-linecap:butt}
+.gl .d i{background:var(--teal);border-color:var(--teal)}
+.casec{background:transparent!important;border:0;border-bottom:1px solid var(--rule);padding:14px 0 16px;margin:0 0 6px}
+.casec .k{color:var(--claret)!important}
+.sod{background:transparent;border:0;border-bottom:1px solid var(--rule);margin:0 0 6px;padding:14px 0 16px}
+.sod-i{height:190px}
+.sod-t{padding:12px 0 0}.sod .k{color:var(--claret)}
+.sod b{font-size:24px}
+.hero{background:transparent!important;border:0!important;border-top:1px solid var(--ink)!important;padding-top:14px}
+.hero-art{background:var(--tint)!important}
+.hero-kind{color:var(--claret)!important}
+.hero-modes button{border-radius:0!important}
+.tile{background:transparent!important;border:0;border-top:1px solid var(--ink);padding:12px 0}
+.tiles{gap:20px}
+.t-quiz .t-k,.t-call .t-k{color:var(--claret)!important}
+.join-band{border:1px solid var(--ink)!important;background:transparent!important}
+.jb-btn,.btn,.full,.ob .go,.primary,.chip,.srch,.pill,.ab,.sc-tag,.sc-n{border-radius:0!important}
+.btn.d,.full,.ob .go,.jb-btn,.hero-modes .main{background:var(--ink)!important}
+.chip{border-width:1px;background:transparent;height:34px}
+.chip.on{background:var(--ink);color:var(--paper)}
+.srch{background:var(--paper);border:1px solid var(--rule)}
+.pill{border:1px solid var(--rule);background:transparent}
+.pill.xp::before{background:var(--claret)}
+/* shorts: a page of the paper */
+.short{padding:6px 16px 14px}
+.sc{background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--ink)}
+.sc-art{flex-basis:34%!important;background:var(--tint)!important}
+.sc-tag{background:var(--paper)!important;color:var(--claret)!important;border:0!important;font-weight:600}
+.sc-b h3{font-size:24px;line-height:1.12;cursor:pointer}
+.sc-b p{font-family:var(--serif);font-size:16.5px;line-height:1.5;color:var(--ink2);cursor:pointer}
+.why{border-left:3px solid var(--claret)!important}
+.why b{color:var(--claret)}
+.end{background:var(--paper)!important;border:1px solid var(--rule)}
+/* explore rows */
+.ex{border-bottom:1px solid var(--rule)}
+.ex .cv{border-radius:0}
+.ex .k{color:var(--claret)}
+.ex h4{font-size:18px;line-height:1.2}
+/* reports */
+.rlead{display:block;width:100%;text-align:left;border-top:3px solid var(--ink);border-bottom:1px solid var(--rule);padding:14px 0 18px;margin:6px 0 4px}
+.rlead h3{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.1;margin:2px 0 8px}
+.rk{font-family:var(--serif);font-size:16px;color:var(--ink2);line-height:1.45}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 10px;border-top:1px solid var(--rule);padding-top:10px}
+.nums b{display:block;font-family:var(--serif);font-weight:600;font-size:24px;color:var(--teal);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nums span{display:block;font-size:12px;line-height:1.35;color:var(--ink2)}
+.nums.big{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.more{font-size:13px;font-weight:600;color:var(--claret)}
+.rrow{display:block;width:100%;text-align:left;border-bottom:1px solid var(--rule);padding:14px 0}
+.rrow h4{font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.2;margin:0 0 4px}
+.rrow .rk{font-size:15px}
+.rn{font-size:13px;color:var(--ink2);margin-top:6px}.rn b{color:var(--teal);font-variant-numeric:tabular-nums}.rn i{font-style:normal;margin:0 8px;color:var(--mute)}
+/* reader */
+.dk{background:var(--paper)}.dk-bar{background:rgba(255,249,241,.95);border-bottom:1px solid var(--ink)}
+.dk-w{padding-top:18px}
+.dk h1{font-size:32px}
+.dk p,.dk li,.dk dd{font-family:var(--serif);font-size:18px;line-height:1.6}
+.dk h2{border-top:1px solid var(--ink);padding-top:12px;font-size:22px}
+.dk .box{background:var(--tint);padding:14px 16px;margin:18px 0}
+.dk .box b{display:block;font-size:13px;color:var(--claret);margin-bottom:4px}
+.dk .box ul{margin:0}.dk .box li,.dk .box p{font-size:16.5px;margin-bottom:6px}
+.dk ol{padding-left:22px}
+.srcl{font-size:14px!important;font-family:var(--sans)!important;color:var(--mute)}.srcl a{color:var(--claret)}
+.dt{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14px;margin:8px 0}
+.dt th{text-align:left;font-weight:600;border-bottom:1px solid var(--ink);padding:6px 8px 6px 0;font-size:12.5px;color:var(--ink2)}
+.dt td{border-bottom:1px solid var(--rule);padding:7px 8px 7px 0;vertical-align:top}
+.dt td.n,.dt th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tn{font-family:var(--sans)!important;font-size:12.5px!important;color:var(--mute)}
+.bars2{margin:14px 0}.bars2 figcaption{font-family:var(--sans);font-size:13px;font-weight:600;margin-bottom:8px}.bars2 figcaption span{font-weight:400;color:var(--mute)}
+.br{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr) auto;gap:8px;align-items:center;font-family:var(--sans);font-size:13px;margin:5px 0}
+.bt{height:12px;background:var(--tint)}.bt i{display:block;height:100%;background:var(--teal)}
+.bv{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.scroll{overflow-x:auto}
+/* nav */
+.nav{background:rgba(255,249,241,.96);border-top:1px solid var(--ink)}
+.nav button.on::before{background:var(--claret)}
+/* onboarding */
+.ob{background:var(--canvas)!important}
+.ob .tp button.on,.ob .dots i.on{background:var(--ink)!important}
+.hl{background:linear-gradient(transparent 55%,#F2DFC2 55%,#F2DFC2 92%,transparent 92%)}
+</style>
+<style>.cred{position:absolute;right:8px;bottom:8px;z-index:2;max-width:60%;font-size:10.5px;color:#fff;background:rgba(0,0,0,.45);padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cred2{font-family:var(--sans)!important;font-size:12px!important;color:var(--mute);margin:-12px 0 14px}</style>
 </body>
 </html>
