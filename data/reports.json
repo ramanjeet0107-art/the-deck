@@ -3771,5 +3771,1076 @@
     "https://www.kotakneo.com/news/stocks/apollo-hospitals-results-q1-fy27-revenue-pat/"
    ]
   ]
+ },
+ {
+  "id": "dmart-q2-fy27-results-everyday-low-margin",
+  "added": "2026-12-04",
+  "title": "DMart Q2 FY27: revenue up 17.8% to ₹19,644 cr and SSG at 9.5%, but EBITDA margin slips to 7.1% as wage inflation and new-store costs bite",
+  "publisher": "Avenue Supermarts Ltd (DMart), quarterly results",
+  "published": "Oct 2026",
+  "sector": "Retail",
+  "kicker": "DMart is selling more per old store than in years, yet a faster store rollout and wage inflation mean profit grows at half the speed of sales.",
+  "read_mins": 9,
+  "url": "https://www.dmartindia.com/investor-relationship",
+  "numbers": [
+   [
+    "₹19,644 cr",
+    "Consolidated revenue (+17.8% YoY)"
+   ],
+   [
+    "7.1%",
+    "Consolidated EBITDA margin (7.3% a year ago)"
+   ],
+   [
+    "9.5%",
+    "Same-store growth, stores 2+ years old (6.8%)"
+   ],
+   [
+    "518",
+    "Stores, 21.4 mn sq ft (432 a year ago)"
+   ]
+  ],
+  "summary": [
+   "Consolidated revenue from operations rose 17.8% to ₹19,644 crore; EBITDA rose 14.7% to ₹1,393 crore, so margin fell to 7.1% from 7.3%.",
+   "PAT rose only 8.5% to ₹743 crore (3.8% margin) because depreciation grew 25% and finance cost 83% on a larger, newer store base.",
+   "Same-store growth for stores two years and older improved to 9.5% from 6.8%; 15 stores opened in the quarter, taking the count to 518.",
+   "DMart Ready shrank to 11 cities from 19 and still has no separately disclosed profit, so the e-commerce drag must be inferred from the gap between consolidated and standalone numbers."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Avenue Supermarts declared Q2 FY27 results, the quarter to 30 September 2026, on 10 October 2026. Consolidated revenue from operations was ₹19,644.01 crore against ₹16,676.30 crore, up 17.8%. EBITDA was ₹1,392.96 crore against ₹1,213.65 crore, up 14.7%. PAT was ₹742.98 crore against ₹684.85 crore, up 8.5%.",
+     "The standalone business, which is the DMart store network, did revenue of ₹19,206 crore (+18.4%), EBITDA of ₹1,403 crore at a 7.3% margin (7.6% a year ago) and PAT of ₹804 crore (+7.6%). The standalone EBITDA is higher than consolidated EBITDA, which tells you the e-commerce subsidiary Avenue E-Commerce (DMart Ready) still burns cash at the EBITDA line.",
+     "Management named entry-level wage inflation as a reason operating costs rose slightly faster than sales, but did not quantify it. The stock fell about 3% after the results and touched a 52-week low two days later."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Top-line growth is healthy. The leak is below gross margin: every fixed-cost line grew faster than revenue."
+    ],
+    "table": {
+     "head": [
+      "Metric (consolidated)",
+      "Q2 FY27",
+      "Q2 FY26",
+      "YoY",
+      "Read-through"
+     ],
+     "rows": [
+      [
+       "Revenue from operations",
+       "₹19,644 cr",
+       "₹16,676 cr",
+       "+17.8%",
+       "Volume-led; SSG 9.5%"
+      ],
+      [
+       "Employee cost",
+       "₹447 cr",
+       "₹377 cr",
+       "+18.7%",
+       "Wage inflation flagged"
+      ],
+      [
+       "Other expenses",
+       "₹1,092 cr",
+       "₹923 cr",
+       "+18.3%",
+       "Rent-light, but power and upkeep rise"
+      ],
+      [
+       "EBITDA",
+       "₹1,393 cr",
+       "₹1,214 cr",
+       "+14.7%",
+       "Margin 7.1% vs 7.3%"
+      ],
+      [
+       "Depreciation and amortisation",
+       "₹318 cr",
+       "₹253 cr",
+       "+25.4%",
+       "86 net new stores in a year"
+      ],
+      [
+       "Finance cost",
+       "₹63.9 cr",
+       "₹35.0 cr",
+       "+82.8%",
+       "Leases and working capital"
+      ],
+      [
+       "PAT",
+       "₹743 cr",
+       "₹685 cr",
+       "+8.5%",
+       "Margin 3.8% vs 4.1%"
+      ],
+      [
+       "Annualised sales per sq ft (standalone)",
+       "₹8,741",
+       "₹8,692",
+       "+0.6%",
+       "Density flat as area grows 20%"
+      ]
+     ],
+     "note": "Source: Avenue Supermarts Q2 FY27 results as reported by Finology Ticker, Multibagg and Goodreturns."
+    }
+   },
+   {
+    "h": "Six quarters of revenue: a step-up, not a straight line",
+    "p": [
+     "Revenue has crossed ₹19,000 crore for the first time. Q4 is seasonally weaker than Q3 because the festive quarter sits in October to December."
+    ],
+    "line": {
+     "title": "Consolidated revenue from operations by quarter",
+     "unit": "₹ crore",
+     "points": [
+      [
+       "Q1 FY26",
+       16359.7
+      ],
+      [
+       "Q2 FY26",
+       16676.3
+      ],
+      [
+       "Q3 FY26",
+       18101
+      ],
+      [
+       "Q4 FY26",
+       17683.86
+      ],
+      [
+       "Q1 FY27",
+       18794.53
+      ],
+      [
+       "Q2 FY27",
+       19644.01
+      ]
+     ],
+     "note": "Source: Avenue Supermarts quarterly results via Free Press Journal (Q1 FY26, Q4 FY26, Q1 FY27), Goodreturns (Q3 FY26) and Multibagg (Q2)."
+    }
+   },
+   {
+    "h": "Which costs outran sales",
+    "bars": {
+     "title": "YoY growth by P&L line, Q2 FY27 (consolidated)",
+     "unit": "%",
+     "items": [
+      [
+       "Finance cost",
+       82.8
+      ],
+      [
+       "Depreciation",
+       25.4
+      ],
+      [
+       "Employee cost",
+       18.7
+      ],
+      [
+       "Other expenses",
+       18.3
+      ],
+      [
+       "Revenue",
+       17.8
+      ],
+      [
+       "EBITDA",
+       14.7
+      ],
+      [
+       "PAT",
+       8.5
+      ]
+     ],
+     "note": "Source: Finology Ticker and Multibagg, based on company results; growth rates computed on reported ₹ crore figures."
+    }
+   },
+   {
+    "h": "Where each ₹100 of sales goes",
+    "share": {
+     "title": "Cost structure as share of consolidated revenue, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Cost of goods sold (derived)",
+       85.07
+      ],
+      [
+       "Other expenses",
+       5.56
+      ],
+      [
+       "Employee cost",
+       2.28
+      ],
+      [
+       "Depreciation",
+       1.62
+      ],
+      [
+       "Finance cost",
+       0.33
+      ],
+      [
+       "Operating profit before other income",
+       5.15
+      ]
+     ],
+     "note": "Our calculation from reported total expenses (₹18,632.70 cr) and disclosed cost lines; COGS is the residual, so it includes inventory changes. Implied gross margin about 14.9%."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: EDLC/EDLP unit economics",
+    "p": [
+     "DMart runs an everyday-low-cost, everyday-low-price model. It owns most stores, keeps a narrow SKU range, pays suppliers fast to win better terms, and passes savings to shoppers. The flywheel is simple: low prices drive high sales density, high density spreads fixed cost, and the saving funds lower prices again. The key metric is revenue per square foot, not gross margin.",
+     "This quarter shows the flywheel under strain. Retail area grew about 20% (17.9 to 21.4 million sq ft), but sales per sq ft grew only 0.6%. New stores take two to three years to reach mature density, so a faster rollout lowers blended productivity while depreciation starts on day one. Better SSG at 9.5% says the mature base is healthy; the margin dip is mostly a vintage-mix effect plus wage inflation."
+    ],
+    "list": [
+     "Gross margin around 14.9% (derived) is thin; a 20 bps move in opex ratio is a 3% move in EBITDA.",
+     "Area growth of ~20% against 0.6% density growth means new stores are diluting productivity.",
+     "Depreciation +25% and finance cost +83% push PAT growth (8.5%) far below EBITDA growth (14.7%).",
+     "Standalone EBITDA (₹1,403 cr) above consolidated (₹1,393 cr) implies DMart Ready still loses money at EBITDA.",
+     "Quick-commerce competition shows up as lower basket frequency in metros, not as lower SSG yet.",
+     "ROCE will dip while the new-store cohort ramps, then recover if density converges to the mature base."
+    ]
+   },
+   {
+    "h": "How EBITDA moved: volume vs margin",
+    "p": [
+     "If margin had held at last year's 7.28%, EBITDA would have grown with sales. The bridge splits the ₹179 crore increase into a volume effect and a margin effect."
+    ],
+    "bridge": {
+     "title": "Consolidated EBITDA, Q2 FY26 to Q2 FY27",
+     "unit": "₹ crore",
+     "start": 1213.65,
+     "start_label": "Q2 FY26 EBITDA",
+     "end_label": "Q2 FY27 EBITDA",
+     "items": [
+      [
+       "Revenue growth at constant 7.28% margin",
+       215.98
+      ],
+      [
+       "Margin compression (7.28% to 7.09%)",
+       -36.67
+      ]
+     ],
+     "note": "Illustrative decomposition from reported revenue and EBITDA; ends at reported ₹1,392.96 crore."
+    }
+   },
+   {
+    "h": "From EBITDA to PAT",
+    "p": [
+     "Below EBITDA, the newer asset base takes a growing bite. Tax is derived as PBT minus PAT."
+    ],
+    "bridge": {
+     "title": "Consolidated EBITDA to PAT, Q2 FY27",
+     "unit": "₹ crore",
+     "start": 1392.96,
+     "start_label": "EBITDA",
+     "end_label": "PAT",
+     "items": [
+      [
+       "Depreciation and amortisation",
+       -317.75
+      ],
+      [
+       "Finance cost",
+       -63.9
+      ],
+      [
+       "Other income",
+       13.53
+      ],
+      [
+       "Tax (derived)",
+       -281.86
+      ]
+     ],
+     "note": "Source: company results via Multibagg and Finology; other income is total income less revenue; tax is derived so the bridge ends at reported PAT of ₹742.98 crore."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Margin maths. Consolidated EBITDA margin fell about 19 bps to 7.09%. Employee cost was 2.28% of sales against 2.26% a year ago, and other expenses 5.56% against 5.53%, so opex deleverage explains only about 5 bps. The rest sits in gross margin, which we cannot see directly because COGS is not split out. A likely reading is price investment to defend share against quick commerce, combined with a mix shift toward lower-margin staples. Treat that as a hypothesis, not a disclosed fact.",
+     "Capital intensity. DMart prefers owned stores, so it carries land and building on its balance sheet. That keeps rent out of opex and props up EBITDA margin versus leased peers, but it shifts cost to depreciation and to capital employed. D&A at 1.62% of sales (1.52% a year ago) and a 20% rise in area mean ROCE is the variable to watch, not EBITDA margin alone. Finance cost nearly doubled from a small base, which points to more leased sites or higher working-capital borrowing.",
+     "Working capital. A grocery-led discounter typically runs a short cash conversion cycle because inventory turns fast and DMart pays suppliers quickly to earn better buying terms. That makes the model self-funding at the store level, but each new store still needs upfront capex for land and fit-out. With 15 stores opened in Q2 against 3 in Q1, the back-ended opening calendar will keep depreciation rising through H2 even if SSG holds."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "The volume-versus-margin bridge is our arithmetic; it treats margin as one number and hides gross-margin versus opex drivers.",
+     "COGS and gross margin are derived as a residual; inventory changes can move them quarter to quarter.",
+     "DMart Ready's losses are not disclosed; the consolidated-standalone gap is only a proxy and also includes intercompany effects.",
+     "Q2 FY26 is a soft base (6.8% SSG), so part of the 9.5% SSG is a base effect."
+    ]
+   }
+  ],
+  "so_what": [
+   "DMart's problem is not demand; SSG of 9.5% is strong. It is the cost of growing area 20% a year while density stays flat.",
+   "Watch sales per sq ft: if it stays near ₹8,700 while area grows, margin pressure becomes structural.",
+   "PAT will keep lagging EBITDA while depreciation on new owned stores ramps.",
+   "Exiting eight DMart Ready cities is a capital-allocation signal: the store network, not e-commerce, gets the money."
+  ],
+  "case_angle": "Case prompt: DMart's EBITDA margin fell 19 bps despite 9.5% SSG. Structure it as revenue (SSG vs new-store contribution) and cost (gross margin, opex, below-EBITDA). Then advise whether to slow store openings, raise prices, or exit DMart Ready entirely, using density and ROCE as decision criteria.",
+  "glossary": [
+   [
+    "SSG (same-store growth)",
+    "Revenue growth from stores open long enough to compare, here stores at least two years old; strips out new-store openings."
+   ],
+   [
+    "EDLP/EDLC",
+    "Everyday low price, everyday low cost: a retail model that keeps prices permanently low by running the lowest cost base rather than using promotions."
+   ],
+   [
+    "Sales per sq ft",
+    "Annualised revenue divided by retail area; the core density metric for a store-led retailer."
+   ],
+   [
+    "Operating deleverage",
+    "When fixed costs grow faster than revenue, so margin falls even as sales rise."
+   ],
+   [
+    "Vintage mix",
+    "The share of revenue from young stores versus mature ones; young stores have lower density and drag blended margins."
+   ],
+   [
+    "ROCE",
+    "Return on capital employed: EBIT divided by equity plus debt; key for an owned-store retailer."
+   ],
+   [
+    "Cash conversion cycle",
+    "Inventory days plus receivable days minus payable days; how long cash is tied up in operations."
+   ],
+   [
+    "Standalone vs consolidated",
+    "Standalone covers the listed parent (DMart stores); consolidated adds subsidiaries such as Avenue E-Commerce (DMart Ready)."
+   ]
+  ],
+  "sources": [
+   [
+    "DMart Q2 FY27 results analysis (Finology Ticker)",
+    "https://ticker.finology.in/discover/market-update/dmart-q2-fy27-results-analysis"
+   ],
+   [
+    "DMart Q2 FY27: profit +8.5% (Multibagg)",
+    "https://www.multibagg.ai/market-pulse/articles/dmart-q2fy27-profit-margin-pressure-cmv5a8nn7001038ppr3u2w52u"
+   ],
+   [
+    "DMart Q2FY27 results (Goodreturns)",
+    "https://www.goodreturns.in/news/dmart-q2fy27-results-revenue-jumps-18-4-yoy-net-profit-rises-7-6-to-rs-804-crore-margins-slip-1540585.html"
+   ],
+   [
+    "Avenue Supermarts Q1 profit jumps 31% QoQ (Free Press Journal)",
+    "https://www.freepressjournal.in/business/avenue-supermarts-q1-profit-jumps-31-qoq-to-8604-crore-revenue-climbs-6-sequentially"
+   ]
+  ]
+ },
+ {
+  "id": "reliance-q2-fy27-o2c-windfall-jio-listing",
+  "added": "2026-12-04",
+  "title": "Reliance Q2 FY27: EBITDA up 24% to ₹62,409 cr as O2C jumps 68% on fuel cracks, Jio margin hits 54%, but retail EBITDA falls 10%",
+  "publisher": "Reliance Industries Ltd (investor relations)",
+  "published": "Oct 2026",
+  "sector": "Energy",
+  "kicker": "A refining windfall did most of the work this quarter; the consumer businesses that justify the valuation were mixed, and the Jio listing reshapes the holding structure.",
+  "read_mins": 11,
+  "url": "https://www.ril.com/investors/financial-reporting",
+  "numbers": [
+   [
+    "₹62,409 cr",
+    "Consolidated EBITDA (+23.9% YoY)"
+   ],
+   [
+    "₹25,203 cr",
+    "O2C EBITDA (+67.9%), 10.9% margin"
+   ],
+   [
+    "₹218.8",
+    "Jio connectivity ARPU per month (+3.5%)"
+   ],
+   [
+    "0.47x",
+    "Net debt to annualised EBITDA (0.57x in June)"
+   ]
+  ],
+  "summary": [
+   "Gross revenue rose 27.8% to ₹3,62,268 crore and EBITDA rose 23.9% to ₹62,409 crore; PAT including associates rose 33.8% to ₹29,550 crore.",
+   "O2C EBITDA rose 67.9% to ₹25,203 crore as transport-fuel cracks ran at 3 to 3.7 times year-ago levels; it supplied about 85% of the group's EBITDA increase.",
+   "Digital Services EBITDA rose 17.7% to ₹22,223 crore; Jio ARPU reached ₹218.8 and subscribers 542.4 million, while Jio Platforms listed on 28 October 2026 after a ₹30,188 crore issue.",
+   "Retail EBITDA fell 10.2% to ₹6,120 crore (7.8% margin, down 120 bps) and Oil & Gas slipped 2%; net debt fell to ₹1,17,140 crore."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Reliance Industries reported Q2 FY27, the quarter to 30 September 2026, at the end of October 2026. Gross revenue was a record ₹3,62,268 crore, up 27.8%. EBITDA was ₹62,409 crore, up 23.9%, a 17.2% margin on gross revenue against 17.8% a year ago. PAT including associates and joint ventures was ₹29,550 crore, up 33.8%; PAT attributable to owners was ₹25,548 crore, up 40.6%.",
+     "The driver was oil-to-chemicals. Crude prices were up 40.6% year on year, downstream chemical prices rose 25-35%, and transport-fuel cracks were 3 to 3.7 times year-ago levels. O2C revenue rose 44.2% to ₹2.32 lakh crore and EBITDA 67.9% to ₹25,203 crore. Throughput was flat at 20.6 million tonnes, so this was a spread story, not a volume story.",
+     "In consumer businesses, Jio Platforms grew operating revenue 11.4% and EBITDA 16.6%, with margin up 250 bps to 54.1%. Reliance Retail grew gross revenue 6.4% on an adjusted basis, but EBITDA before a one-time impairment fell to ₹6,228 crore. Jio Platforms listed on 28 October 2026 at ₹1,119 per share after an issue subscribed more than 22 times."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Segment EBITDA shows a group with one cyclical engine and one compounding engine. Retail, the third leg, went backwards this quarter."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "EBITDA Q2 FY27",
+      "EBITDA Q2 FY26",
+      "YoY",
+      "Key operating metric"
+     ],
+     "rows": [
+      [
+       "Oil to Chemicals (O2C)",
+       "₹25,203 cr",
+       "₹15,008 cr",
+       "+67.9%",
+       "Margin 10.9% (+160 bps); throughput 20.6 MMT"
+      ],
+      [
+       "Digital Services",
+       "₹22,223 cr",
+       "₹18,882 cr",
+       "+17.7%",
+       "Jio margin 54.1%; ARPU ₹218.8"
+      ],
+      [
+       "Retail",
+       "₹6,120 cr",
+       "₹6,817 cr",
+       "-10.2%",
+       "₹6,228 cr pre-impairment; 19,947 stores"
+      ],
+      [
+       "Oil & Gas (E&P)",
+       "₹4,901 cr",
+       "₹5,002 cr",
+       "-2.0%",
+       "KG-D6 price $8.88/MMBtu (-10.9%)"
+      ],
+      [
+       "Others",
+       "₹2,777 cr",
+       "₹2,771 cr",
+       "+0.2%",
+       "Includes media and other businesses"
+      ],
+      [
+       "Consolidated",
+       "₹62,409 cr",
+       "₹50,367 cr",
+       "+23.9%",
+       "17.2% margin on gross revenue"
+      ]
+     ],
+     "note": "Source: Reliance Q2 FY27 results via Finology Ticker and DeshGujarat; segment totals exceed consolidated due to eliminations."
+    }
+   },
+   {
+    "h": "Jio ARPU: the slow, steady compounder",
+    "p": [
+     "ARPU has risen every quarter without a headline tariff hike, helped by 5G and home-broadband upgrades."
+    ],
+    "line": {
+     "title": "Jio connectivity ARPU by quarter",
+     "unit": "₹ per month",
+     "points": [
+      [
+       "Q2 FY26",
+       211.4
+      ],
+      [
+       "Q3 FY26",
+       213.7
+      ],
+      [
+       "Q4 FY26",
+       214
+      ],
+      [
+       "Q1 FY27",
+       215.6
+      ],
+      [
+       "Q2 FY27",
+       218.8
+      ]
+     ],
+     "note": "Source: Finology Ticker (Q2 FY26, Q2 FY27), Goodreturns (Q3 FY26), TelecomTalk (Q4 FY26, rounded), Ground News summary of company release (Q1 FY27)."
+    }
+   },
+   {
+    "h": "Segment EBITDA growth: one engine fired",
+    "bars": {
+     "title": "Segment EBITDA, YoY change, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "O2C",
+       67.9
+      ],
+      [
+       "Consolidated",
+       23.9
+      ],
+      [
+       "Digital Services",
+       17.7
+      ],
+      [
+       "Others",
+       0.2
+      ],
+      [
+       "Oil & Gas",
+       -2.0
+      ],
+      [
+       "Retail",
+       -10.2
+      ]
+     ],
+     "note": "Source: Reliance Q2 FY27 results via Finology Ticker."
+    }
+   },
+   {
+    "h": "EBITDA mix",
+    "share": {
+     "title": "Segment EBITDA share, Q2 FY27 (before eliminations)",
+     "unit": "%",
+     "items": [
+      [
+       "O2C",
+       41.2
+      ],
+      [
+       "Digital Services",
+       36.3
+      ],
+      [
+       "Retail",
+       10.0
+      ],
+      [
+       "Oil & Gas",
+       8.0
+      ],
+      [
+       "Others",
+       4.5
+      ]
+     ],
+     "note": "Our calculation on segment EBITDA totalling ₹61,224 crore, before eliminations."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: sum-of-the-parts and the conglomerate discount",
+    "p": [
+     "Reliance is valued as a sum of parts: a cyclical refiner, a telecom utility-like compounder, a retailer, an upstream gas producer, and an option on new energy. Each part deserves a different multiple. Cyclical O2C earnings get a low EV/EBITDA because spreads mean-revert; Jio's annuity-like EBITDA gets a high one; retail is valued on growth and store productivity.",
+     "That is why this quarter's quality of earnings matters. O2C supplied about ₹10,195 crore of the ₹12,042 crore EBITDA increase, roughly 85%, but the market capitalises that at a low multiple. The listing of Jio Platforms, at a post-listing value near ₹13.1 lakh crore, gives a market price for the biggest part and can narrow the holding-company discount if minority leakage is handled well."
+    ],
+    "list": [
+     "Cyclical earnings: O2C margins track crack spreads and crude; Q2 is likely near peak.",
+     "Annuity earnings: Jio EBITDA less cash capex rose to ₹15,449 crore from ₹10,129 crore, a clear free-cash inflection.",
+     "Retail: transactions +7% but like-for-like growth only 3% in grocery and fashion; the B2B and JioMart channels carry growth.",
+     "Holding discount: after the IPO, group attributable profit will carry a larger minority share from Jio.",
+     "Leverage: net debt to annualised EBITDA 0.47x leaves room for new-energy capex of about ₹38,000 crore a quarter at group level.",
+     "Option value: New Energy reports no earnings yet; management expects contribution from FY28."
+    ]
+   },
+   {
+    "h": "How EBITDA moved, segment by segment",
+    "p": [
+     "The ₹12,042 crore increase was almost entirely O2C and Jio. Retail and upstream gas were small drags."
+    ],
+    "bridge": {
+     "title": "Consolidated EBITDA, Q2 FY26 to Q2 FY27",
+     "unit": "₹ crore",
+     "start": 50367,
+     "start_label": "Q2 FY26 EBITDA",
+     "end_label": "Q2 FY27 EBITDA",
+     "items": [
+      [
+       "O2C",
+       10195
+      ],
+      [
+       "Digital Services",
+       3341
+      ],
+      [
+       "Retail",
+       -697
+      ],
+      [
+       "Oil & Gas",
+       -101
+      ],
+      [
+       "Others",
+       6
+      ],
+      [
+       "Eliminations and unallocated (derived)",
+       -702
+      ]
+     ],
+     "note": "Source: segment EBITDA from Reliance Q2 FY27 results via Finology Ticker; eliminations derived as the balancing figure to reported consolidated EBITDA of ₹62,409 crore."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "O2C. EBITDA per tonne of throughput rose to roughly ₹12,200 from about ₹7,200 (₹25,203 crore over 20.6 MMT against ₹15,008 crore over 20.8 MMT; our arithmetic). That is a gross refining margin effect: diesel and petrol cracks at 3 to 3.7 times last year, PTA spreads up 52% and PX up 15%. Margin on revenue rose only 160 bps to 10.9% because crude prices inflated the revenue denominator by 40%; in a pass-through business, per-tonne margin is the better KPI than EBITDA percentage. The quarter also carries unquantified special additional excise duty on exports and Jio-bp fuel under-recoveries, so reported O2C is net of some policy leakage.",
+     "Jio. Operating revenue rose 11.4% to ₹40,475 crore while EBITDA rose 16.6%, a 250 bps margin gain to 54.1%. That is operating leverage on a largely fixed network: 5G now carries about 56% of wireless traffic, data traffic rose 22% to 71 exabytes, and churn was 1.6% a month. ARPU growth of 3.5% with 9.1 million net adds shows mix-led monetisation (5G, AirFiber at 15.1 million homes) rather than a tariff hike. With EBITDA less cash capex at ₹15,449 crore, Jio is past peak capex intensity.",
+     "Balance sheet and cash. H1 FY27 capex was ₹76,835 crore against net operating cash flow of ₹93,055 crore. Net debt fell to ₹1,17,140 crore from ₹1,22,914 crore in June, and about ₹27,500 crore of IPO proceeds will prepay borrowings after the quarter. Finance cost still rose 24% to ₹8,481 crore because gross debt rose to ₹3,84,952 crore; the group holds ₹2,67,812 crore of cash and liquid investments against it, so net interest is the better measure of carry."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "O2C cracks at 3 to 3.7 times normal are unlikely to persist; treat Q2 O2C EBITDA as a cyclical high, not a run-rate.",
+     "Retail growth is adjusted for the consumer-brands demerger, so headline comparisons are not like-for-like with past years.",
+     "The EBITDA bridge uses a derived elimination line of -₹702 crore; segment and consolidated numbers are not directly additive.",
+     "Jio revenue appears as ₹40,475 crore (operating) and ₹47,485 crore (gross) in different sources; use one basis consistently."
+    ]
+   }
+  ],
+  "so_what": [
+   "This was a refining quarter dressed as a group beat: strip out the O2C spread windfall and EBITDA growth was in low single digits.",
+   "Jio is now a cash generator with a public price; that changes how the market values the parent.",
+   "Retail needs a margin story: 120 bps of EBITDA margin loss on 6.4% growth is the weak link.",
+   "Leverage at 0.47x net debt to EBITDA gives room to fund new energy without equity."
+  ],
+  "case_angle": "Case prompt: Reliance's EBITDA grew 24%, but 85% of the gain came from a cyclical refining spread. Build a sum-of-the-parts valuation with a normalised O2C margin, a Jio multiple anchored on the listing price, and a retail multiple tied to like-for-like growth. Then recommend how the group should allocate O2C windfall cash across debt, new energy and retail.",
+  "glossary": [
+   [
+    "O2C",
+    "Oil-to-chemicals: Reliance's integrated refining and petrochemicals segment, from crude to fuels, polymers and polyesters."
+   ],
+   [
+    "Crack spread",
+    "The difference between the price of a refined product (diesel, petrol) and the crude it is made from; the main driver of refining margin."
+   ],
+   [
+    "GRM",
+    "Gross refining margin: product realisation minus crude and feedstock cost, usually in dollars per barrel."
+   ],
+   [
+    "ARPU",
+    "Average revenue per user per month; for Jio, connectivity revenue divided by average subscribers."
+   ],
+   [
+    "EBITDA less cash capex",
+    "A proxy for operating free cash flow before tax, interest and working capital; key for telecom."
+   ],
+   [
+    "Sum-of-the-parts (SOTP)",
+    "Valuing a conglomerate by valuing each business separately with its own multiple and adding them, less holding costs."
+   ],
+   [
+    "Holding-company discount",
+    "The gap between a parent's market value and the sum of its parts' values, due to minority leakage, capital allocation risk and complexity."
+   ],
+   [
+    "Net debt / EBITDA",
+    "Gross debt minus cash and liquid investments, divided by annualised EBITDA; a leverage ratio."
+   ]
+  ],
+  "sources": [
+   [
+    "Reliance Q2 FY27 results analysis (Finology Ticker)",
+    "https://ticker.finology.in/discover/market-update/reliance-q2-fy27-results-analysis"
+   ],
+   [
+    "Reliance Industries Q2 results: net profit rises 33.8% (DeshGujarat)",
+    "https://deshgujarat.com/2026/10/30/reliance-industries-q2-results-net-profit-rises-33-8-revenue-hits-record-%E2%82%B93-62-lakh-crore/"
+   ],
+   [
+    "Airtel, Jio, Vi ARPU in Q4FY26 (TelecomTalk)",
+    "https://telecomtalk.info/airtel-reliance-jio-vodafone-idea-arpu-q4fy26/1007605/"
+   ],
+   [
+    "RIL financial reporting (official)",
+    "https://www.ril.com/investors/financial-reporting"
+   ]
+  ]
+ },
+ {
+  "id": "ficci-ey-media-entertainment-2026",
+  "added": "2026-12-04",
+  "title": "FICCI-EY M&E Report 2026: a ₹2.78 trillion industry where digital (₹1.11 trillion) has overtaken TV and will add ₹530 billion by 2028 while linear TV shrinks",
+  "publisher": "FICCI and EY India",
+  "published": "Mar 2026",
+  "sector": "Media",
+  "kicker": "Indian media grew 9% in 2025, but almost all of the profit pool is migrating to digital ads, subscriptions and live events while linear TV declines for a fourth year.",
+  "read_mins": 10,
+  "url": "https://www.ey.com/en_in/insights/media-entertainment/stories-scale-and-impact-unlocking-india-s-m-e-economy",
+  "numbers": [
+   [
+    "₹2.78 trillion",
+    "M&E industry revenue, 2025 (+9%)"
+   ],
+   [
+    "₹1.11 trillion",
+    "Digital media, now the largest segment"
+   ],
+   [
+    "63%",
+    "Digital share of ₹1.5 trillion ad market"
+   ],
+   [
+    "₹3.3 trillion",
+    "Projected industry size, 2028"
+   ]
+  ],
+  "summary": [
+   "India's media and entertainment sector grew about 9% to ₹2.78 trillion in 2025; advertising grew 13.5% to ₹1.5 trillion, about 0.41% of GDP.",
+   "Digital media reached ₹1.11 trillion; digital advertising grew 26% to ₹947 billion (63% of all ads) and digital subscriptions grew 60% to ₹163 billion.",
+   "Linear TV fell to ₹617 billion with ad revenue down 10.3% and subscription down 8%, as 11 million pay-TV homes left; online gaming fell 17% after the real-money ban.",
+   "The report projects ₹2.86 trillion in 2026 and ₹3.3 trillion by 2028, with digital at ₹1.64 trillion and live events at ₹196 billion."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "FICCI and EY released 'Stories, scale and impact: Unlocking India's media and entertainment economy' on 24 March 2026. It sizes the Indian M&E sector at ₹2.78 trillion in 2025, up about 9% (₹232 billion) from a 2024 base of roughly ₹2.55 trillion. Digital media, at ₹1.11 trillion, is the largest segment and is now bigger than television and print combined.",
+     "The growth was uneven. Advertising rose 13.5% to ₹1.5 trillion, led by digital ads (+26% to ₹947 billion) and e-commerce and point-of-sale ads (+50% to ₹220 billion). Digital subscriptions rose 60% to ₹163 billion, with 216 million paid video subscriptions across 143 million households. Live events grew about 44% to ₹145 billion, the fastest of any segment.",
+     "The losers were linear. Television fell to ₹617 billion, its fourth year of decline, with ad revenue down 10.3% and subscription revenue down 8% as about 11 million pay-TV households left. Online gaming fell 17%, real-money gaming fell 26% after regulatory disruption, and radio fell 7%. Films had a record ₹205 billion year, with 37 films crossing ₹100 crore, but digital and satellite rights values softened by 8-10%."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The 2025 segment table shows a two-speed industry. The 2028 column shows where EY expects incremental revenue to land."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "2025 (₹ bn)",
+      "2028E (₹ bn)",
+      "2025 growth",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Digital media",
+       "1,110",
+       "1,640",
+       "30%+",
+       "14% CAGR 2025-28"
+      ],
+      [
+       "Television (linear)",
+       "617",
+       "535",
+       "Ads -10.3%, subs -8%",
+       "Fourth year of decline"
+      ],
+      [
+       "Print",
+       "259",
+       "Similar levels",
+       "Ads about +2%",
+       "Stable"
+      ],
+      [
+       "Filmed entertainment",
+       "205",
+       "253",
+       "Theatrical up",
+       "Record year; rights softer"
+      ],
+      [
+       "Online gaming",
+       "195",
+       "n/a",
+       "-17%",
+       "Real-money gaming -26%"
+      ],
+      [
+       "Live events",
+       "145",
+       "196",
+       "+43.5%",
+       "Fastest growing"
+      ],
+      [
+       "Animation and VFX",
+       "105",
+       "n/a",
+       "Mixed",
+       "Cost pressure"
+      ],
+      [
+       "OOH, music, radio",
+       "67 / 59 / 23",
+       "n/a",
+       "+13% / +10% / -7%",
+       "Digital OOH 18% of OOH"
+      ]
+     ],
+     "note": "Source: FICCI-EY M&E Report 2026 via SocialSamosa, EY press release and Open magazine. Segments sum to about ₹2,785 bn because of rounding."
+    }
+   },
+   {
+    "h": "Industry size: slower, steadier growth",
+    "p": [
+     "Growth rebounded to 9% in 2025 after a weak 3.3% in 2024, but the forecast slows to under 3% in 2026 before reaching ₹3.3 trillion in 2028."
+    ],
+    "line": {
+     "title": "Indian M&E industry revenue",
+     "unit": "₹ billion",
+     "points": [
+      [
+       "2023 (derived)",
+       2420
+      ],
+      [
+       "2024 (derived)",
+       2548
+      ],
+      [
+       "2025",
+       2780
+      ],
+      [
+       "2026E",
+       2860
+      ],
+      [
+       "2028E",
+       3300
+      ]
+     ],
+     "note": "Source: FICCI-EY reports 2025 and 2026. 2023 is derived from the 2025 report (₹2.5 trillion less ₹81 billion growth); 2024 is derived from the 2026 report (₹2,780 bn less ₹232 bn growth) and reflects a restatement."
+    }
+   },
+   {
+    "h": "Who grew and who shrank in 2025",
+    "bars": {
+     "title": "Revenue growth by line item, 2025",
+     "unit": "%",
+     "items": [
+      [
+       "Digital subscriptions",
+       60
+      ],
+      [
+       "E-commerce and POS ads",
+       50
+      ],
+      [
+       "Live events",
+       43.5
+      ],
+      [
+       "Digital advertising",
+       26
+      ],
+      [
+       "OOH",
+       13
+      ],
+      [
+       "Music",
+       10
+      ],
+      [
+       "Radio",
+       -7
+      ],
+      [
+       "TV subscription",
+       -8
+      ],
+      [
+       "TV advertising",
+       -10.3
+      ],
+      [
+       "Online gaming",
+       -17
+      ]
+     ],
+     "note": "Source: FICCI-EY M&E Report 2026 via EY press release, SocialSamosa and Open magazine."
+    }
+   },
+   {
+    "h": "Revenue mix, 2025",
+    "share": {
+     "title": "Share of M&E revenue by segment, 2025",
+     "unit": "%",
+     "items": [
+      [
+       "Digital media",
+       39.9
+      ],
+      [
+       "Television",
+       22.2
+      ],
+      [
+       "Print",
+       9.3
+      ],
+      [
+       "Film",
+       7.4
+      ],
+      [
+       "Online gaming",
+       7.0
+      ],
+      [
+       "Others (live events, AVGC, OOH, music, radio)",
+       14.3
+      ]
+     ],
+     "note": "Our calculation on segment sizes summing to ₹2,785 billion (FICCI-EY 2026 via SocialSamosa)."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: profit-pool shift and Porter's five forces",
+    "p": [
+     "Think of M&E as a profit pool moving from scarce distribution to scarce attention. Linear TV and print earned rents because carriage and shelf space were scarce. Digital removes that scarcity, so value moves to whoever owns the audience relationship and the ad-targeting data: platforms, commerce marketplaces and a few scaled streamers. That is why e-commerce ads grew 50% while TV ads fell 10%.",
+     "Five forces explain the margin squeeze on content owners. Buyer power is rising because advertisers can shift budgets in real time to performance channels with measurable return. Substitutes are everywhere: short video, social and gaming compete for the same 1.2 trillion mobile hours. Supplier power is high for top talent and sports rights. The result is revenue growth with weak operating leverage for traditional broadcasters."
+    ],
+    "list": [
+     "Buyer power: over 1 million advertisers now buy digital, many on self-serve auctions that compress CPMs.",
+     "Substitutes: connected-TV homes reached about 40 million, eroding pay-TV (11 million homes lost).",
+     "Supplier power: sports and star talent costs rise faster than ad yields; rights values for films softened 8-10%.",
+     "New entrants: commerce platforms entered advertising and took ₹220 billion of ad revenue.",
+     "Rivalry: regional language content is 56% of OTT consumption, so national players fight on cost of local content.",
+     "Regulation: the real-money gaming ban cut gaming revenue 17% in one year, a clear policy risk."
+    ]
+   },
+   {
+    "h": "Where the next ₹520 billion comes from",
+    "p": [
+     "EY's 2028 projection adds ₹520 billion to the 2025 base. Digital alone adds more than the total, because TV and parts of the rest shrink."
+    ],
+    "bridge": {
+     "title": "M&E industry revenue, 2025 to 2028E",
+     "unit": "₹ billion",
+     "start": 2780,
+     "start_label": "2025",
+     "end_label": "2028E",
+     "items": [
+      [
+       "Digital media",
+       530
+      ],
+      [
+       "Live events",
+       51
+      ],
+      [
+       "Film",
+       48
+      ],
+      [
+       "Television",
+       -82
+      ],
+      [
+       "All other segments (derived)",
+       -27
+      ]
+     ],
+     "note": "Source: FICCI-EY 2026 segment projections via SocialSamosa and Open magazine; 'all other segments' is a derived balancing figure covering print, gaming, OOH, music, radio and AVGC."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Ad market structure. Total advertising of ₹1.5 trillion is about 0.41% of GDP, low against mature markets, so ad-to-GDP expansion is a structural tailwind. Digital took 63% of ads, up from about 50% two years earlier. Within digital, the fastest line is retail media (e-commerce and point-of-sale), which closes the loop between ad exposure and purchase and therefore commands higher effective CPMs and better return on ad spend. SME and long-tail advertisers, at ₹363 billion, are a big share of digital, which makes the pool more fragmented and less cyclical than brand TV budgets.",
+     "Subscription economics. Digital subscriptions grew 60% to ₹163 billion, but 216 million subscriptions across 143 million households implies heavy bundling, often through telecom plans, at low effective ARPU. The unit economics of streaming depend on content amortisation versus subscriber lifetime value; with regional languages at 56% of consumption, content cost per hour is lower but so is ad yield. Pay-TV's 8% subscription decline is the mirror image: cord-cutting moves households to connected TVs, where they watch about 85 hours a month of OTT.",
+     "Forecast maths. The report's 2025-2028 path from ₹2.78 trillion to ₹3.3 trillion implies about a 5.9% CAGR (our arithmetic), while EY cites 'over 7%' CAGR for 2026-2028 excluding online gaming. The gap comes from a weak 2026 (₹2.86 trillion, +2.8%) and the gaming base reset. Digital's 14% CAGR to ₹1.64 trillion means it would be about half of industry revenue by 2028, consistent with the 'new media above 50%' call."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Segment figures come from press coverage of the report; the full PDF could not be accessed, so minor rounding differences are likely.",
+     "The 2024 base is restated: the 2025 report said ₹2.5 trillion, while the 2026 report implies about ₹2.55 trillion.",
+     "Digital ad figures include e-commerce and SME long-tail spend, which some analysts would class as trade promotion rather than media.",
+     "2028 projections assume no further regulatory shocks similar to the real-money gaming ban."
+    ]
+   }
+  ],
+  "so_what": [
+   "The M&E profit pool is moving to platforms that own audience data; content owners without direct-to-consumer reach face falling bargaining power.",
+   "Retail media is the hottest ad format; any business with traffic and transactions can become an ad seller.",
+   "Linear TV's decline is now structural, so broadcasters must manage for cash and pivot sports and content to streaming.",
+   "Live events at 44% growth show that offline attention still monetises when it is scarce."
+  ],
+  "case_angle": "Case prompt: A legacy broadcaster earns 70% of revenue from linear TV, which EY projects to shrink from ₹617 billion to ₹535 billion by 2028. Build a portfolio strategy using a profit-pool map: which channels to harvest for cash, where to invest (streaming, live events, retail-media partnerships), and what revenue mix it needs by 2028 to hold EBITDA flat.",
+  "glossary": [
+   [
+    "M&E",
+    "Media and entertainment: TV, digital, print, film, gaming, live events, OOH, radio, music and animation/VFX."
+   ],
+   [
+    "Retail media",
+    "Advertising sold by e-commerce and retail platforms on their own sites, apps or stores, often tied to purchase data."
+   ],
+   [
+    "CPM",
+    "Cost per mille: the price an advertiser pays per thousand impressions."
+   ],
+   [
+    "Connected TV (CTV)",
+    "A television connected to the internet that streams OTT content, bypassing cable or DTH."
+   ],
+   [
+    "Cord-cutting",
+    "Households cancelling pay-TV subscriptions in favour of streaming or free options."
+   ],
+   [
+    "AVGC",
+    "Animation, visual effects, gaming and comics; a policy grouping in India."
+   ],
+   [
+    "Profit pool",
+    "The total profit earned at each stage of an industry value chain; used to see where value is moving."
+   ],
+   [
+    "CAGR",
+    "Compound annual growth rate: the constant yearly rate that takes a starting value to an ending value over a period."
+   ]
+  ],
+  "sources": [
+   [
+    "EY press release: M&E sector grew 9% to ₹2.78 trillion in 2025",
+    "https://www.ey.com/en_in/newsroom/2026/03/india-s-media-and-entertainment-sector-grew-9-percent-to-inr-2-point-78-trillion-in-2025-driven-by-digital-and-live-experiences-ficci-ey-report"
+   ],
+   [
+    "AI and digital shift reshape India's M&E industry (SocialSamosa)",
+    "https://www.socialsamosa.com/report/ai-digital-shift-reshape-india-me-industry-ficciey-me-report-2026-11258770"
+   ],
+   [
+    "Digital tightens its grip on India's ₹2.78 trillion media market (Open)",
+    "https://openthemagazine.com/branding-marketing-and-advertising/digital-tightens-its-grip-on-indias-278-trillion-media-market"
+   ],
+   [
+    "EY press release 2025: M&E crosses ₹2.5 trillion in 2024",
+    "https://www.ey.com/en_in/newsroom/2025/03/india-s-m-e-sector-crosses-inr-2-point-5-trillion-in-2024-advertising-revenues-surge-by-8-point-1-percent-ficci-ey"
+   ]
+  ]
  }
 ]
