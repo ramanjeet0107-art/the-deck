@@ -1840,7 +1840,7 @@ function todays(){ const dates=[...new Set(ITEMS.map(x=>x.date))].sort().reverse
 function orderDay(t){ const pref=E.topics||[]; const lead=t.find(x=>x.article);
   const rest=t.filter(x=>x!==lead).sort((a,b)=>(pref.includes(b.tag)?1:0)-(pref.includes(a.tag)?1:0)); return lead?[lead,...rest]:rest; }
 function ordered(){ return editions().flatMap(([d,t])=>orderDay(t).map(it=>({...it,_day:d}))); }
-const fullBtn=it=> it.article?`<button class="full" data-art="${esc(it.id)}">Full story ${ic.arrow}</button>`:`<a class="full" href="${esc(it.url||url(it.id))}" target="_blank" rel="noopener" data-fullread="${esc(it.id)}">Full story ${ic.arrow}</a>`;
+const fullBtn=it=>`<button class="full" data-short="${esc(it.id)}">2-min analysis ${ic.arrow}</button>`;
 function renderShorts(){
   const list=ordered(), n=list.length;
   $("#v-shorts").innerHTML=`<div class="feed" id="feed">${list.map((it,i)=>`
@@ -1917,13 +1917,28 @@ function renderCase(){ const v=$("#v-case"); if(!v) return;
 
 
 /* ---------- SHORT DETAIL: tap any short to read its full story ---------- */
-function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return; if(it.article) return openArt(id);
-  const full=(it.full&&it.full.length)?it.full:[it.body];
-  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></div>
-   <div class="dk-w">${it.image?`<div class="dk-img">${pic(it,0)}</div>${it.credit?`<p class="cred2">Photo: ${esc(it.credit)}</p>`:""}`:""}<p class="kick">${esc(it.tag)} · ${esc(fmtD(it.date))}</p><h1>${esc(it.title)}</h1>
-   ${full.map(p=>`<p>${esc(p)}</p>`).join("")}<div class="why"><b>Why it matters</b>${esc(it.why)}</div>
-   ${it.url?`<p class="srcl">Source: <a href="${esc(it.url)}" target="_blank" rel="noopener">read the original report</a></p>`:""}</div>`;
-  $("#dk").classList.add("on"); $("#dk").scrollTop=0; }
+function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return;
+  if(it.article&&!it.analysis) return openArt(id);
+  const an=it.analysis&&it.analysis.sections&&it.analysis.sections.length?it.analysis.sections:
+    [{h:"What happened",p:(it.full&&it.full.length)?it.full:[it.body]}];
+  const words=an.reduce((n,s)=>n+(s.p||[]).join(" ").split(/\s+/).length+(s.list||[]).join(" ").split(/\s+/).length,0)+(it.body||"").split(/\s+/).length;
+  const mins=Math.max(2,Math.round(words/200));
+  const rel=ITEMS.filter(x=>x.tag===it.tag&&x.id!==id).slice(0,3);
+  const src=it.url||"";
+  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button><i class="dk-prog" id="dkProg"></i></div>
+   <article class="dk-w an">
+    ${it.image?`<div class="dk-img">${pic(it,0)}</div>${it.credit?`<p class="cred2">Photo: ${esc(it.credit)}</p>`:""}`:""}
+    <p class="kick">${esc(it.tag)} · ${esc(fmtD(it.date))} · ${mins} min read</p>
+    <h1>${esc(it.title)}</h1>
+    <p class="stand">${esc(it.body)}</p>
+    ${an.map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
+    <div class="box"><b>Why it matters</b><p>${esc(it.why)}</p></div>
+    ${it.article?`<button class="cta" data-art="${esc(id)}">Read the full analysis →</button>`:src?`<a class="cta" href="${esc(src)}" target="_blank" rel="noopener">Read the full report →</a><p class="tn">Opens the original source</p>`:""}
+    <div class="dk-acts"><button class="btn o" data-copy="${esc(id)}">Copy link to share</button></div>
+    ${rel.length?`<div class="sech"><h3>More in ${esc(it.tag)}</h3></div>${rel.map(r=>`<button class="rrow" data-short="${esc(r.id)}"><p class="kick">${esc(fmtD(r.date))}</p><h4>${esc(r.title)}</h4></button>`).join("")}`:""}
+   </article>`;
+  $("#dk").classList.add("on"); $("#dk").scrollTop=0; dkProg(); }
+function dkProg(){ const d=$("#dk"), b=$("#dkProg"); if(!b) return; const h=d.scrollHeight-d.clientHeight; b.style.width=(h>0?Math.min(100,d.scrollTop/h*100):0)+"%"; }
 const fmtD=d=>{ try{ return new Date(d+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); }catch(e){ return d; } };
 const nextEd=()=>{ const n=new Date(); const t=new Date(n); t.setHours(7,0,0,0); if(n>=t) t.setDate(t.getDate()+1); return (t.getDate()===n.getDate()?"today":"tomorrow")+", 7:00 AM"; };
 
@@ -2062,6 +2077,7 @@ document.addEventListener("click",e=>{
   else if(d.fullread){ if(!E.read[today()]){ E.read[today()]=d.fullread; addXP(10,"story read"); } }
 });
 window.addEventListener("resize",()=>{ if($("#v-shorts").classList.contains("on")) sizeFeed(); });
+$("#dk").addEventListener("scroll",dkProg,{passive:true});
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeSheet();
   if($("#v-shorts").classList.contains("on")&&(e.key==="ArrowDown"||e.key==="ArrowUp")&&!$("#article").classList.contains("open")){ e.preventDefault(); const f=$("#feed"); f.scrollBy({top:(e.key==="ArrowDown"?1:-1)*f.clientHeight,behavior:"smooth"}); } });
 
@@ -2359,5 +2375,17 @@ html,body{background:var(--canvas)}
 .daybrk p:last-child{color:var(--ink2)}
 </style>
 <style>img.lg{object-fit:contain!important;padding:22px 18%;background:#fff}</style>
+<style>
+/* v8 reader */
+.dk-bar{position:sticky}
+.dk-prog{position:absolute;left:0;bottom:-1px;height:2px;background:var(--claret);width:0;font-style:normal}
+.an h1{font-size:31px;line-height:1.1;margin-bottom:10px}
+.stand{font-family:var(--serif)!important;font-size:19px!important;line-height:1.5!important;color:var(--ink2);padding-bottom:16px;border-bottom:1px solid var(--rule);margin-bottom:4px!important}
+.an h2{font-size:20px!important}
+.cta{display:flex;align-items:center;justify-content:center;width:100%;height:52px;margin:22px 0 4px;background:var(--ink);color:var(--paper);font-weight:600;font-size:15.5px;text-decoration:none}
+.dk-acts{margin:10px 0 6px}.dk-acts .btn{width:100%;margin:0;height:44px;background:transparent;border:1px solid var(--rule)}
+.an .tn{text-align:center}
+.full{white-space:nowrap}
+</style>
 </body>
 </html>

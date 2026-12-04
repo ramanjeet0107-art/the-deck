@@ -7,7 +7,36 @@
   "body": "Mahanagar Gas raised CNG in Mumbai by ₹1 a kg, to about ₹90. That's roughly a 1% rise. A cab driver burning 10 kg a day pays about ₹300 more a month. Drivers can't swap vehicles overnight, so most will simply pay.",
   "why": "Demand is inelastic in the short run. The real test comes when drivers buy their next vehicle.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/cng-hike"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/cng-hike",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Mahanagar Gas raised the price of CNG in Mumbai by ₹1 a kg, taking it to about ₹90. On paper that is a 1% increase, small enough to escape most headlines.",
+      "For a cab driver who burns around 10 kg a day, it adds roughly ₹300 a month. That is real money for a driver, but not enough to make anyone sell a CNG car tomorrow."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Price elasticity of demand. In the short run demand is inelastic: drivers are locked into CNG vehicles, so volumes barely move and the hike lifts revenue almost one-for-one. The real test is the long run, when the next vehicle is bought."
+     ],
+     "list": [
+      "Short run: absorb the hike, little switching",
+      "Medium run: drivers push part of it to fares",
+      "Long run: compare per-km cost of CNG, petrol and EVs at the next purchase"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How often small hikes repeat: frequency matters more than size",
+      "The per-km gap between CNG and EVs for fleets"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "kfc-merger",
@@ -17,7 +46,36 @@
   "body": "Devyani International and Sapphire Foods both run KFC and Pizza Hut outlets in India. Now they are becoming one company with 3,000+ stores. The pitch: one supply chain, one tech stack, one negotiating table with landlords and suppliers.",
   "why": "Cost synergies arrive fast. Revenue synergies take years and are where most mergers disappoint.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/kfc-merger"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/kfc-merger",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Devyani International and Sapphire Foods both run KFC and Pizza Hut outlets in India for the brand owner. They are combining into one operator with more than 3,000 stores.",
+      "The logic is scale: one supply chain, one technology stack and one negotiating table with landlords, aggregators and suppliers."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Merger synergies. Cost synergies, such as procurement, overheads and logistics, are within management's control and show up first. Revenue synergies, such as better store placement or cross-selling, depend on customers and usually arrive later and smaller than promised."
+     ],
+     "list": [
+      "Separate cost synergies from revenue synergies",
+      "Net synergies of one-time integration costs",
+      "Check the swap ratio: who gives up value to whom"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Store closures where outlets overlap",
+      "Margin trend over the first eight quarters after closing"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "tata-kuno",
@@ -27,7 +85,36 @@
   "body": "Tata is building a mid-size electric SUV. The hard question isn't the car, it's the customer. Will it win buyers from rivals, or simply steal sales from Tata's own Nexon EV?",
   "why": "Cannibalisation can quietly wipe out a launch's profit. Always count the sales you take from yourself.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/tata-kuno"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/tata-kuno",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Tata is preparing a mid-size electric SUV. On the surface it is a product launch. Underneath it is a question about which customers the car is really for.",
+      "Some buyers will come from rivals. Others will simply switch from Tata's own Nexon EV, which adds nothing to group profit."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Cannibalisation. Net incremental sales equal new sales minus the sales taken from your own products. A launch can look like a hit on volume and still be weak on profit if most buyers were already Tata customers."
+     ],
+     "list": [
+      "Estimate the share of buyers coming from Tata's own range",
+      "Compare the margin per unit on the new and old models",
+      "Use the Ansoff matrix: existing market, new product"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Pricing gap to the Nexon EV",
+      "Waiting periods and charging partnerships"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "swiggy-2025",
@@ -37,7 +124,36 @@
   "body": "Swiggy's annual report on how India ordered in 2025 is a goldmine. Biryani tops the charts again, late-night orders keep growing and quick commerce is changing how cities shop.",
   "why": "Consumer reports reveal demand patterns. Read them for peaks, habits and which categories are growing.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/swiggy-2025"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/swiggy-2025",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Swiggy's annual 'How India Swiggy'd' report shows what India ordered in 2025. Biryani tops the list again, late-night orders keep growing and quick commerce is reshaping how cities shop for daily needs.",
+      "Reports like this are marketing, but they also reveal demand patterns a strategist can use."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Reading consumer data like a consultant. Look for peaks (time of day, festivals), habits (repeat items, basket size) and fast-growing categories, then ask what each means for capacity, pricing and partnerships."
+     ],
+     "list": [
+      "Peak-hour demand drives rider and kitchen capacity",
+      "Category growth shows where to invest",
+      "Repeat orders signal pricing power"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether growth is coming from food or quick commerce",
+      "Average order value trends, not just order counts"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "jio-free-data",
@@ -47,7 +163,36 @@
   "body": "In 2016, Jio launched with free calls and 4G data for months and signed up around 100 million users in under six months. Rivals had to slash prices. Vodafone and Idea merged and smaller players exited.",
   "why": "With deep pockets and a lower cost base, price becomes a weapon. That's penetration pricing.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/jio-free-data"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/jio-free-data",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2016 Reliance Jio launched with free calls and free 4G data for months. It signed up around 100 million users in under six months, one of the fastest ramp-ups in telecom history.",
+      "Rivals had to cut prices sharply. Vodafone and Idea merged and several smaller operators left the market."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Penetration pricing. Enter at a very low price to win share quickly, then earn it back. It works only with deep pockets, a structurally lower cost base, sticky customers and rivals who cannot match without hurting their own revenue."
+     ],
+     "list": [
+      "Jio had no legacy voice business to protect",
+      "An all-4G network meant lower cost per GB",
+      "Incumbents faced the innovator's dilemma"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "ARPU: the average revenue per user as tariffs rise",
+      "How far the industry can push prices with only three players"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "zomato-blinkit",
@@ -57,7 +202,36 @@
   "body": "In 2022, Zomato bought Blinkit in an all-stock deal worth about ₹4,447 crore. Investors hated it, because Blinkit was losing money. The bet was that 10-minute grocery delivery could outgrow food delivery.",
   "why": "Good adjacencies share customers, capabilities and costs with the core. Watch orders per dark store.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/zomato-blinkit"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/zomato-blinkit",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2022 Zomato agreed to buy Blinkit in an all-stock deal worth about ₹4,447 crore. Investors were sceptical: Blinkit was losing money and Zomato's own shares were falling.",
+      "The bet was that quick commerce, groceries in 10 to 15 minutes, could grow bigger than food delivery."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Adjacency growth. A good adjacency shares customers, capabilities, channels and costs with the core business. Blinkit used the same app users, the same delivery know-how and the same urban demand."
+     ],
+     "list": [
+      "Same customers: urban smartphone users",
+      "Same capability: last-mile delivery",
+      "Key metric: orders per dark store per day"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Competition from Swiggy Instamart and Zepto",
+      "When dark stores turn contribution-positive"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "walmart-flipkart",
@@ -67,7 +241,36 @@
   "body": "In 2018, Walmart bought about 77% of Flipkart. India's rules made a marketplace the practical way in. Walmart got customers, logistics, a brand and PhonePe in one deal, while blocking Amazon from running away with the market.",
   "why": "When speed matters and a leader is for sale, buying usually beats building.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/walmart-flipkart"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/walmart-flipkart",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2018 Walmart paid about $16 billion for roughly 77% of Flipkart. Indian rules made buying a marketplace the practical way into online retail.",
+      "In one deal Walmart got customers, logistics, a trusted brand and the payments app PhonePe, while slowing Amazon."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Build, buy or partner. Building is slow, partnering shares control, buying is fastest but costs a premium. When speed matters and a clear leader is available, buying usually wins."
+     ],
+     "list": [
+      "Price reflected option value, not current profits",
+      "Side assets like PhonePe can be worth as much as the core",
+      "Integration risk sits in culture and decision rights"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Flipkart's path to profitability",
+      "Value unlocked by separating PhonePe"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "maggi-crisis",
@@ -77,7 +280,36 @@
   "body": "In 2015, the food regulator banned Maggi. Nestlé destroyed tens of thousands of tonnes of stock and its share collapsed. It returned in November 2015 after fresh tests and won back much of its share within a year or two.",
   "why": "Brand trust is a savings account you draw on in a crisis. Respond fast: contain, communicate, correct.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/maggi-crisis"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/maggi-crisis",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2015 the food regulator banned Maggi over test results and labelling. Nestlé pulled and destroyed tens of thousands of tonnes of stock, and its market share collapsed.",
+      "Maggi returned in November 2015 after fresh tests and won back much of its share within a year or two."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Crisis response: contain, communicate, correct, come back. Nestlé's early defensive tone hurt; the recovery worked because years of brand trust acted like savings it could draw on."
+     ],
+     "list": [
+      "Show concern for customers before defending the product",
+      "Use independent testing to rebuild trust",
+      "Plan the relaunch story, not just the return to shelves"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How brands prepare regulatory response plans",
+      "Share recovery curves after product recalls"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "nokia-fall",
@@ -87,7 +319,36 @@
   "body": "Around 2007, Nokia sold roughly four in ten phones worldwide. The iPhone and Android moved the game from hardware to apps and ecosystems. Nokia stayed with Symbian too long, and in 2013 sold its phone business to Microsoft.",
   "why": "When the basis of competition shifts, yesterday's strengths can become today's anchors.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/nokia-fall"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/nokia-fall",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Around 2007 Nokia sold roughly four in ten mobile phones worldwide. The iPhone and Android moved competition from hardware to software, apps and ecosystems.",
+      "Nokia stayed with Symbian too long, then bet on Windows Phone. In 2013 it sold its phone business to Microsoft."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "The basis of competition. When what customers choose on changes, old strengths can become irrelevant. Nokia was excellent at cheap, durable hardware, but smartphones were won by developer ecosystems and network effects."
+     ],
+     "list": [
+      "Ask what customers now value",
+      "Check which capabilities still matter",
+      "Leaders often see change early but move late"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which incumbents face a similar shift today",
+      "How platform players lock in developers"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "netflix-self-disruption",
@@ -97,7 +358,36 @@
   "body": "Netflix began by mailing DVDs. In 2007 it launched streaming, knowing it would eat the DVD business. When studios pulled their content, Netflix started making its own shows.",
   "why": "If your business will be disrupted, it's better to do it yourself. Fund today, tomorrow and the day after.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/netflix-self-disruption"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/netflix-self-disruption",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Netflix began by mailing DVDs. In 2007 it launched streaming, knowing it would eventually eat the DVD business.",
+      "When studios pulled content for their own services, Netflix started producing its own shows, moving up the value chain."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Self-disruption and the three horizons: defend today's core, build the emerging business and seed future options at the same time. Most companies fund only the first."
+     ],
+     "list": [
+      "Move before the core declines, not after",
+      "Bring customers along: the 2011 Qwikster split backfired",
+      "Owning content reduces dependence on suppliers"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Advertising tiers and password-sharing rules",
+      "Content spend as a share of revenue"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "amul-cooperative",
@@ -107,7 +397,36 @@
   "body": "Amul began in 1946 in Anand, Gujarat, as a farmers' cooperative. Village societies collect milk, district unions process it and a state federation markets it. Farmers own it, so profits flow back to them.",
   "why": "Who owns the value chain decides who earns the margin.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/amul-cooperative"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/amul-cooperative",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Amul began in 1946 in Anand, Gujarat, as a cooperative of milk farmers. It grew into India's best-known food brand.",
+      "Because farmers own it, profits flow back to them; it is often said they receive around 70–80% of what consumers pay."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Value chain economics. Village societies collect milk, district unions process it, and a state federation markets it under one brand. Each tier does what it does best, giving small farmers big-company scale."
+     ],
+     "list": [
+      "Cutting intermediaries changes who earns the margin",
+      "Aggregation gives small suppliers bargaining power",
+      "Affordable pricing competes on volume"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Expansion into new states and categories",
+      "Competition from private dairies in value-added products"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "birla-opus-paints",
@@ -117,7 +436,36 @@
   "body": "In 2024, the Aditya Birla Group launched Birla Opus paints with a planned investment of about ₹10,000 crore. It is going after a market long led by Asian Paints, whose real moat is its dealer network and fast restocking.",
   "why": "Entry battles are won at the dealer counter, not just in TV ads.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/birla-opus-paints"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/birla-opus-paints",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2024 the Aditya Birla Group launched Birla Opus paints with a planned investment of about ₹10,000 crore, targeting a market long led by Asian Paints.",
+      "The leader's moat is not only its brand but its dealer network and very fast restocking."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Porter's five forces. The threat of entry was low because of capital and distribution needs, until a cash-rich group arrived. The battle is fought at the dealer counter and with painters, not just on TV."
+     ],
+     "list": [
+      "Entrants win dealers with margins, credit and tinting machines",
+      "Incumbents respond with fighter brands and dealer loyalty schemes",
+      "Watch whether industry margins fall for good"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Dealer count and market share each quarter",
+      "Price cuts or discounts by the leader"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "air-india-turnaround",
@@ -127,7 +475,36 @@
   "body": "Tata won Air India back in 2021 for about ₹18,000 crore, mostly by taking on debt. It merged Vistara into Air India and AirAsia India into Air India Express, and ordered around 470 new aircraft.",
   "why": "Turnarounds go stabilise, simplify, modernise, rebuild culture, then grow. Airline mergers are the hardest kind.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/air-india-turnaround"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/air-india-turnaround",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Tata won Air India back in 2021 for about ₹18,000 crore, mostly by taking on debt. It then merged Vistara into Air India and AirAsia India into Air India Express.",
+      "It also ordered around 470 new aircraft to modernise the fleet."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "The turnaround playbook: stabilise, simplify, modernise, rebuild culture, then grow. Airline mergers are among the hardest integrations: crews, unions, IT systems and loyalty programmes must combine without disrupting flights."
+     ],
+     "list": [
+      "Cost synergies come before revenue synergies",
+      "Two clear brands: full-service and low-cost",
+      "Key metrics: yield and load factor"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "On-time performance and service consistency",
+      "Losses narrowing as new aircraft arrive"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "reliance-disney",
@@ -137,7 +514,36 @@
   "body": "In 2024, Reliance's Viacom18 and Disney Star combined their Indian media businesses, valued at about $8.5 billion. JioCinema and Disney+ Hotstar became one app, JioHotstar.",
   "why": "When everyone is losing money bidding for the same content, combining can beat competing.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/reliance-disney"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/reliance-disney",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2024 Reliance's Viacom18 and Disney Star combined their Indian media businesses, valued at about $8.5 billion. Reliance controls the combined company and Disney keeps a minority stake.",
+      "JioCinema and Disney+ Hotstar were merged into one app, JioHotstar."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Horizontal merger logic. Two rivals bidding for the same expensive sports rights and losing money can create more value together: fewer bidding wars, one tech platform and more reach to sell to advertisers."
+     ],
+     "list": [
+      "Advertising, not subscriptions, drives Indian streaming",
+      "Sports rights are the biggest cost line",
+      "Regulators watch for market power in ads and rights"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Pricing of cricket rights in the next auction",
+      "Subscription price changes on the merged app"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "apple-india-manufacturing",
@@ -147,7 +553,36 @@
   "body": "Covid lockdowns and US–China tensions showed the risk of making almost every iPhone in China. Apple's partners, including Foxconn and Tata Electronics, have expanded iPhone assembly in India, helped by the PLI scheme.",
   "why": "Supply chains now balance cost against resilience: just-in-case, not only just-in-time.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/apple-india-manufacturing"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/apple-india-manufacturing",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Covid lockdowns and US–China tensions showed the risk of assembling almost every iPhone in China. Apple's partners, including Foxconn and Tata Electronics, have expanded iPhone assembly in India.",
+      "India's production-linked incentive scheme pays manufacturers for extra output."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Supply chain resilience. Firms now balance lowest cost against risk: 'just in case' alongside 'just in time'. Final assembly moves first; the hard part is moving the supplier ecosystem of screens, batteries and parts."
+     ],
+     "list": [
+      "Compare total landed cost, not just labour cost",
+      "Track local value addition, not only assembly",
+      "Incentives help, but supplier depth decides"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Share of iPhones made in India each year",
+      "Component suppliers setting up local plants"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "byjus-collapse",
@@ -157,7 +592,36 @@
   "body": "Byju's was valued at around $22 billion in 2022. It grew fast during Covid and spent heavily on acquisitions and marketing. Then came delayed results, an auditor's exit and a court fight over a $1.2 billion loan.",
   "why": "Growth funded only by new capital, without strong governance, breaks when the market turns.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/byjus-collapse"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/byjus-collapse",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Byju's was valued at around $22 billion in 2022 and grew fast during Covid, spending heavily on acquisitions and marketing.",
+      "Then came delayed accounts, an auditor's exit and a court fight over a $1.2 billion loan. By 2024 it was in insolvency proceedings."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Unit economics and governance. Growth only scales if each customer is profitable: lifetime value should be well above the cost of acquiring a customer. Heavy sales and ad spend pushed acquisition costs up just as post-Covid demand fell."
+     ],
+     "list": [
+      "Growth funded only by new capital is fragile",
+      "Acquisitions need integration, not just announcements",
+      "Weak financial controls remove the safety buffer"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How investors now test ed-tech unit economics",
+      "Outcome of the insolvency process"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "dmart-model",
@@ -167,7 +631,36 @@
   "body": "DMart mostly owns its stores, sells a focused range of daily essentials at everyday low prices and pays suppliers quickly. Stock moves fast, so less cash is stuck on shelves and suppliers give better prices.",
   "why": "Fast inventory turns create a flywheel: lower costs, lower prices, more shoppers.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/dmart-model"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/dmart-model",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "DMart, run by Avenue Supermarts, mostly owns its stores, sells a focused range of daily essentials at everyday low prices and spends little on advertising.",
+      "It pays suppliers quickly, and suppliers reward that with better prices."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Everyday low pricing and inventory turnover. Fast-moving essentials sell quickly, so less cash is stuck on shelves. Early payment earns lower supplier prices, which funds lower shelf prices and more footfall: a flywheel."
+     ],
+     "list": [
+      "Owning stores lowers long-run occupancy cost",
+      "Fewer products, sold in large volumes",
+      "Revenue per square foot is the key store metric"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Competition from quick commerce for top-up shopping",
+      "Pace of new store openings"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "tata-starbucks",
@@ -177,7 +670,36 @@
   "body": "Starbucks entered India in 2012 through a 50:50 joint venture with Tata. Tata brought local knowledge, property access and coffee sourcing. Starbucks brought the brand and the store playbook.",
   "why": "A JV works when each partner brings what the other can't easily build.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/tata-starbucks"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/tata-starbucks",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Starbucks entered India in 2012 through a 50:50 joint venture with Tata, opening its first store in Mumbai.",
+      "Tata brought local knowledge, property access and coffee sourcing; Starbucks brought the brand and store playbook."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Market entry modes: export, licensing or franchising, joint venture, or a wholly owned subsidiary. A joint venture trades some control for local know-how and shared risk."
+     ],
+     "list": [
+      "JVs work when each partner brings what the other can't build",
+      "Agree how to settle disputes and exit on day one",
+      "Localise the menu without diluting the brand"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Store economics in smaller cities",
+      "Price positioning against local café chains"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "indigo-low-cost",
@@ -187,7 +709,36 @@
   "body": "IndiGo started in 2006 and now carries more than half of India's domestic flyers. It flies mainly one aircraft family, turns planes around fast and keeps costs low. Flashier rivals like Kingfisher and Jet went bust.",
   "why": "In a commodity market, the lowest-cost operator survives the fare wars.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/indigo-low-cost"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/indigo-low-cost",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "IndiGo started flying in 2006 and now carries more than half of India's domestic passengers.",
+      "It flies mainly one aircraft family, turns planes around quickly and keeps costs low, while flashier rivals like Kingfisher and Jet Airways went bust."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Cost leadership. In a commodity market the lowest-cost operator survives fare wars. The airline metric is cost per available seat-km against revenue per available seat-km."
+     ],
+     "list": [
+      "One aircraft type simplifies crews and maintenance",
+      "High aircraft utilisation spreads fixed costs",
+      "Large aircraft orders earn big discounts"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Fuel prices and the rupee",
+      "International expansion and wide-body aircraft"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "nykaa-model",
@@ -197,6 +748,35 @@
   "body": "Falguni Nayar founded Nykaa in 2012. Unlike most marketplaces, it holds its own stock, which helps guarantee genuine products. It was profitable at its 2021 IPO, then added its own brands and physical stores.",
   "why": "In high-trust categories, owning inventory can beat the asset-light marketplace.",
   "image": "",
-  "url": "https://ramanjeets-newsletter.beehiiv.com/p/nykaa-model"
+  "url": "https://ramanjeets-newsletter.beehiiv.com/p/nykaa-model",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Falguni Nayar founded Nykaa in 2012. Unlike most marketplaces, it buys and holds its own stock, which helps it guarantee genuine products in a category prone to fakes.",
+      "It was profitable at its 2021 IPO, then added its own brands and physical stores."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Marketplace versus inventory model. Holding stock ties up cash but gives control over quality and better margins. In high-trust, high-margin categories like beauty, the inventory model can win."
+     ],
+     "list": [
+      "Private labels earn more than resale",
+      "Stores let customers try, then reorder online",
+      "Content lowers marketing costs"
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Profitability of the fashion business",
+      "Competition from quick-commerce beauty delivery"
+     ]
+    }
+   ]
+  }
  }
 ]
