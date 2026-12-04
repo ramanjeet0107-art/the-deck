@@ -6969,5 +6969,1029 @@
     "https://www.mckinsey.com/industries/financial-services/our-insights/indias-new-insurance-track-the-marathon-becomes-an-ai-led-decathlon"
    ]
   ]
+ },
+ {
+  "id": "ultratech-q2-fy27-volume-led-cost-squeeze",
+  "added": "2026-12-04",
+  "title": "UltraTech Q2 FY27: volumes up 13.8% and PAT up 21%, but a 24% jump in power and fuel keeps EBITDA margin near 16%",
+  "publisher": "UltraTech Cement Ltd (Aditya Birla Group), quarterly results",
+  "published": "Oct 2026",
+  "sector": "Cement",
+  "kicker": "India's largest cement maker is winning on tonnes and utilisation, while fuel and raw-material inflation absorbs most of the price gain.",
+  "read_mins": 10,
+  "url": "https://www.adityabirla.com/media/press-releases/ultratech-delivers-strong-q2-fy27-performance-net-sales-up-189-pat-up-213-domestic-volumes-up-138/",
+  "numbers": [
+   [
+    "₹23,024 cr",
+    "Net sales (+18.9% YoY)"
+   ],
+   [
+    "35.94 mt",
+    "Domestic grey cement volume (+13.8%)"
+   ],
+   [
+    "71%",
+    "Capacity utilisation (66% a year ago)"
+   ],
+   [
+    "204.7 mtpa",
+    "Domestic grey capacity; 240+ by Mar 2028"
+   ]
+  ],
+  "summary": [
+   "Consolidated net sales rose 18.9% to ₹23,024 crore and PAT rose 21.3% to ₹1,501 crore in the September 2026 quarter.",
+   "Domestic grey cement volume grew 13.8% to 35.94 million tonnes, against industry demand growth that management put close to 10%. Utilisation rose to 71% from 66%.",
+   "Cost inflation was steep. Power and fuel rose 24%, raw materials 24.4% and freight 16.5%. PBIDT grew slower than sales, so margin on net sales slipped to 16.6% from 16.9%.",
+   "Capacity reached 204.7 mtpa domestic and 210.1 mtpa global after 4.6 mtpa was added in the quarter. H1 capex was ₹5,769 crore and gross borrowings rose to ₹28,411 crore."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "UltraTech reported Q2 FY27 (quarter to 30 September 2026) on 19 October 2026. Net sales were ₹23,024 crore, up 18.9% from ₹19,371 crore. PBIDT was ₹3,832 crore, up 17.3%. PAT was ₹1,501 crore, up 21.3%. Domestic grey cement volume was 35.94 mt against 31.58 mt a year ago.",
+     "The quarter is the monsoon trough. Revenue fell about 5.5% QoQ and EBITDA fell about 26% QoQ. Trade prices averaged 1% to 1.5% lower than Q1. Management said prices rose 7% to 10% per bag in the second half of September. October spot prices were about 5% above the Q2 average.",
+     "The company commissioned 3.6 mtpa of greenfield integrated capacity at Petnikota, Andhra Pradesh, and 1 mtpa of debottlenecking at three units. Domestic capacity is now 204.7 mtpa. The target is 240+ mtpa by March 2028. It also commissioned its first wires and cables plant at Jhagadia, Gujarat, under the Ultravolt brand."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Volume did the work. Costs grew faster than sales on three of five lines, so operating leverage from higher utilisation was mostly spent on input inflation."
+    ],
+    "table": {
+     "head": [
+      "Metric (consolidated)",
+      "Q2 FY26",
+      "Q2 FY27",
+      "YoY"
+     ],
+     "rows": [
+      [
+       "Revenue from operations (₹ cr)",
+       "19,607",
+       "23,295",
+       "+18.8%"
+      ],
+      [
+       "Net sales (₹ cr)",
+       "19,371",
+       "23,024",
+       "+18.9%"
+      ],
+      [
+       "PBIDT incl. other income (₹ cr)",
+       "3,268",
+       "3,832",
+       "+17.3%"
+      ],
+      [
+       "EBITDA ex other income (₹ cr)",
+       "~3,094",
+       "3,721",
+       "+20.3%"
+      ],
+      [
+       "PAT (₹ cr)",
+       "1,238",
+       "1,501",
+       "+21.3%"
+      ],
+      [
+       "Domestic grey volume (mt)",
+       "31.58",
+       "35.94",
+       "+13.8%"
+      ],
+      [
+       "Capacity utilisation",
+       "66%",
+       "71%",
+       "+5 pts"
+      ],
+      [
+       "Realisation (₹/t)",
+       "~6,134",
+       "6,406",
+       "+4.4%"
+      ]
+     ],
+     "note": "Source: UltraTech/Aditya Birla Group press release (Oct 2026); Business Standard; CompoundingAI results analysis for EBITDA ex other income and realisation. Values marked ~ are back-calculated from stated growth rates."
+    }
+   },
+   {
+    "h": "Cost lines grew faster than the top line",
+    "p": [
+     "Energy and raw materials outran net sales growth. Only employee cost showed clear operating leverage."
+    ],
+    "bars": {
+     "title": "YoY growth by line, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Raw materials",
+       24.4
+      ],
+      [
+       "Power and fuel",
+       24.0
+      ],
+      [
+       "Finance cost",
+       20.1
+      ],
+      [
+       "Net sales",
+       18.9
+      ],
+      [
+       "Freight",
+       16.5
+      ],
+      [
+       "Domestic volume",
+       13.8
+      ],
+      [
+       "Employee cost",
+       9.3
+      ]
+     ],
+     "note": "Source: Business Standard report on UltraTech Q2 FY27 filing; UltraTech press release (Oct 2026)."
+    }
+   },
+   {
+    "h": "Where the cost rupee goes",
+    "share": {
+     "title": "Total expenses by line, Q2 FY27 (₹21,339 cr)",
+     "unit": "%",
+     "items": [
+      [
+       "Power and fuel",
+       25.8
+      ],
+      [
+       "Freight and forwarding",
+       22.5
+      ],
+      [
+       "Raw materials",
+       19.7
+      ],
+      [
+       "Employee cost",
+       5.5
+      ],
+      [
+       "Finance cost",
+       2.6
+      ],
+      [
+       "Other (incl. depreciation, other expenses)",
+       23.9
+      ]
+     ],
+     "note": "Source: Business Standard, from the Q2 FY27 filing (₹5,511 / 4,810 / 4,208 / 1,163 / 552 cr). Other is the residual of total expenses; our calculation."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: operating leverage in a fixed-cost business",
+    "p": [
+     "Cement is a high fixed-cost, regional business. Kilns, grinding units and plant staff cost about the same at 66% or 71% utilisation. So each extra tonne should carry a high contribution margin. That is the operating leverage case for a volume leader.",
+     "Q2 FY27 shows the limit of that logic. Variable costs per tonne rose because fuel and materials inflated about 13% YoY. Contribution per tonne then grew only modestly: EBITDA per tonne rose to about ₹1,035 from about ₹980. Fixed-cost absorption helped, but variable-cost inflation took most of the gain."
+    ],
+    "list": [
+     "Volume growth of 13.8% vs industry near 10% implies market-share gain, helped by acquired capacity (India Cements, Kesoram) ramping up.",
+     "Realisation rose 4.4% YoY to ₹6,406/t, well below power and fuel cost growth of 24%.",
+     "Employee cost grew 9.3% against 13.8% volume growth: clear fixed-cost absorption.",
+     "Finance cost grew 20.1% as borrowings rose 24.7% in six months to fund capex.",
+     "Green power at 48% of the mix is a structural cost hedge against imported pet coke and coal.",
+     "Regional mix matters: North grew high double digits and South 15% to 20%, while East grew only about 5%."
+    ]
+   },
+   {
+    "h": "How EBITDA moved from Q2 FY26 to Q2 FY27",
+    "p": [
+     "Revenue added about ₹3,688 crore. Four cost lines took back about ₹2,672 crore, and other operating expense took the rest."
+    ],
+    "bridge": {
+     "title": "EBITDA (ex other income) bridge, ₹ crore",
+     "unit": "₹ cr",
+     "start": 3094.4,
+     "start_label": "Q2 FY26 EBITDA",
+     "end_label": "Q2 FY27 EBITDA",
+     "items": [
+      [
+       "Revenue growth",
+       3688.1
+      ],
+      [
+       "Power and fuel",
+       -1066.7
+      ],
+      [
+       "Raw materials",
+       -825.4
+      ],
+      [
+       "Freight",
+       -681.2
+      ],
+      [
+       "Employee cost",
+       -99.0
+      ],
+      [
+       "Other operating costs",
+       -388.9
+      ]
+     ],
+     "note": "Our decomposition from reported Q2 FY27 line items and stated YoY growth rates (Business Standard; CompoundingAI). Q2 FY26 values are back-calculated; other operating costs is the balancing item."
+    }
+   },
+   {
+    "h": "Capital allocation in H1 FY27",
+    "p": [
+     "Operating cash covered capex but not the dividend. The gap was funded with debt."
+    ],
+    "bars": {
+     "title": "H1 FY27 cash flows",
+     "unit": "₹ cr",
+     "items": [
+      [
+       "Operating cash flow",
+       6909.7
+      ],
+      [
+       "Capex",
+       5768.9
+      ],
+      [
+       "Dividend paid",
+       7043.6
+      ],
+      [
+       "Debt raised",
+       5521.0
+      ],
+      [
+       "Inventory build",
+       1701.4
+      ],
+      [
+       "Free cash flow",
+       1140.8
+      ]
+     ],
+     "note": "Source: CompoundingAI analysis of UltraTech H1 FY27 cash flow statement (Oct 2026). FCF = CFO minus capex."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Two EBITDA figures circulate. The press release reports PBIDT of ₹3,832 crore, which includes other income of about ₹111 crore. Reported EBITDA excluding other income is ₹3,721 crore, a 16.0% margin on revenue from operations, up about 19 bps YoY. On net sales, PBIDT margin fell to 16.6% from 16.9%. The direction of margin depends on the definition, so compare like with like.",
+     "Unit economics: realisation of ₹6,406/t and EBITDA of about ₹1,035/t imply an EBITDA-to-realisation ratio of about 16%. Management cited fuel cost per bag rising from ₹45 to ₹51.50 and a fuel rate of about ₹2.09 per kcal. Power and fuel rose to 23.7% of revenue from 22.7%, and materials to 18.1% from 17.3%. Thermal substitution rate is about 7.2%, so alternative fuels are still a small lever.",
+     "Balance sheet: gross borrowings reached ₹28,411 crore, up 24.7% in six months. Debt-to-equity rose to 0.37 from 0.28 at FY26 end, and DSCR fell to 2.02 from 3.39. H1 capex was ₹5,769 crore, and H1 CFO/PAT was 1.68x. Capex intensity stays high until the 240 mtpa target, so ROCE depends on how fast the new kilns reach the 70%+ utilisation already seen in the core network."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Revenue includes non-cement income and overseas sales, so dividing it by domestic tonnes overstates true cement realisation.",
+     "EBITDA per tonne of about ₹1,035 is an analyst estimate, not a company disclosure.",
+     "The September price hikes may not hold. Past post-monsoon hikes have often rolled back within weeks.",
+     "Acquired assets such as India Cements flatter volume growth versus a like-for-like base."
+    ]
+   }
+  ],
+  "so_what": [
+   "In cement, volume share is easy to buy; margin depends on fuel cost and pricing discipline.",
+   "Leverage is rising: debt-funded dividends plus capex cut DSCR sharply in one year.",
+   "Watch Q3 FY27 pricing: it decides whether operating leverage finally shows up in EBITDA per tonne.",
+   "Green power at 48% is a cost moat that smaller rivals cannot fund quickly."
+  ],
+  "case_angle": "A mid-sized cement player asks whether to keep adding grinding capacity or invest in waste-heat recovery and renewables first. Use UltraTech's Q2 cost structure to compare the payback of an extra tonne of capacity with the payback of a cheaper kWh.",
+  "glossary": [
+   [
+    "mtpa",
+    "Million tonnes per annum, the standard unit of installed cement capacity."
+   ],
+   [
+    "Capacity utilisation",
+    "Cement sold or produced divided by installed capacity for the period, annualised."
+   ],
+   [
+    "Realisation per tonne",
+    "Net revenue per tonne of cement sold after discounts and taxes."
+   ],
+   [
+    "EBITDA per tonne",
+    "Operating profit before depreciation, interest and tax divided by tonnes sold; the core unit-economics metric in cement."
+   ],
+   [
+    "PBIDT",
+    "Profit before interest, depreciation and tax; in UltraTech's release it includes other income."
+   ],
+   [
+    "WHRS",
+    "Waste heat recovery system that turns kiln exhaust heat into electricity."
+   ],
+   [
+    "Thermal substitution rate",
+    "Share of kiln heat supplied by alternative fuels such as waste instead of coal or pet coke."
+   ],
+   [
+    "DSCR",
+    "Debt service coverage ratio: operating cash available divided by interest plus principal due."
+   ]
+  ],
+  "sources": [
+   [
+    "UltraTech Q2 FY27 press release (Aditya Birla Group)",
+    "https://www.adityabirla.com/media/press-releases/ultratech-delivers-strong-q2-fy27-performance-net-sales-up-189-pat-up-213-domestic-volumes-up-138/"
+   ],
+   [
+    "Business Standard: UltraTech Q2 FY27 results",
+    "https://www.business-standard.com/s/2gA55fW"
+   ],
+   [
+    "CompoundingAI: UltraTech Q2 FY27 results analysis",
+    "https://compoundingai.in/market-news/ultracemco-q2-fy27-results-analysis"
+   ],
+   [
+    "Multibagg: UltraTech Q2 FY27 results and call",
+    "https://www.multibagg.ai/market-pulse/articles/ultratech-cement-q2-fy27-results-cmvqgl9qy00152vqnbmepzbhg"
+   ]
+  ]
+ },
+ {
+  "id": "sun-pharma-q2-fy27-organon-one-offs",
+  "added": "2026-12-04",
+  "title": "Sun Pharma Q2 FY27: sales up 11.8% and India up 17%, but ₹1,269 cr of Organon and antitrust charges cut reported PAT 36%",
+  "publisher": "Sun Pharmaceutical Industries Ltd, quarterly results",
+  "published": "Oct 2026",
+  "sector": "Pharma",
+  "kicker": "Sun's core is healthy, but US generics are shrinking and the $11.75 billion Organon buyout now shapes margins, cash and leverage.",
+  "read_mins": 10,
+  "url": "https://sunpharma.com/",
+  "numbers": [
+   [
+    "₹16,100 cr",
+    "Sales (+11.8% YoY)"
+   ],
+   [
+    "29.3%",
+    "EBITDA margin (-200 bps)"
+   ],
+   [
+    "$356 mn",
+    "Global innovative medicines sales"
+   ],
+   [
+    "₹1,269 cr",
+    "Exceptional charges in Q2"
+   ]
+  ],
+  "summary": [
+   "Q2 FY27 sales rose 11.8% to ₹16,100 crore. EBITDA rose only 4.8% to ₹4,744 crore, so margin fell to 29.3% from 31.3%.",
+   "India formulations grew 17.3% to ₹5,552 crore and India market share rose to 8.6%. US formulations fell 8.2% in dollars to $455 million.",
+   "Exceptional charges of ₹1,269 crore (Organon deal costs ₹346 crore; US antitrust settlement ₹923 crore) cut reported PAT 36% to ₹1,989 crore. Adjusted PAT rose 1.4% to ₹3,162 crore.",
+   "Sun is pre-funding the $11.75 billion all-cash Organon acquisition, expected to close in early 2027, with ₹7,816 crore of NCDs and a large cash pile."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Sun Pharma reported Q2 FY27 (quarter to 30 September 2026) on 30 October 2026. Sales were ₹16,100 crore, up 11.8%. Gross margin improved 150 bps to 80.8%. But EBITDA grew only 4.8% to ₹4,744 crore. Employee cost rose 18.4% and other expenses 11.4%, so margin fell 200 bps to 29.3%.",
+     "Two one-offs hit the bottom line. Sun booked ₹346 crore of Organon transaction costs and ₹923 crore for a US generic drug pricing antitrust settlement. Profit before tax fell to ₹3,159 crore from ₹4,428 crore before exceptionals. Reported PAT was ₹1,989 crore, down 36%.",
+     "In April 2026 Sun agreed to buy Organon for $11.75 billion in cash, at $14 per share. Organon had about $6.2 billion of 2025 revenue across more than 70 medicines. Management expects closing in early 2027 and targets over $350 million of synergies within 2 to 4 years."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "India and emerging markets carried growth. The US generics book shrank and the innovative portfolio was flat sequentially."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "Q2 FY26 (₹ cr)",
+      "Q2 FY27 (₹ cr)",
+      "Growth",
+      "Share of Q2 FY27 sales"
+     ],
+     "rows": [
+      [
+       "India formulations",
+       "4,735",
+       "5,552",
+       "+17.3%",
+       "34.5%"
+      ],
+      [
+       "US formulations",
+       "4,329",
+       "4,347",
+       "-8.2% in USD",
+       "27.0%"
+      ],
+      [
+       "Emerging markets",
+       "2,837",
+       "3,340",
+       "+7.6% in USD",
+       "20.7%"
+      ],
+      [
+       "Rest of world",
+       "2,041",
+       "2,304",
+       "+3.1% in USD",
+       "14.3%"
+      ],
+      [
+       "External API",
+       "430",
+       "489",
+       "+13.7%",
+       "3.0%"
+      ],
+      [
+       "Total sales",
+       "14,405",
+       "16,100",
+       "+11.8%",
+       "100%"
+      ]
+     ],
+     "note": "Source: Sun Pharma Q2 FY27 results as reported by Multibagg and CompoundingAI (Oct 2026). Share column is our calculation."
+    }
+   },
+   {
+    "h": "Innovative medicines: the specialty engine has stalled",
+    "p": [
+     "Global innovative medicines peaked at $423 million in Q3 FY26, which is seasonally strong. It has held at about $350 million for three quarters."
+    ],
+    "line": {
+     "title": "Global innovative medicines sales",
+     "unit": "US$ mn",
+     "points": [
+      [
+       "Q2 FY26",
+       313
+      ],
+      [
+       "Q3 FY26",
+       423
+      ],
+      [
+       "Q4 FY26",
+       354
+      ],
+      [
+       "Q1 FY27",
+       351
+      ],
+      [
+       "Q2 FY27",
+       356
+      ]
+     ],
+     "note": "Source: CompoundingAI quarterly table based on Sun Pharma disclosures (Oct 2026)."
+    }
+   },
+   {
+    "h": "Growth by segment",
+    "bars": {
+     "title": "YoY growth by segment, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "India formulations",
+       17.3
+      ],
+      [
+       "External API",
+       13.7
+      ],
+      [
+       "Total sales",
+       11.8
+      ],
+      [
+       "Emerging markets (USD)",
+       7.6
+      ],
+      [
+       "Rest of world (USD)",
+       3.1
+      ],
+      [
+       "US formulations (USD)",
+       -8.2
+      ]
+     ],
+     "note": "Source: Sun Pharma Q2 FY27 results as reported by Multibagg and CompoundingAI (Oct 2026)."
+    }
+   },
+   {
+    "h": "Revenue mix: India is now the largest market",
+    "share": {
+     "title": "Sales by segment, Q2 FY27 (₹16,100 cr)",
+     "unit": "%",
+     "items": [
+      [
+       "India formulations",
+       34.5
+      ],
+      [
+       "US formulations",
+       27.0
+      ],
+      [
+       "Emerging markets",
+       20.7
+      ],
+      [
+       "Rest of world",
+       14.3
+      ],
+      [
+       "API and other",
+       3.5
+      ]
+     ],
+     "note": "Source: Sun Pharma Q2 FY27 segment sales (₹5,552 / 4,347 / 3,340 / 2,304 / 556 cr); shares are our calculation."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: portfolio strategy through a BCG matrix",
+    "p": [
+     "A BCG matrix sorts businesses by market growth and relative share. Sun's India branded generics business is a cash cow moving toward star: it grows 17% with rising share. US generics are a dog: price erosion and lenalidomide decline shrink them. Innovative medicines such as Ilumya, Cequa and Winlevi are the intended stars, but sequential growth has stopped.",
+     "Organon changes the shape of the portfolio. It adds about $6.2 billion of mostly off-patent and women's health brands with low growth. That is a large cash-cow block. The logic is to buy cash flow, global reach and channel scale, then push Sun's specialty products through it. The risk is that a cash-cow acquisition dilutes growth and loads the balance sheet."
+    ],
+    "list": [
+     "Star candidate: global innovative medicines at 21.1% of sales, $356 million per quarter.",
+     "Cash cow: India formulations with 8.6% market share and 14 launches in the quarter.",
+     "Question mark: emerging markets, growing 7.6% in USD.",
+     "Dog: US generics, down 8.2% in USD as legacy products lose price.",
+     "Organon: a large, slow-growth cash cow with Nexplanon facing loss of exclusivity.",
+     "Leverage target after close: about 2.0x gross and 1.5x net debt-to-EBITDA within 18 months."
+    ]
+   },
+   {
+    "h": "From PBT to reported profit",
+    "p": [
+     "One-off items explain most of the 36% fall in reported PAT. Underlying profit before exceptionals rose 6.3%."
+    ],
+    "bridge": {
+     "title": "Q2 FY27 profit walk",
+     "unit": "₹ cr",
+     "start": 4428.2,
+     "start_label": "PBT before exceptionals",
+     "end_label": "Reported PAT",
+     "items": [
+      [
+       "Organon transaction costs",
+       -346.16
+      ],
+      [
+       "US antitrust settlement",
+       -922.67
+      ],
+      [
+       "Tax, minorities and associates",
+       -1170.84
+      ]
+     ],
+     "note": "Source: Sun Pharma Q2 FY27 results (Multibagg, Oct 2026). Tax, minorities and associates is the balancing item; our calculation."
+    }
+   },
+   {
+    "h": "R&D intensity is falling below guidance",
+    "p": [
+     "Management guides 6% to 7% of sales for FY27, but Q2 came in under 5%."
+    ],
+    "line": {
+     "title": "R&D spend as % of sales",
+     "unit": "%",
+     "points": [
+      [
+       "Q2 FY26",
+       5.4
+      ],
+      [
+       "Q3 FY26",
+       5.8
+      ],
+      [
+       "Q4 FY26",
+       6.7
+      ],
+      [
+       "Q1 FY27",
+       5.4
+      ],
+      [
+       "Q2 FY27",
+       4.83
+      ]
+     ],
+     "note": "Source: CompoundingAI quarterly table based on Sun Pharma disclosures (Oct 2026)."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Margin: gross margin expanded to 80.8% on mix, as India and specialty carry higher gross margins than US generics. But EBITDA margin fell to 29.3% because employee cost grew 18.4% and other expenses 11.4%. Forex gain fell to ₹78 crore from ₹430 crore a year ago, which also hurt. Q1 FY27 margin was 28.9%, so Q2 was a small sequential recovery. Effective tax rate was 36.7% reported and 28.3% before exceptionals.",
+     "Cash conversion: H1 operating cash flow fell to ₹3,141 crore from ₹4,781 crore. Receivables absorbed ₹2,642 crore and inventory ₹856 crore. CFO was only 0.64x reported H1 PAT. Cash rose to ₹18,401 crore from ₹9,771 crore in March, mainly from liquidation of investments and NCD funding ahead of the Organon payment. Net cash was about ₹30,877 crore including investments.",
+     "Deal maths: $11.75 billion against about $6.2 billion of Organon revenue is about 1.9x sales. Management targets $350 million+ of synergies. Sun's own FY27 topline guidance is high single-digit growth versus 11.0% in H1. R&D guidance of 6% to 7% implies a steep H2 step-up from 5.1% in H1."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Adjusted PAT strips out charges that management says will recur until the deal closes; more acquisition costs are flagged.",
+     "US rupee sales look flat only because of rupee depreciation; in dollars they fell 8.2%.",
+     "Innovative medicines growth of 6.9% YoY rests partly on a weak base; sequential trend is flat.",
+     "Organon's revenue has been stuck at $6.2 to $6.4 billion for four years, and Nexplanon faces generic entry."
+    ]
+   }
+  ],
+  "so_what": [
+   "Sun's growth engine is shifting to India and specialty; US generics are now a drag.",
+   "The Organon deal turns Sun from net cash to leveraged; watch interest cost and integration from Q4 FY27.",
+   "Working capital is stretching: CFO/PAT of 0.64x needs to normalise.",
+   "Lower R&D intensity flatters near-term margins but risks the specialty pipeline."
+  ],
+  "case_angle": "Sun Pharma's board asks whether the Organon deal creates value. Build a simple synergy and leverage model: Organon revenue, $350 million synergies, 2.0x gross leverage, and the cost of debt, then test what happens if Nexplanon loses exclusivity early.",
+  "glossary": [
+   [
+    "Specialty / innovative medicines",
+    "Patented or differentiated branded drugs, such as Ilumya, sold at high gross margins."
+   ],
+   [
+    "ANDA",
+    "Abbreviated New Drug Application, the US FDA filing to sell a generic copy of an approved drug."
+   ],
+   [
+    "Exceptional items",
+    "One-off gains or charges shown separately from operating profit."
+   ],
+   [
+    "Adjusted PAT",
+    "Net profit excluding exceptional items, used to show the underlying run-rate."
+   ],
+   [
+    "Effective tax rate (ETR)",
+    "Total tax expense divided by profit before tax."
+   ],
+   [
+    "Loss of exclusivity (LoE)",
+    "The point when a drug's patent or regulatory protection ends and generics can enter."
+   ],
+   [
+    "Price erosion",
+    "Year-on-year fall in selling prices of generic drugs as competitors enter."
+   ],
+   [
+    "Gross leverage",
+    "Total debt divided by EBITDA, before netting off cash."
+   ]
+  ],
+  "sources": [
+   [
+    "Multibagg: Sun Pharma Q2 FY27 results announcement",
+    "https://www.multibagg.ai/market-pulse/articles/sun-pharma-q2-margin-falls-announcement-cmvuw8jjr004s2klzibrkmh7l"
+   ],
+   [
+    "CompoundingAI: Sun Pharma Q2 FY27 results analysis",
+    "https://compoundingai.in/market-news/sunpharma-q2-fy27-results-analysis"
+   ],
+   [
+    "Fierce Pharma: Sun Pharma to buy Organon for $11.75B",
+    "https://www.fiercepharma.com/pharma/sun-pharma-strikes-biopharmas-largest-deal-26-1175b-buyout-organon"
+   ],
+   [
+    "Sun Pharmaceutical Industries",
+    "https://sunpharma.com/"
+   ]
+  ]
+ },
+ {
+  "id": "worldline-india-digital-payments-cy2025",
+  "added": "2026-12-04",
+  "title": "Worldline India Digital Payments Report CY2025: UPI hits 228.5 billion transactions, but ticket size falls 9% to ₹1,314",
+  "publisher": "Worldline India",
+  "published": "Apr 2026",
+  "sector": "Fintech",
+  "kicker": "UPI is now a micro-payments rail: volume grows 33% while value grows about 21%, and merchants already take 63% of transactions.",
+  "read_mins": 9,
+  "url": "https://worldline.com/en-in/home/main-navigation/resources/reports-and-insights/2025/india-digital-payment-report-calendar-year-2025-in-review",
+  "numbers": [
+   [
+    "228.5 bn",
+    "UPI transactions in 2025 (+33%)"
+   ],
+   [
+    "₹299.74 tn",
+    "UPI value in 2025"
+   ],
+   [
+    "₹1,314",
+    "Average UPI ticket (-9%)"
+   ],
+   [
+    "731 mn",
+    "UPI QR codes (+15%)"
+   ]
+  ],
+  "summary": [
+   "UPI processed 228.5 billion transactions worth ₹299.74 trillion in calendar 2025. Volume grew 33%.",
+   "Person-to-merchant (P2M) volume grew 34% to 143.82 billion, about 63% of all UPI transactions. Merchant ticket size was only ₹592.",
+   "Acceptance grew slower than usage. UPI QR codes rose 15% to 731 million and PoS terminals 15% to 11.48 million.",
+   "Credit card transactions grew 27% to 5.69 billion while debit card volume fell 23%. Bharat BillPay value nearly doubled, up 93% to ₹14.84 trillion."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Worldline India's report reviews digital payments for calendar 2025. It was released in April 2026. UPI processed 228.5 billion transactions, up 33%, worth ₹299.74 trillion. The average ticket size (ATS) fell 9% to ₹1,314. The report calls India a micro-payments economy.",
+     "Merchant payments led growth. P2M transactions rose 34% to 143.82 billion, at an ATS of ₹592. The acceptance base grew more slowly: 731.38 million UPI QR codes (+15%) and 11.48 million PoS terminals (+15%). So each QR code handled more transactions than a year earlier.",
+     "Cards are splitting. Credit card transactions rose 27% to 5.69 billion and online credit card spends reached ₹14.53 trillion. Debit card volume fell 23% as UPI replaced debit at the counter. Bharat BillPay grew 40% in volume to 3.05 billion and 93% in value to ₹14.84 trillion."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "UPI dominates count, but card and bill-pay rails carry larger tickets. Infrastructure grows at less than half the pace of P2M volume."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "CY2025",
+      "YoY change",
+      "What it signals"
+     ],
+     "rows": [
+      [
+       "UPI transactions",
+       "228.5 bn",
+       "+33%",
+       "Rail-level scale"
+      ],
+      [
+       "UPI value",
+       "₹299.74 tn",
+       "~+21%",
+       "Value grows slower than count"
+      ],
+      [
+       "UPI average ticket",
+       "₹1,314",
+       "-9%",
+       "Shift to small-ticket payments"
+      ],
+      [
+       "P2M transactions",
+       "143.82 bn",
+       "+34%",
+       "Merchant use leads"
+      ],
+      [
+       "P2M average ticket",
+       "₹592",
+       "Lower",
+       "Kirana-level spends"
+      ],
+      [
+       "UPI QR codes",
+       "731.38 mn",
+       "+15%",
+       "Acceptance densifying"
+      ],
+      [
+       "PoS terminals",
+       "11.48 mn",
+       "+15%",
+       "Card acceptance still growing"
+      ],
+      [
+       "Credit card transactions",
+       "5.69 bn",
+       "+27%",
+       "Credit moves online and to UPI"
+      ]
+     ],
+     "note": "Source: Worldline India Digital Payment Report CY2025 (Apr 2026), as reported by ANI/Tribune and DT Next. Value growth from NPCI annual totals reported by Business Today."
+    }
+   },
+   {
+    "h": "UPI volume: four years of compounding",
+    "p": [
+     "Annual UPI volume tripled from 2022 to 2025, a CAGR of about 46%. Growth is slowing in percentage terms but not in absolute terms."
+    ],
+    "line": {
+     "title": "UPI transactions per calendar year",
+     "unit": "billion",
+     "points": [
+      [
+       "2022",
+       74
+      ],
+      [
+       "2023",
+       117.6
+      ],
+      [
+       "2024",
+       172.2
+      ],
+      [
+       "2025",
+       228.5
+      ]
+     ],
+     "note": "Source: Worldline India Digital Payments Annual Report 2022 (via Entrepreneur India); NPCI annual totals via Business Today (2023, 2024); Worldline CY2025 report (2025)."
+    }
+   },
+   {
+    "h": "Growth by rail and instrument",
+    "bars": {
+     "title": "YoY growth, CY2025",
+     "unit": "%",
+     "items": [
+      [
+       "Bharat BillPay value",
+       93
+      ],
+      [
+       "Bharat BillPay volume",
+       40
+      ],
+      [
+       "UPI P2M volume",
+       34
+      ],
+      [
+       "UPI volume",
+       33
+      ],
+      [
+       "Credit card transactions",
+       27
+      ],
+      [
+       "UPI QR codes",
+       15
+      ],
+      [
+       "PoS terminals",
+       15
+      ],
+      [
+       "Debit card volume",
+       -23
+      ]
+     ],
+     "note": "Source: Worldline India Digital Payment Report CY2025 (Apr 2026), as reported by ANI/Tribune and DT Next."
+    }
+   },
+   {
+    "h": "Who is paying whom",
+    "share": {
+     "title": "UPI transaction volume by type, CY2025",
+     "unit": "%",
+     "items": [
+      [
+       "Person-to-merchant (P2M)",
+       62.9
+      ],
+      [
+       "Person-to-person (P2P)",
+       37.1
+      ]
+     ],
+     "note": "Source: Worldline CY2025 (P2M 143.82 bn of 228.5 bn). P2P is the residual; our calculation."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: unit economics of a zero-MDR rail",
+    "p": [
+     "UPI has zero merchant discount rate (MDR) for most P2M payments. So revenue per transaction for banks, apps and payment aggregators is close to zero, and cost per transaction must fall with scale. A falling ATS makes this harder: the same switching, fraud and dispute costs now sit on a ₹592 merchant ticket.",
+     "Value is created around the rail, not on it. Players monetise through credit on UPI (RuPay credit cards linked to UPI, credit lines), soundbox rentals, merchant lending and bill-pay fees. The 27% growth in credit card transactions and 93% growth in BillPay value show where the money layer is forming."
+    ],
+    "list": [
+     "Cost per transaction must fall faster than ATS to keep the rail viable without MDR.",
+     "Acceptance (+15%) is growing slower than P2M (+34%), so throughput per QR is rising: good for fixed-cost absorption.",
+     "Credit on UPI is the main path to interchange-style revenue.",
+     "Debit cards are the structural loser: -23% volume.",
+     "BillPay value growth (+93%) points to recurring, higher-ticket use cases such as loan EMIs and insurance."
+    ]
+   },
+   {
+    "h": "Why UPI value grew slower than volume",
+    "p": [
+     "Volume added about ₹80.7 trillion at the 2024 ticket size. A lower average ticket took back about ₹27.8 trillion."
+    ],
+    "bridge": {
+     "title": "UPI value bridge, CY2024 to CY2025",
+     "unit": "₹ tn",
+     "start": 246.8,
+     "start_label": "CY2024 value",
+     "end_label": "CY2025 value",
+     "items": [
+      [
+       "P2M volume growth",
+       52.3
+      ],
+      [
+       "P2P volume growth",
+       28.39
+      ],
+      [
+       "Lower average ticket size",
+       -27.75
+      ]
+     ],
+     "note": "Illustrative decomposition: volume effects priced at the CY2024 average ticket (₹246.8 tn / 172.2 bn, NPCI via Business Today). P2M 2024 volume back-calculated from Worldline's 34% growth; ticket-size effect is the balancing item."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Volume CAGR from 2022 to 2025 is about 46%. YoY growth slowed from about 59% in 2023 to 46% in 2024 and 33% in 2025. That is a classic S-curve: the base is so large that absolute additions keep rising (56 billion added in 2025) while the growth rate falls.",
+     "ATS compression is a mix effect. P2M carries about 63% of volume at ₹592, so P2M value is about ₹85 trillion, roughly 28% of UPI value (our calculation). That implies P2P carries about 72% of value at an ATS above ₹2,500. As merchant use grows faster than P2P, blended ATS falls even if each segment's ticket is stable.",
+     "For acquirers, throughput per QR rose: P2M volume grew 34% against QR growth of 15%. That improves fixed-cost absorption on soundboxes and onboarding. But revenue still depends on cross-sell. Credit card online spends of ₹14.53 trillion and BillPay value of ₹14.84 trillion are now each about 5% of UPI value, and both carry fees."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "QR code counts include inactive and duplicate codes, so active acceptance is lower than 731 million.",
+     "Worldline India is now owned by BillDesk, a payments player, so framing may favour merchant payments.",
+     "The P2P/P2M value split and the value bridge here are our derivations from published totals and ATS, not Worldline figures.",
+     "Growth rates mix sources: Worldline's ₹299.74 trillion and NPCI's 2024 base may use slightly different cut-offs."
+    ]
+   }
+  ],
+  "so_what": [
+   "UPI is a utility now; profit pools sit in credit, lending and bill-pay layers built on top.",
+   "Falling ticket size raises the bar on cost per transaction for every player on a zero-MDR rail.",
+   "Debit cards are in structural decline; issuers should re-price or bundle them.",
+   "Merchant acquiring scale shows up as throughput per QR, a better KPI than QR count."
+  ],
+  "case_angle": "A payment aggregator with 5 million merchant QRs earns almost nothing on UPI. Design a monetisation plan using soundbox rental, merchant loans and credit on UPI, and size each line using the report's P2M volume and ticket-size data.",
+  "glossary": [
+   [
+    "UPI",
+    "Unified Payments Interface, NPCI's real-time account-to-account payment rail."
+   ],
+   [
+    "P2M",
+    "Person-to-merchant payment, where a customer pays a business."
+   ],
+   [
+    "P2P",
+    "Person-to-person transfer between individuals."
+   ],
+   [
+    "ATS",
+    "Average ticket size: total value divided by number of transactions."
+   ],
+   [
+    "MDR",
+    "Merchant discount rate, the fee a merchant pays per digital payment; zero for most UPI and RuPay debit."
+   ],
+   [
+    "PoS terminal",
+    "Point-of-sale card machine at a merchant counter."
+   ],
+   [
+    "Bharat BillPay (BBPS)",
+    "NPCI's interoperable platform for paying recurring bills such as power, EMIs and insurance."
+   ],
+   [
+    "Credit on UPI",
+    "Use of credit lines or RuPay credit cards to make UPI payments."
+   ]
+  ],
+  "sources": [
+   [
+    "Worldline India Digital Payment Report CY2025 in review",
+    "https://worldline.com/en-in/home/main-navigation/resources/reports-and-insights/2025/india-digital-payment-report-calendar-year-2025-in-review"
+   ],
+   [
+    "Tribune India: UPI hits 228 billion transactions in 2025 (Worldline report)",
+    "https://www.tribuneindia.com/news/business/india-emerges-as-a-micro-payments-economy-upi-hits-228-billion-transactions-in-2025-worldline-report/"
+   ],
+   [
+    "DT Next: UPI payments surge 33% to 228.5 billion",
+    "https://www.dtnext.in/news/business/upi-payments-surge-33-pc-to-2285-billion-transactions-in-2025-bharat-billpay-up-40-pc"
+   ],
+   [
+    "Business Today: UPI ends 2025 on a high",
+    "https://www.businesstoday.in/technology/news/story/upi-ends-2025-on-a-high-with-record-monthly-and-annual-transactions-with-plans-for-future-initiatives-509218-2026-01-02"
+   ]
+  ]
  }
 ]
