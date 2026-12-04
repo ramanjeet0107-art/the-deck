@@ -1,1 +1,619 @@
-[]
+[
+ {
+  "id": "eternal-q4fy26-shareholder-letter",
+  "added": "2026-12-04",
+  "title": "Eternal Q4FY26: Blinkit crosses zero, and the margin bridge to a $1 billion EBITDA target",
+  "publisher": "Eternal Ltd (Zomato, Blinkit, District)",
+  "published": "Apr 2026",
+  "sector": "Consumer",
+  "kicker": "Quick commerce has turned adjusted-EBITDA positive at 0.3% of NOV, so the story shifts from cash burn to operating leverage on a 2,243-store network.",
+  "read_mins": 11,
+  "url": "https://www.eternal.com/blog/q4fy26/",
+  "numbers": [
+   [
+    "₹26,880 cr",
+    "B2C NOV, Q4FY26 (+54% YoY)"
+   ],
+   [
+    "₹429 cr",
+    "Adjusted EBITDA, Q4FY26"
+   ],
+   [
+    "+0.3%",
+    "Blinkit adj. EBITDA, % of NOV"
+   ],
+   [
+    "2,243",
+    "Blinkit dark stores"
+   ]
+  ],
+  "summary": [
+   "B2C net order value (NOV) grew 54% YoY to ₹26,880 crore; consolidated adjusted EBITDA rose 160% YoY to ₹429 crore.",
+   "Blinkit NOV grew 95.4% YoY to ₹14,386 crore and is now larger than food delivery (₹9,757 crore), with adjusted EBITDA of +₹37 crore.",
+   "Food delivery is the cash engine: ₹532 crore adjusted EBITDA at 5.5% of NOV on 18.8% NOV growth.",
+   "Reported revenue (+196%) is inflated by Blinkit's shift to an inventory-led model; like-for-like adjusted revenue growth was 64%."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Eternal's Q4FY26 shareholders' letter, dated 28 April 2026, closes a year in which 109 million Indians transacted over $10 billion across Zomato, Blinkit and District. The headline is profitability across the portfolio. Consolidated adjusted EBITDA reached ₹429 crore, up 18% QoQ from ₹364 crore, and PAT was ₹174 crore versus ₹39 crore a year earlier.",
+     "The structural change is the mix. Blinkit's NOV of ₹14,386 crore now exceeds food delivery's ₹9,757 crore. Blinkit added 216 net stores in the quarter to reach 2,243, yet still posted a positive adjusted EBITDA of ₹37 crore. That is the first quarter where the network grew fast and stayed above zero.",
+     "Management set explicit targets: Blinkit NOV CAGR of 60%+ for three years, a steady-state Blinkit margin of 5-6% of NOV, $20 billion annual NOV in under two years, and $1 billion adjusted EBITDA by FY29. District targets $3 billion NOV and $150 million adjusted EBITDA by FY30."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Read the segment table as a portfolio. Food delivery is a mature cash cow with mid-single-digit margins. Blinkit is a scale business that just crossed breakeven. District is still in investment mode but its losses are narrowing. Hyperpure is a low-margin B2B supply arm."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "NOV, Q4FY26",
+      "NOV growth YoY",
+      "Adj. EBITDA",
+      "% of NOV"
+     ],
+     "rows": [
+      [
+       "Food delivery (Zomato)",
+       "₹9,757 cr",
+       "18.8%",
+       "₹532 cr",
+       "5.5%"
+      ],
+      [
+       "Quick commerce (Blinkit)",
+       "₹14,386 cr",
+       "95.4%",
+       "₹37 cr",
+       "0.3%"
+      ],
+      [
+       "Going-out (District)",
+       "₹2,736 cr",
+       "46.5%",
+       "-₹81 cr",
+       "-3.0%"
+      ],
+      [
+       "Hyperpure (B2B)",
+       "Revenue ₹978 cr",
+       "+37% like-for-like",
+       "₹5 cr",
+       "0.5%"
+      ],
+      [
+       "Consolidated B2C",
+       "₹26,880 cr",
+       "54%",
+       "₹429 cr",
+       "~1.6% (derived)"
+      ]
+     ],
+     "note": "Source: Eternal Q4FY26 shareholders' letter, as summarised by Eternal's blog and Sahi results analysis. Consolidated % of NOV is our calculation (429 ÷ 26,880). Hyperpure margin is on revenue."
+    }
+   },
+   {
+    "h": "Blinkit's margin path to breakeven",
+    "bars": {
+     "title": "Blinkit adjusted EBITDA as % of NOV",
+     "unit": "% of NOV",
+     "items": [
+      [
+       "FY23",
+       -17.8
+      ],
+      [
+       "FY24",
+       -3.7
+      ],
+      [
+       "FY25",
+       -1.3
+      ],
+      [
+       "FY26",
+       -0.6
+      ],
+      [
+       "Q4FY26",
+       0.3
+      ]
+     ],
+     "note": "Source: Eternal shareholders' letters via Sahi Q4FY26 analysis. Bar length shows size of the margin, sign shows loss or profit."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: contribution margin bridge and operating leverage",
+    "p": [
+     "A dark-store business has a simple P&L stack. Start with take rate plus ad income plus delivery fees, subtract last-mile cost, store opex and discounts to get contribution margin, then subtract corporate overheads and brand spend to get adjusted EBITDA. The jump from -17.8% to +0.3% in three years means the fixed-cost layers are being spread over a much larger NOV base.",
+     "The tension is new stores. Each new dark store runs below breakeven until throughput ramps up. So reported margin is a blend of mature cohorts near the 5-6% steady state, which management says Delhi NCR is approaching, and young cohorts that are still loss-making. Adding 216 stores and staying positive implies the mature base is already subsidising expansion."
+    ],
+    "list": [
+     "Bridge from -0.6% (FY26) to a 5-6% target: store-cohort maturity, ad revenue as a share of NOV, and lower discounting.",
+     "Fixed-cost absorption: tech, brand and corporate overhead grow slower than NOV, which is operating leverage.",
+     "Mix effect: higher-margin categories (electronics, beauty) lift contribution margin per order versus groceries.",
+     "Inventory model: moving to owned inventory raises revenue and gross margin capture but adds working capital and inventory risk.",
+     "Watch metric: store count growth versus NOV growth. NOV per store rising means density is improving."
+    ]
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Revenue optics need care. From Q1FY26 Blinkit moved to an inventory-led (1P-style) model, so revenue now captures the full selling price, not a commission. That is why revenue from operations rose 196% to ₹17,292 crore while like-for-like adjusted revenue rose 64%. For margin analysis, NOV is the right denominator. Revenue-based EBITDA margins are not comparable across the model change.",
+     "On a consolidated basis, adjusted EBITDA of ₹429 crore on ₹26,880 crore NOV is about 1.6% (our calculation). The $1 billion FY29 EBITDA target therefore needs both scale and margin expansion. As an illustrative check: at roughly $20 billion NOV, $1 billion EBITDA is a 5% blended margin, which matches the upper end of food delivery today and the lower end of Blinkit's steady-state range.",
+     "Capital intensity is moderate but rising. Dark stores need leases, cold chain and fit-outs, and owned inventory ties up working capital. Closing cash of ₹17,972 crore gives a long runway, and the quarter added ₹152 crore of cash QoQ, so the business is now roughly self-funding at the consolidated level. ROCE on the quick commerce segment will be the key metric once growth capex normalises."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Adjusted EBITDA excludes ESOP costs and some lease effects, so it is not cash profit. Check PAT and operating cash flow alongside it.",
+     "NOV is a company-defined metric and is not audited like revenue. Definitions changed when the inventory model shifted.",
+     "Steady-state margin claims rest on Delhi NCR, the densest market. Tier 2 cities may never reach the same order density.",
+     "Competitive intensity from Swiggy Instamart, Zepto, Flipkart Minutes and Amazon Now can force discounting and push margins back down."
+    ]
+   }
+  ],
+  "so_what": [
+   "For retail and FMCG clients, quick commerce is now a profitable channel that will demand trade margin, ad spend and dedicated pack sizes.",
+   "Benchmark dark-store economics on cohort maturity, not blended margin. Young stores hide the true steady-state profitability.",
+   "The food delivery cash cow funding a growth bet is a classic portfolio play. Expect investors to value the segments separately (sum-of-the-parts).",
+   "Any client entering quick commerce faces a scale threshold. Blinkit needed about 2,000 stores before network margins turned positive."
+  ],
+  "case_angle": "Likely case: 'A quick commerce player is loss-making. How does it reach a 5% EBITDA margin?' Structure it as a profitability tree: revenue per order (AOV × take rate + ad income + fees) minus cost per order (picking, last mile, store rent, wastage) times orders per store per day. Then add a cohort lens: what share of stores are mature, and how fast do new stores ramp? Close with risks: competition, Tier 2 density and regulation of dark stores.",
+  "glossary": [
+   [
+    "NOV (net order value)",
+    "Total value of orders net of discounts and cancellations, before commissions. Eternal's main growth metric."
+   ],
+   [
+    "Adjusted EBITDA",
+    "EBITDA excluding ESOP expense and certain lease accounting effects. A management metric, not a GAAP figure."
+   ],
+   [
+    "Dark store",
+    "A small warehouse closed to walk-in shoppers, used only to pick and dispatch online orders within minutes."
+   ],
+   [
+    "Inventory-led model",
+    "The platform owns and sells stock itself, booking full sale value as revenue instead of a marketplace commission."
+   ],
+   [
+    "Take rate",
+    "Platform revenue as a percentage of order value (NOV or GOV)."
+   ],
+   [
+    "Operating leverage",
+    "When fixed costs grow slower than revenue, so each extra rupee of sales adds more than proportionately to profit."
+   ],
+   [
+    "Cohort maturity",
+    "How a group of stores opened at the same time improves throughput and margin as they age."
+   ],
+   [
+    "Sum-of-the-parts (SOTP)",
+    "Valuing a company by valuing each segment separately and adding them up."
+   ]
+  ],
+  "sources": [
+   [
+    "Eternal: Q4FY26 shareholders' letter (blog)",
+    "https://www.eternal.com/blog/q4fy26/"
+   ],
+   [
+    "Sahi: Eternal Q4FY26 results analysis",
+    "https://www.sahi.com/blogs/eternal-limited-zomato-parent-q4-fy26-results-analysis"
+   ],
+   [
+    "YourStory: Eternal revenue jumps as Blinkit drives growth",
+    "https://yourstory.com/2026/04/zomato-parent-eternal-revenue-jumps-blinkit-drives-growth"
+   ]
+  ]
+ },
+ {
+  "id": "rbi-financial-stability-report-jun-2026",
+  "added": "2026-12-04",
+  "title": "RBI Financial Stability Report, June 2026: 1.8% GNPA, 15% CET1, and where the stress actually sits",
+  "publisher": "Reserve Bank of India",
+  "published": "Jun 2026",
+  "sector": "Banking",
+  "kicker": "Bank balance sheets are at multi-decade strength, but the risk has migrated to unsecured small-ticket lending, gold loans and household leverage.",
+  "read_mins": 10,
+  "url": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1325",
+  "numbers": [
+   [
+    "1.8%",
+    "SCB gross NPA ratio, Mar 2026"
+   ],
+   [
+    "17.7%",
+    "SCB CRAR, Mar 2026"
+   ],
+   [
+    "75.6%",
+    "Provision coverage ratio"
+   ],
+   [
+    "4.1%",
+    "GNPA by Mar 2028, severe stress"
+   ]
+  ],
+  "summary": [
+   "Scheduled commercial banks' gross NPA ratio fell to a multi-decadal low of 1.8% in March 2026, with a slippage ratio of 1.2%.",
+   "Capital is strong: CRAR 17.7%, CET1 15.3%, PCR 75.6%, LCR 124.2%.",
+   "Macro stress tests on 46 banks show GNPA rising to 1.9% by March 2028 in the baseline and 3.8-4.1% under adverse scenarios; no bank breaches the CET1 minimum.",
+   "Pockets of risk: fintech small-ticket personal loans (6.4% delinquency), gold loans growing at a 42.4% CAGR, and household debt at 45.5% of GDP."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "The Financial Stability Report (FSR) is the RBI's half-yearly health check of the financial system. The June 2026 edition, released on 30 June 2026, covers banks, NBFCs, urban co-operative banks, insurers and markets. Its main message is resilience: asset quality is at its best in decades and capital buffers are well above regulatory minimums.",
+     "Bank credit grew 14.5% in FY26, up from 11% a year earlier, while deposits grew 11.5%. That gap matters. Credit growing faster than deposits pushes banks towards costlier funding and squeezes liquidity ratios, which is why LCR moderated to 124.2%.",
+     "The report then looks for where risk is building. Agriculture has the highest sectoral GNPA at 5.1% and accounts for 37.2% of bank GNPAs. Outside banks, small-ticket personal loans below ₹50,000 are dominated by fintechs, which hold 56.8% of the segment and show the highest delinquency."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The stress test table is the core of the FSR. It projects capital and bad loans under a baseline and two adverse macro scenarios to March 2028. The point is not the forecast; it is whether buffers survive a shock."
+    ],
+    "table": {
+     "head": [
+      "Metric (46 SCBs)",
+      "Mar 2026",
+      "Baseline, Mar 2028",
+      "Adverse 1",
+      "Adverse 2"
+     ],
+     "rows": [
+      [
+       "Gross NPA ratio",
+       "1.8%",
+       "1.9%",
+       "3.8%",
+       "4.1%"
+      ],
+      [
+       "CET1 ratio",
+       "15.2%",
+       "13.9%",
+       "11.6%",
+       "11.4%"
+      ],
+      [
+       "CRAR",
+       "17.5%",
+       "15.6%",
+       "13.3%",
+       "13.0%"
+      ],
+      [
+       "Banks below 9% CRAR minimum",
+       "0",
+       "0",
+       "1",
+       "2"
+      ]
+     ],
+     "note": "Source: RBI Financial Stability Report, June 2026, Chapter II, paras 2.19-2.21. Stress-test starting points (15.2%, 17.5%) differ slightly from system figures (15.3%, 17.7%) because the sample is 46 banks."
+    }
+   },
+   {
+    "h": "Small-ticket personal loans: who lends, who defaults",
+    "bars": {
+     "title": "Delinquency rate on personal loans below ₹50,000, by lender type",
+     "unit": "%",
+     "items": [
+      [
+       "Fintechs",
+       6.4
+      ],
+      [
+       "NBFCs and HFCs",
+       5.7
+      ],
+      [
+       "Banks",
+       4.1
+      ]
+     ],
+     "note": "Source: RBI FSR June 2026, as reported by Kotak Neo. Fintechs hold 56.8% of this segment and 70.5% of fintech portfolios are unsecured."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: scenario analysis and a risk heat map",
+    "p": [
+     "The FSR is a ready-made scenario analysis. It fixes the starting balance sheet, applies macro shocks (GDP slowdown, rate spikes, inflation) and models the second-order effect on slippages, provisions and capital. A consultant should read it the same way a bank's CRO reads it: what is the capital headroom in the worst case, and which portfolio drives the loss?",
+     "The second tool is a heat map of growth versus risk. Segments growing fast with rising delinquency, such as fintech unsecured credit growing 41.6% YoY, sit in the danger quadrant. Segments with low growth and low delinquency are safe but unprofitable. Gold loans are a special case: secured, but growing so fast that collateral valuation and LTV discipline become the risk."
+    ],
+    "list": [
+     "Capital headroom in Adverse 2: CET1 11.4% against a 5.5% minimum, about 590 bps of buffer (our calculation).",
+     "Growth hot spots: gold loans ₹5,142 billion outstanding as of May 2026, more than doubling YoY.",
+     "Concentration: agriculture is 37.2% of bank GNPAs, so monsoon and price shocks still matter.",
+     "Leverage: household debt at 45.5% of GDP and non-housing retail at 58.4% of household borrowing.",
+     "Over-leverage signal: 9.7% of microfinance borrowers had loans from three or more lenders in March 2026."
+    ]
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "A GNPA ratio of 1.8% with a PCR of 75.6% means net NPAs are very low, so credit cost should stay benign unless slippages spike. The slippage ratio of 1.2% is the flow measure to watch: GNPA is a stock that can fall simply because the loan book grows fast (the denominator effect). With credit growing 14.5%, part of the GNPA decline is denominator-driven, which is why the baseline projection edges up to 1.9% as growth slows.",
+     "The CET1 drawdown in the stress test is about 360-380 bps under adverse scenarios (15.2% to 11.6% or 11.4%). That drawdown captures higher provisioning, lower pre-provision operating profit and risk-weighted asset inflation. For a bank analyst it maps directly to RoE: higher credit cost compresses RoA, and a capital-rich balance sheet earning modest RoA dilutes RoE.",
+     "Liquidity is the quieter story. LCR of 124.2% and NSFR of 122.1% are comfortable, but both moderated as loans outpaced deposits. A widening credit-deposit gap raises the cost of funds, pressures NIMs, and pushes banks to certificates of deposit and bulk deposits, which are more rate-sensitive."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Stress tests are model outputs. Scenarios are chosen by the regulator, and correlations in a real crisis are usually worse.",
+     "System-level ratios hide dispersion. One or two weak banks can breach minimums while the average looks healthy.",
+     "Low GNPA is partly a denominator effect from fast loan growth; delinquencies in new unsecured books take 12-24 months to season.",
+     "Fintech and NBFC data rely on credit bureau reporting, which can lag and differ in definitions from bank NPA recognition."
+    ]
+   }
+  ],
+  "so_what": [
+   "For banking clients, capital is not the constraint. Deposit franchise and cost of funds are, so liability strategy is the priority.",
+   "Lenders in unsecured small-ticket credit should expect tighter regulation and should tighten underwriting before the regulator forces it.",
+   "Gold-loan players face scrutiny on LTV, auctions and valuation. Process and compliance consulting will be in demand.",
+   "For investors, the cycle is near peak asset quality, so the next move in credit costs is more likely up than down."
+  ],
+  "case_angle": "Likely case: 'A mid-size private bank wants to grow its unsecured retail book by 30%. Should it?' Structure it as risk-adjusted return: yield minus cost of funds minus expected loss (PD × LGD) minus opex, divided by capital consumed. Then stress-test: what happens to CET1 if delinquency doubles? Use the FSR as the external benchmark for delinquency by lender type and the regulator's direction of travel.",
+  "glossary": [
+   [
+    "GNPA ratio",
+    "Gross non-performing assets (loans overdue 90+ days) as a share of gross advances."
+   ],
+   [
+    "CRAR",
+    "Capital to risk-weighted assets ratio; total regulatory capital divided by risk-weighted assets. Minimum 9% in India."
+   ],
+   [
+    "CET1",
+    "Common equity tier 1: the highest-quality capital (equity and reserves). Minimum 5.5% in India before buffers."
+   ],
+   [
+    "PCR (provision coverage ratio)",
+    "Provisions held as a share of gross NPAs; higher means losses are already absorbed."
+   ],
+   [
+    "Slippage ratio",
+    "New NPAs added in a period as a share of standard advances at the start; the flow measure of asset quality."
+   ],
+   [
+    "LCR",
+    "Liquidity coverage ratio: high-quality liquid assets divided by net cash outflows over a 30-day stress period."
+   ],
+   [
+    "NSFR",
+    "Net stable funding ratio: available stable funding divided by required stable funding over one year."
+   ],
+   [
+    "Macro stress test",
+    "Projecting bank capital and NPAs under hypothetical economic shocks to test resilience."
+   ]
+  ],
+  "sources": [
+   [
+    "RBI: Financial Stability Report June 2026, Chapter II",
+    "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1325"
+   ],
+   [
+    "RBI press release: FSR June 2026",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63050"
+   ],
+   [
+    "Kotak Neo: FSR 2026, bad loans below 2%",
+    "https://www.kotakneo.com/news/regulations/rbi-financial-stability-report-bank-npas-below-2-percent-fy28/"
+   ],
+   [
+    "ThePrint: Banks' NPA at multi-decadal low of 1.8%",
+    "https://theprint.in/economy/banks-npa-at-multi-decadal-low-of-1-8pc-indian-financial-system-remains-resilient-rbi-report/2974112/"
+   ]
+  ]
+ },
+ {
+  "id": "bain-how-india-shops-online-2026",
+  "added": "2026-12-04",
+  "title": "How India Shops Online 2026: a $65 billion market heading to $175 billion, with quick commerce taking half the growth",
+  "publisher": "Bain & Company (with Flipkart)",
+  "published": "Apr 2026",
+  "sector": "Retail",
+  "kicker": "Indian e-retail re-accelerated to 22-25% growth, and quick commerce plus Tier 2+ Gen Z shoppers now drive the incremental GMV.",
+  "read_mins": 10,
+  "url": "https://www.bain.com/insights/how-india-shops-online-2026/",
+  "numbers": [
+   [
+    "$65-66B",
+    "E-retail GMV, 2025"
+   ],
+   [
+    "$170-180B",
+    "E-retail GMV, 2030E"
+   ],
+   [
+    "290-300M",
+    "Online shoppers"
+   ],
+   [
+    "16-17%",
+    "Quick commerce share of e-retail GMV"
+   ]
+  ],
+  "summary": [
+   "Indian e-retail GMV reached $65-66 billion in 2025, growing 19-21%, and accelerated to 23-25% in Q1 2026.",
+   "Bain projects 20%+ CAGR to $170-180 billion by 2030, about 10-12% of total retail and 28-30% of non-grocery retail.",
+   "Quick commerce is $10-11 billion and is expected to reach $65-70 billion by 2030, capturing 45-50% of incremental e-retail GMV.",
+   "Penetration is still low: about 30% of internet users shop online, versus 74% in the US and 92% in China."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Bain's report, written with Flipkart and published on 8 April 2026, argues Indian e-retail has exited its post-Covid slowdown. Growth rose from 19-21% in 2025 to 22-24% in H2 2025 and 23-25% in Q1 2026. Bain links this to a consumption rebound, GST cuts on select categories and personal income tax relief.",
+     "The shopper base doubled over five years to 290-300 million, and sellers tripled. New demand comes from three overlapping groups: Gen Z (about 40% of new shoppers), Tier 2+ cities (about 65% of new shoppers) and middle-income households (about 50% of new shoppers).",
+     "Quick commerce is the format story. Delivering in under 30 minutes from 7,000+ micro-fulfilment centres in 200+ cities, it has doubled annually and is 16-17% of e-retail GMV. Bain expects it to take nearly half of incremental e-retail GMV to 2030, while flagging that profitability outside metros is not yet proven."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The table separates the total market from its fastest-growing format. Note that both forecasts are ranges. Bain typically publishes bands, so treat midpoints as illustrative."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "2025",
+      "2030E",
+      "Implied change"
+     ],
+     "rows": [
+      [
+       "E-retail GMV",
+       "$65-66B",
+       "$170-180B",
+       "20%+ CAGR"
+      ],
+      [
+       "Quick commerce GMV",
+       "$10-11B",
+       "$65-70B",
+       "~45% CAGR (derived, illustrative)"
+      ],
+      [
+       "Quick commerce share of e-retail",
+       "16-17%",
+       "~39% (derived, illustrative)",
+       "Traditional e-retail falls from 80%+ to 60-65%"
+      ],
+      [
+       "Online share of total retail",
+       "n/a",
+       "10-12%",
+       "28-30% of non-grocery"
+      ],
+      [
+       "E-grocery penetration",
+       "~1.5%",
+       "n/a",
+       "6-7% in metros already"
+      ]
+     ],
+     "note": "Source: Bain & Company, How India Shops Online 2026. Derived rows use range midpoints and are illustrative."
+    }
+   },
+   {
+    "h": "Shopper penetration: India's headroom",
+    "bars": {
+     "title": "Online shoppers as a share of internet users",
+     "unit": "%",
+     "items": [
+      [
+       "India (all)",
+       30
+      ],
+      [
+       "Bengaluru and Hyderabad",
+       70
+      ],
+      [
+       "US",
+       74
+      ],
+      [
+       "China",
+       92
+      ]
+     ],
+     "note": "Source: Bain & Company, How India Shops Online 2026. Bengaluru and Hyderabad are 'more than 70%'."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: market sizing and the growth decomposition",
+    "p": [
+     "Bain's forecast is a top-down market sizing. GMV equals shoppers times orders per shopper times AOV. Growth can come from penetration (more shoppers), frequency (more orders) or ticket size (higher AOV). The report's data show penetration doing most of the work: Tier 2+ cities have only 25-30% shopper penetration versus 45-50% in metros, and two-thirds of chat and social media users have not shopped online yet.",
+     "The second lens is a format split. Quick commerce trades AOV for frequency. Sessions last under five minutes versus over ten for e-retail, and visit-to-order conversion is about 8x higher. That is a different funnel: high intent, small baskets, repeated often. For brands, it means quick commerce wins replenishment and impulse categories, while traditional e-retail keeps considered purchases."
+    ],
+    "list": [
+     "Penetration lever: Tier 2+ supplies about 65% of new shoppers and about half of 2025 incremental orders.",
+     "Frequency lever: quick commerce, where household essentials are 85-90% of GMV.",
+     "AOV lever: top-metro spend per shopper is about 65% above the national average.",
+     "Monetisation lever: e-retail ads are about 25% of digital ad spend, a high-margin retail media stream.",
+     "Next channel: conversational commerce; ChatGPT has 160M+ monthly users in India, its second-largest market."
+    ]
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Benchmark the market against GDP. E-retail is about 1.6% of India's GDP versus 4-4.5% in Indonesia and 13-14% in China. If GDP per capita crosses $4,000 by 2030, as Bain expects, rising discretionary income supports both penetration and AOV. The 20%+ GMV CAGR is therefore roughly twice nominal private consumption growth, which itself rose from 8% to 10.5% in 2025.",
+     "Quick commerce unit economics depend on throughput per micro-fulfilment centre. Two-thirds of new centres are being added in the top 10 cities, which shows operators are densifying where order density already supports fixed costs. Bain's caution on Tier 2+ viability is a unit-economics point: a dark store's rent, staff and inventory are largely fixed, so lower orders per day push contribution margin negative.",
+     "Festive concentration matters for working capital and capacity planning. About one in four new shoppers arrive in festive periods, and daily traffic nearly triples versus business as usual during sale events. That forces platforms and sellers to build inventory and logistics capacity for peak, which lowers asset utilisation for the rest of the year."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Co-authored with Flipkart, the largest e-retailer, so the framing naturally favours a bullish online-growth narrative.",
+     "GMV is gross of returns and cancellations, and definitions vary by platform; it is not the same as net revenue.",
+     "Ranges such as $170-180B rest on assumptions about income growth and policy (GST, tax relief) that can change.",
+     "Quick commerce forecasts extrapolate a format that has doubled annually; the report itself says profitability beyond metros is unproven."
+    ]
+   }
+  ],
+  "so_what": [
+   "For FMCG and D2C clients, build a quick-commerce-specific assortment, pack size and pricing strategy; it is half of future online growth.",
+   "Tier 2+ go-to-market needs vernacular, video and social commerce, not metro playbooks scaled down.",
+   "Retail media is a margin lever for platforms and a new budget line for brands; trade spend and ad spend are merging.",
+   "Prepare for AI-led discovery: brands must be visible in conversational search, not just in marketplace rankings."
+  ],
+  "case_angle": "Likely case: 'Size the Indian quick commerce market in 2030' or 'Should an FMCG brand shift budget to quick commerce?' For sizing, go bottom-up: urban households in serviceable cities × adoption × orders per month × AOV × 12, then sense-check against Bain's $65-70B. For the brand case, compare channel contribution margin after platform commissions and ad spend, and segment by category (replenishment versus considered purchase).",
+  "glossary": [
+   [
+    "GMV (gross merchandise value)",
+    "Total value of goods sold on a platform before returns, cancellations and discounts."
+   ],
+   [
+    "E-retail",
+    "Online sale of physical goods to consumers; excludes travel, food delivery and services."
+   ],
+   [
+    "Quick commerce",
+    "Delivery of everyday goods in under 30 minutes from nearby micro-fulfilment centres."
+   ],
+   [
+    "Micro-fulfilment centre (MFC)",
+    "A small urban warehouse, or dark store, located close to customers to enable fast delivery."
+   ],
+   [
+    "Shopper penetration",
+    "Online shoppers as a share of internet users or of the population."
+   ],
+   [
+    "Visit-to-order conversion",
+    "Share of app or site sessions that result in a placed order."
+   ],
+   [
+    "Retail media",
+    "Advertising sold by retailers on their own platforms, such as sponsored product listings."
+   ],
+   [
+    "CAGR",
+    "Compound annual growth rate: the constant yearly rate that takes a starting value to an ending value."
+   ]
+  ],
+  "sources": [
+   [
+    "Bain & Company: How India Shops Online 2026",
+    "https://www.bain.com/insights/how-india-shops-online-2026/"
+   ],
+   [
+    "Bain & Company: How India Shops Online 2025",
+    "https://bain.com/insights/how-india-shops-online-2025"
+   ]
+  ]
+ }
+]
