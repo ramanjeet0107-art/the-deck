@@ -4842,5 +4842,1079 @@
     "https://www.ey.com/en_in/newsroom/2025/03/india-s-m-e-sector-crosses-inr-2-point-5-trillion-in-2024-advertising-revenues-surge-by-8-point-1-percent-ficci-ey"
    ]
   ]
+ },
+ {
+  "id": "ola-electric-q2-fy27-dealer-pivot-cell-bet",
+  "added": "2026-12-04",
+  "title": "Ola Electric Q2 FY27: volumes shrink, gross margin holds, and the cell plant becomes the whole thesis",
+  "publisher": "Ola Electric Mobility Ltd (shareholder letter and KPI databook)",
+  "published": "Nov 2026",
+  "sector": "Auto",
+  "kicker": "Ola has a gross-margin business with a negative operating-leverage problem; volume recovery through dealers and in-house cells must arrive before the cash does not.",
+  "read_mins": 10,
+  "url": "https://www.olaelectric.com/investor-relations/announcements",
+  "numbers": [
+   [
+    "₹421 cr",
+    "Revenue from operations, Q2 FY27 (-39% YoY)"
+   ],
+   [
+    "34,667",
+    "Vehicle deliveries, Q2 FY27 (-34% YoY)"
+   ],
+   [
+    "29.9%",
+    "Consolidated gross margin"
+   ],
+   [
+    "-₹362 cr",
+    "Net loss (vs -₹418 cr a year ago)"
+   ]
+  ],
+  "summary": [
+   "Revenue fell 39% YoY to ₹421 crore as deliveries dropped from 52,666 to 34,667, while the electric two-wheeler industry grew 82.7% YoY.",
+   "Gross margin held near 30% (29.9%), but ₹369 crore of opex on ₹126 crore of gross profit left an operating EBITDA loss of about ₹243 crore.",
+   "Ola is moving from company-owned D2C stores to dealers: 255 dealer partners and 300+ stores by 8 November, targeting 700 stores by March 2027.",
+   "The 6 GWh cell plant hit scheduled commercial operation; NMC yields are in the mid-70s and the company says 85% yield gives 10-15% cell-level savings."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Ola Electric's Q2 FY27 (July-September 2026) shareholder letter shows a company that kept its unit gross margin but lost scale. Revenue from operations was ₹421 crore, down 39% YoY and 7% QoQ. Net loss was ₹362 crore, narrower than ₹418 crore a year ago but wider than ₹336 crore in Q1 FY27.",
+     "The market did not shrink; Ola did. The letter says industry electric two-wheeler volumes grew 82.7% YoY and EV penetration reached 11.2%. Ola's deliveries fell 34% YoY to 34,667. Management's answer is a distribution reset: company-owned stores stopped taking orders from 1 November and a dealer network takes over.",
+     "The second leg is vertical integration. The cell segment reached its 6 GWh capacity milestone ahead of schedule, with a planned mix of about 30% NMC and 70% LFP. The company expects its own vehicles to consume 2-3 GWh of cells in FY28."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The table shows the P&L at three points. Revenue per vehicle is our derived number (automotive revenue divided by deliveries)."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "Q2 FY26",
+      "Q1 FY27",
+      "Q2 FY27"
+     ],
+     "rows": [
+      [
+       "Deliveries (units)",
+       "52,666",
+       "39,192",
+       "34,667"
+      ],
+      [
+       "Revenue from operations (₹ cr)",
+       "690",
+       "455",
+       "421"
+      ],
+      [
+       "Automotive revenue (₹ cr)",
+       "688",
+       "455",
+       "420"
+      ],
+      [
+       "Auto revenue per vehicle (₹ lakh, derived)",
+       "1.31",
+       "1.16",
+       "1.21"
+      ],
+      [
+       "Automotive gross margin (%)",
+       "30.7",
+       "30.5",
+       "29.8"
+      ],
+      [
+       "Consolidated operating EBITDA (₹ cr)",
+       "-203",
+       "-164",
+       "-243"
+      ],
+      [
+       "Net loss (₹ cr)",
+       "-418",
+       "-336",
+       "-362"
+      ]
+     ],
+     "note": "Source: Ola Electric Q2 FY27 KPI databook as reported by Multibagg; revenue and loss per Inc42 and Autocar Pro. Per-vehicle revenue is our calculation."
+    }
+   },
+   {
+    "h": "Deliveries have halved in a year",
+    "p": [
+     "Q1 FY27 was a partial rebound, but Q2 slipped 12% QoQ even as the industry grew strongly."
+    ],
+    "line": {
+     "title": "Ola Electric vehicle deliveries by quarter",
+     "unit": "units",
+     "points": [
+      [
+       "Q2 FY26",
+       52666
+      ],
+      [
+       "Q3 FY26",
+       32680
+      ],
+      [
+       "Q4 FY26",
+       20256
+      ],
+      [
+       "Q1 FY27",
+       39192
+      ],
+      [
+       "Q2 FY27",
+       34667
+      ]
+     ],
+     "note": "Source: Ola Electric Q2 FY27 KPI databook (via Multibagg)."
+    }
+   },
+   {
+    "h": "Gross margin: the one line that worked",
+    "bars": {
+     "title": "Automotive gross margin rate",
+     "unit": "%",
+     "items": [
+      [
+       "Q2 FY24",
+       5.8
+      ],
+      [
+       "Q2 FY25",
+       18.5
+      ],
+      [
+       "Q2 FY26",
+       30.7
+      ],
+      [
+       "Q4 FY26",
+       38.1
+      ],
+      [
+       "Q1 FY27",
+       30.5
+      ],
+      [
+       "Q2 FY27",
+       29.8
+      ]
+     ],
+     "note": "Source: Ola Electric Q2 FY27 KPI databook (via Multibagg). Q4 FY26 was flattered by low volumes and mix."
+    }
+   },
+   {
+    "h": "The balance-sheet repair",
+    "bars": {
+     "title": "Borrowings, December 2024 vs September 2026",
+     "unit": "₹ crore",
+     "items": [
+      [
+       "Total, Dec 2024",
+       3132
+      ],
+      [
+       "Total, Sep 2026",
+       1819
+      ],
+      [
+       "Auto, Dec 2024",
+       2422
+      ],
+      [
+       "Auto, Sep 2026",
+       337
+      ]
+     ],
+     "note": "Source: Ola Electric Q2 FY27 shareholder letter (via Inc42 and Investywise)."
+    }
+   },
+   {
+    "h": "Planned cell chemistry mix",
+    "share": {
+     "title": "Gigafactory output mix by chemistry (planned)",
+     "unit": "%",
+     "items": [
+      [
+       "LFP",
+       70
+      ],
+      [
+       "NMC",
+       30
+      ]
+     ],
+     "note": "Source: Ola Electric Q2 FY27 shareholder letter. Approximate split stated by management."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: operating leverage in reverse",
+    "p": [
+     "Operating leverage cuts both ways. Ola's cost base (R&D, brand, service network and corporate overhead) was sized for 1 lakh-plus quarterly units. At 34,667 units, ₹369 crore of opex equals about 88% of revenue, so a stable 30% gross margin cannot cover it. The breakeven question is purely volume: at a 30% gross margin, opex of about ₹369 crore needs roughly ₹1,230 crore of quarterly revenue (illustrative, at constant opex).",
+     "The dealer pivot converts fixed retail cost into variable dealer margin. That lowers opex but also lowers the gross margin Ola keeps per unit. The cell plant pulls the other way: it adds fixed cost and capex now, in exchange for a lower bill of materials later. The bet only pays off if volume returns to fill both the factory and the dealer channel."
+    ],
+    "list": [
+     "Contribution per unit: about ₹36,000 of gross profit per vehicle (₹126 crore over 34,667 units, derived), before dealer margins rise.",
+     "Fixed-cost absorption: opex per vehicle is about ₹1.06 lakh (derived), nearly three times gross profit per vehicle.",
+     "Channel economics: 15 days of channel inventory is lean; watch it rise as 700 dealer stores fill shelves.",
+     "Make-vs-buy on cells: management says parity at about 70% yield and 10-15% savings at 85%.",
+     "Capex discipline: the 20 GWh plan targets below ₹400 crore per GWh.",
+     "Working capital: about ₹1,000 crore of GST receivables is trapped, partly by the inverted duty structure."
+    ]
+   },
+   {
+    "h": "How revenue turned into an operating loss",
+    "p": [
+     "Every rupee of gross profit was absorbed almost three times over by operating expenses."
+    ],
+    "bridge": {
+     "title": "Revenue to operating EBITDA, Q2 FY27",
+     "unit": "₹ crore",
+     "start": 421,
+     "start_label": "Revenue from operations",
+     "end_label": "Operating EBITDA",
+     "items": [
+      [
+       "Cost of goods sold (derived)",
+       -295
+      ],
+      [
+       "Operating expenses",
+       -369
+      ]
+     ],
+     "note": "Source: Ola Electric Q2 FY27 KPI databook (via Multibagg). COGS is revenue minus ₹126 crore gross margin."
+    }
+   },
+   {
+    "h": "From operating EBITDA to net loss",
+    "p": [
+     "Below EBITDA, depreciation on the new plant and interest add another ₹171 crore of cost."
+    ],
+    "bridge": {
+     "title": "Operating EBITDA to net loss, Q2 FY27",
+     "unit": "₹ crore",
+     "start": -243,
+     "start_label": "Operating EBITDA",
+     "end_label": "Net loss",
+     "items": [
+      [
+       "Other income",
+       27
+      ],
+      [
+       "Other items (derived residual)",
+       25
+      ],
+      [
+       "Finance costs",
+       -63
+      ],
+      [
+       "Depreciation and amortisation",
+       -108
+      ]
+     ],
+     "note": "Source: Inc42 and Autocar Pro (other income, finance costs, D&A, EBITDA loss of ₹191 crore); KPI databook (operating EBITDA). Residual is our calculation: -191 - (-243 + 27) = 25."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Unit economics: auto revenue per vehicle was about ₹1.21 lakh (derived), up from ₹1.16 lakh in Q1 on mix but below ₹1.31 lakh a year ago. The gross margin rate has drifted from 30.7% to 29.8% YoY. With operating EBITDA margin near -58% of revenue, the business is far from the EBITDA breakeven it reported for the auto segment a year ago.",
+     "Cash conversion: operating cash flow was -₹188 crore and free cash flow -₹371 crore, so capex ran at about ₹183 crore in the quarter (derived). Funding came from a ₹780 crore QIP in June and a ₹1,000 crore rights issue at ₹27 per partly paid share. Total borrowings fell to ₹1,819 crore, but the equity raises are funding operating losses as much as deleveraging.",
+     "Cell economics: a gigafactory's cost curve is driven by yield. At mid-70% NMC yield, roughly one in four cells is scrap, so cost per good kWh is high. Management targets 80-85% then 90%. Each yield point lowers cost per good cell. At 5 kWh per pack, 2-3 GWh in FY28 implies 4-5 lakh vehicles, roughly three times or more the current annualised run-rate of about 1.4 lakh (derived from Q2 deliveries). That gap is the core risk: without volume, in-house cells become stranded fixed cost."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Segment EBITDA differs across sources (auto -₹120 crore vs -₹144 crore); definitions around a ₹57 crore one-off and other income matter.",
+     "The auditor qualified its review over a ₹57 crore liquidated-damages provision tied to the ACC PLI scheme.",
+     "Dealer-store targets (450 by December, 700 by March) are openings, not throughput; sell-out per store is the real test.",
+     "FY28 cell demand of 2-3 GWh assumes a volume recovery the current run-rate does not support."
+    ]
+   }
+  ],
+  "so_what": [
+   "In a market growing 80%+, losing a third of your volume is a share collapse, not a cycle; distribution and service trust are the binding constraints.",
+   "A 30% gross margin is worthless without scale; the case is about fixed-cost absorption, not pricing.",
+   "Vertical integration into cells is a volume bet disguised as a cost bet.",
+   "Watch three numbers next quarter: deliveries, opex per vehicle, and NMC yield."
+  ],
+  "case_angle": "Case prompt: Ola's CEO asks whether to keep scaling the cell plant to 20 GWh or to sell cells to third parties first. Build a volume-breakeven model: gross profit per vehicle, opex per vehicle at 35k, 70k and 120k quarterly units, cell cost at 70%, 85% and 90% yield, and the capex at below ₹400 crore per GWh. Recommend a sequencing plan.",
+  "glossary": [
+   [
+    "Operating leverage",
+    "The degree to which profit changes with revenue because a large share of costs is fixed."
+   ],
+   [
+    "Gross margin",
+    "Revenue minus cost of goods sold, as a share of revenue."
+   ],
+   [
+    "Operating EBITDA",
+    "Gross margin minus operating expenses, before other income, interest, depreciation and tax."
+   ],
+   [
+    "Cell yield",
+    "The share of cells produced that pass quality tests; scrap raises cost per good kWh."
+   ],
+   [
+    "NMC / LFP",
+    "Nickel-manganese-cobalt and lithium-iron-phosphate cell chemistries; NMC is denser, LFP is cheaper and more stable."
+   ],
+   [
+    "ACC PLI",
+    "India's production-linked incentive scheme for advanced chemistry cell manufacturing, with output commitments and penalties."
+   ],
+   [
+    "Free cash flow",
+    "Operating cash flow minus capital expenditure."
+   ],
+   [
+    "Inverted duty structure",
+    "When GST on inputs exceeds GST on the finished product, building up refundable tax credits."
+   ]
+  ],
+  "sources": [
+   [
+    "Ola Electric Q2 loss down 13% to ₹362 cr, revenue dips 39% (Inc42)",
+    "https://inc42.com/buzz/ola-electric-q2-loss-down-13-to-₹362-cr-revenue-dips-39/"
+   ],
+   [
+    "Ola Electric Q2 FY27 deliveries fall 34% (Multibagg, KPI databook)",
+    "https://www.multibagg.ai/market-pulse/articles/ola-electric-q2-fy27-decline-ppt-cmwdkuoal00he2dqplyhrrha4"
+   ],
+   [
+    "Ola Electric Q2 loss widens to Rs 362 crore (Autocar Pro)",
+    "https://www.autocarpro.in/news/ola-electric-q2-loss-widens-to-rs-362-crore-as-revenue-falls-39-percent-135880"
+   ],
+   [
+    "Ola Electric shareholders' letter summary (Investywise)",
+    "https://www.investywise.com/ola-electric-shareholders-letter-q2-fy26-27-update/"
+   ]
+  ]
+ },
+ {
+  "id": "titan-q2-fy27-jewellery-duty-windfall",
+  "added": "2026-12-04",
+  "title": "Titan Q2 FY27: gold inflation drives revenue, a customs-duty windfall flatters margin, studded mix is the real story",
+  "publisher": "Titan Company Ltd (quarterly results and investor presentation)",
+  "published": "Nov 2026",
+  "sector": "Consumer",
+  "kicker": "Strip out ₹536 crore of duty gains and Titan is a 10-11% margin jeweller growing on price, not buyers; the studded shift is what lifts quality of earnings.",
+  "read_mins": 10,
+  "url": "https://www.titancompany.in/news/titan-FY26-results",
+  "numbers": [
+   [
+    "₹20,533 cr",
+    "Total income, Q2 FY27 (+25% YoY)"
+   ],
+   [
+    "₹536 cr",
+    "Customs-duty benefit in reported PBT"
+   ],
+   [
+    "11.1%",
+    "Tanishq/Mia/Zoya EBIT margin ex-duty (14.3% reported)"
+   ],
+   [
+    "35%",
+    "Studded share of domestic jewellery (from 32%)"
+   ]
+  ],
+  "summary": [
+   "Total income (excluding bullion and digital gold) grew 25% to ₹20,533 crore; PBT rose 53% to ₹2,329 crore but only 18% to ₹1,793 crore excluding a ₹536 crore customs-duty gain.",
+   "Domestic Tanishq, Mia and Zoya revenue grew 19.9% to ₹14,935 crore with flat buyer growth, so growth came from ticket size and gold prices.",
+   "Studded jewellery grew about 32% versus 20% for plain gold; studded share rose to 35% from 32%, a positive mix shift for margins.",
+   "Watches were the standout: revenue up 27% to ₹1,881 crore and EBIT margin of 21.9%."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Titan's Q2 FY27 results show a jeweller riding a strong gold price. Consolidated total income rose 25% to ₹20,533 crore. Jewellery, at ₹17,495 crore, was 88% of segment revenue. Domestic jewellery grew 21% and international jewellery more than doubled to ₹1,152 crore, helped by the Damas acquisition in the Gulf.",
+     "Reported profit needs two adjustments. First, ₹536 crore of PBT came from a customs-duty benefit on gold inventory after the duty increase. Second, statutory profit also includes a ₹671 crore non-operating gain from remeasuring the Damas put option. Excluding the duty gain, PBT grew 18% with an 8.7% margin.",
+     "The investor presentation says buyer growth was flat YoY. Revenue growth therefore came from higher average ticket size, driven by gold prices and a shift to studded pieces."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Segment view of Q2 FY27. Reported EBIT includes the duty gain where noted."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "Revenue (₹ cr)",
+      "YoY growth",
+      "EBIT (₹ cr)",
+      "EBIT margin"
+     ],
+     "rows": [
+      [
+       "Jewellery, total",
+       "17,495",
+       "24%",
+       "2,300",
+       "13.1%"
+      ],
+      [
+       "Tanishq, Mia, Zoya (India)",
+       "14,935",
+       "19.9%",
+       "2,142",
+       "14.3%"
+      ],
+      [
+       "CaratLane",
+       "1,408",
+       "31%",
+       "138",
+       "9.8%"
+      ],
+      [
+       "Damas (core)",
+       "364",
+       "n/a",
+       "-24",
+       "n/m"
+      ],
+      [
+       "Watches",
+       "1,881",
+       "27%",
+       "412",
+       "21.9%"
+      ],
+      [
+       "EyeCare",
+       "281",
+       "28%",
+       "23",
+       "8.2%"
+      ],
+      [
+       "Emerging businesses",
+       "171",
+       "21%",
+       "-6",
+       "n/m"
+      ]
+     ],
+     "note": "Source: Titan Q2 FY27 results and investor presentation (via Kotak Neo and Multibagg)."
+    }
+   },
+   {
+    "h": "Profit trend across four quarters",
+    "p": [
+     "Profit has stepped up since Q3 FY26, but each quarter since the duty change carries inventory gains."
+    ],
+    "line": {
+     "title": "Titan consolidated PAT by quarter",
+     "unit": "₹ crore",
+     "points": [
+      [
+       "Q3 FY26",
+       1684
+      ],
+      [
+       "Q4 FY26",
+       1179
+      ],
+      [
+       "Q1 FY27",
+       1777
+      ],
+      [
+       "Q2 FY27",
+       1722
+      ]
+     ],
+     "note": "Source: Titan results releases (via Kotak Neo and Titan). Q2 FY27 excludes the ₹671 crore Damas put-option gain."
+    }
+   },
+   {
+    "h": "Reported vs underlying margins",
+    "bars": {
+     "title": "EBIT margin by business, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Watches",
+       21.9
+      ],
+      [
+       "TMZ reported",
+       14.3
+      ],
+      [
+       "TMZ ex-duty",
+       11.1
+      ],
+      [
+       "CaratLane reported",
+       9.8
+      ],
+      [
+       "EyeCare",
+       8.2
+      ],
+      [
+       "CaratLane ex-duty",
+       6.6
+      ],
+      [
+       "Intl (Tanishq, Mia, CaratLane)",
+       5.5
+      ]
+     ],
+     "note": "Source: Titan Q2 FY27 investor presentation (via Multibagg). TMZ = Tanishq, Mia and Zoya."
+    }
+   },
+   {
+    "h": "What customers bought",
+    "bars": {
+     "title": "Domestic jewellery growth by product, Q2 FY27",
+     "unit": "% YoY",
+     "items": [
+      [
+       "Studded",
+       32
+      ],
+      [
+       "Plain gold",
+       20
+      ],
+      [
+       "Gold coins",
+       -7
+      ]
+     ],
+     "note": "Source: Titan Q2 FY27 investor presentation (via Multibagg). Approximate figures."
+    }
+   },
+   {
+    "h": "Revenue mix by segment",
+    "share": {
+     "title": "Share of segment revenue, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Jewellery",
+       88.0
+      ],
+      [
+       "Watches",
+       9.5
+      ],
+      [
+       "EyeCare",
+       1.4
+      ],
+      [
+       "Emerging businesses",
+       0.9
+      ],
+      [
+       "TEAL",
+       0.2
+      ]
+     ],
+     "note": "Source: Titan Q2 FY27 results. Our calculation on the ₹19,864 crore sum of these five segments."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: price-volume-mix decomposition",
+    "p": [
+     "Revenue growth splits into volume (buyers and grams), price (gold rate) and mix (studded vs plain). With buyer growth flat, nearly all of the 19.9% domestic growth is price and mix. That matters because price-led growth is not repeatable: when gold stabilises, the tailwind goes away and inventory gains can reverse.",
+     "Mix is the durable lever. Studded jewellery carries a higher making charge and diamond margin than plain gold, which is close to a pass-through commodity. Moving studded share from 32% to 35% lifts the structural margin independent of gold prices."
+    ],
+    "list": [
+     "Volume: flat buyer count, so new-customer acquisition is stalling at high gold prices.",
+     "Price: gold inflation lifts average ticket size and revenue mechanically.",
+     "Mix: studded +32% vs plain +20% is a margin-accretive shift.",
+     "Inventory accounting: duty changes on gold stock create one-off gains, not operating margin.",
+     "Watch the coin decline (-7%): coins are low-margin, so losing them helps margin even as it hurts revenue."
+    ]
+   },
+   {
+    "h": "How the jewellery EBIT adds up",
+    "p": [
+     "Domestic Tanishq, Mia and Zoya generate almost all jewellery profit; Damas still loses money."
+    ],
+    "bridge": {
+     "title": "Jewellery EBIT build-up, Q2 FY27",
+     "unit": "₹ crore",
+     "start": 2142,
+     "start_label": "Tanishq, Mia, Zoya (India)",
+     "end_label": "Jewellery EBIT",
+     "items": [
+      [
+       "CaratLane",
+       138
+      ],
+      [
+       "Damas core",
+       -24
+      ],
+      [
+       "International Tanishq, Mia, CaratLane (derived)",
+       43
+      ],
+      [
+       "Rounding",
+       1
+      ]
+     ],
+     "note": "Source: Titan Q2 FY27 presentation. International EBIT is our estimate: 5.5% x ₹788 crore. Rounding closes to the reported ₹2,300 crore."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Underlying margin: domestic TMZ EBIT was ₹2,142 crore at 14.3%, but ₹490 crore of it was duty benefit. Ex-duty EBIT of ₹1,652 crore is an 11.1% margin, against 11.3% reported in Q4 FY26. CaratLane's adjusted margin was only 6.6% (₹92 crore) after its ₹46 crore duty gain, showing that the lab-grown and lightweight segment is still investing for growth.",
+     "Working capital and ROCE: jewellery is an inventory-heavy model. Titan finances much of its gold through gold-metal loans, which hedge price risk. Rising gold prices inflate inventory value and revenue together. ROCE therefore improves with mix and store productivity, not with gold price. The duty gain is a revaluation of inventory already on the balance sheet.",
+     "Store economics: 29 net new Tanishq, Mia and beYon stores and 13 CaratLane stores (to 394) were added. With flat buyers, same-store sales growth is price-driven, so new-store productivity is the key KPI to watch. Watches at 21.9% EBIT margin, up 73% YoY in EBIT, show strong operating leverage in a smaller, brand-led business."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Headline PAT growth of 54% includes a one-time duty gain; the underlying PBT growth is 18%.",
+     "Flat buyer growth means volume demand is weak at current gold prices.",
+     "Damas is still loss-making, and the ₹671 crore put-option gain is an accounting remeasurement.",
+     "Price-led revenue can reverse quickly if gold corrects; inventory gains would then turn into losses."
+    ]
+   }
+  ],
+  "so_what": [
+   "Always normalise jeweller earnings for gold-price and duty effects before comparing quarters.",
+   "Studded mix is the quality-of-earnings lever; track it every quarter.",
+   "Watches show that a mid-size brand business can carry a 20%+ margin when volume grows.",
+   "International (Damas) is a turnaround bet, not yet a profit pool."
+  ],
+  "case_angle": "Case prompt: Titan wants to grow buyers, not just ticket size, while gold is at record highs. Size the lightweight and lab-grown opportunity, compare margin per gram for plain, studded and lab-grown pieces, and recommend a mix target for FY28 that lifts ex-duty EBIT margin above 12%.",
+  "glossary": [
+   [
+    "Studded ratio",
+    "Share of jewellery revenue from pieces set with diamonds or gems, rather than plain gold."
+   ],
+   [
+    "Customs-duty benefit",
+    "One-time gain on gold inventory when import duty changes, recognised in profit."
+   ],
+   [
+    "Gold metal loan",
+    "A loan in physical gold, repaid in gold, used by jewellers to hedge price risk."
+   ],
+   [
+    "Price-volume-mix",
+    "A decomposition of revenue change into price, quantity and product-mix effects."
+   ],
+   [
+    "Put-option remeasurement",
+    "Change in the fair value of an obligation to buy out minority shareholders, booked through profit."
+   ],
+   [
+    "EBIT margin",
+    "Earnings before interest and tax divided by revenue."
+   ],
+   [
+    "Same-store sales growth",
+    "Revenue growth from stores open in both periods, excluding new stores."
+   ]
+  ],
+  "sources": [
+   [
+    "Titan Q2 FY27 results: total income grows 25% (Kotak Neo)",
+    "https://www.kotakneo.com/news/stocks/titan-q2-fy27-results-put-share-price-in-focus"
+   ],
+   [
+    "Titan jewellery margin hits 14.3% on duty benefit (Multibagg)",
+    "https://www.multibagg.ai/market-pulse/articles/titan-company-jewellery-duty-benefit-ppt-cmw3may3m00b92kqqmptto9ll"
+   ],
+   [
+    "Titan FY26 results (Titan Company)",
+    "https://titancompany.in/news/titan-FY26-results"
+   ],
+   [
+    "Titan registers strong start to FY27 (Titan Company)",
+    "https://www.titancompany.in/news/titan-registers-strong-start-fy27"
+   ]
+  ]
+ },
+ {
+  "id": "swiggy-q2-fy27-instamart-peak-loss",
+  "added": "2026-12-04",
+  "title": "Swiggy Q2 FY27: food delivery funds the war, Instamart's losses may have peaked",
+  "publisher": "Swiggy Ltd (shareholder letter)",
+  "published": "Oct 2026",
+  "sector": "Consumer",
+  "kicker": "A 3.4%-of-GOV food delivery margin cannot carry a -9.7% Instamart margin for long; the case rests on Instamart reaching ₹60,000 crore NOV scale.",
+  "read_mins": 11,
+  "url": "https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf",
+  "numbers": [
+   [
+    "₹20,793 cr",
+    "Consumer GOV, Q2 FY27 (+25% YoY)"
+   ],
+   [
+    "-₹760 cr",
+    "Consolidated adjusted EBITDA"
+   ],
+   [
+    "3.4%",
+    "Food delivery adj. EBITDA, % of GOV"
+   ],
+   [
+    "-9.7%",
+    "Instamart adj. EBITDA, % of GOV"
+   ]
+  ],
+  "summary": [
+   "Revenue grew 36% YoY to ₹7,571 crore and net loss narrowed 16% to ₹922 crore, but adjusted EBITDA loss widened to ₹760 crore from ₹651 crore in Q1.",
+   "Food delivery posted a record ₹341 crore adjusted EBITDA (3.4% of GOV) on ₹10,054 crore GOV, up 18% YoY.",
+   "Instamart GOV grew 31% YoY to ₹9,230 crore, but adjusted EBITDA loss rose to ₹895 crore and contribution margin slipped to about -1% of GOV.",
+   "Management says Instamart losses peaked this quarter; breakeven needs about ₹60,000 crore annualised NOV and ₹30 contribution per order."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Swiggy's Q2 FY27 (July-September 2026) letter shows a two-engine company with opposite economics. Food delivery is a maturing profit engine: GOV of ₹10,054 crore, up 18% YoY, and a record adjusted EBITDA of ₹341 crore. Instamart is a high-growth cash burner: GOV of ₹9,230 crore, up 31% YoY, with an adjusted EBITDA loss of ₹895 crore.",
+     "Consolidated adjusted EBITDA loss was ₹760 crore, worse than ₹651 crore in Q1. Cash fell ₹705 crore in the quarter to ₹13,662 crore. Swiggy added 69 stores to reach 1,240 across 133 cities, and Instamart orders per active dark store per day rose to 1,192 from 1,089.",
+     "Management states Instamart's adjusted EBITDA losses peaked in Q2. It sets two breakeven markers: about ₹60,000 crore of annualised NOV, versus about ₹26,400 crore now, and about ₹30 of contribution per order."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Segment economics side by side. Margins are adjusted EBITDA as a share of GOV."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "GOV (₹ cr)",
+      "GOV growth YoY",
+      "Adj. EBITDA (₹ cr)",
+      "Adj. EBITDA % GOV"
+     ],
+     "rows": [
+      [
+       "Food delivery",
+       "10,054",
+       "18%",
+       "341",
+       "3.4%"
+      ],
+      [
+       "Instamart",
+       "9,230",
+       "31%",
+       "-895",
+       "-9.7%"
+      ],
+      [
+       "Out-of-home (Dineout, Scenes)",
+       "1,508",
+       "35%",
+       "8",
+       "0.5%"
+      ],
+      [
+       "Platform innovations",
+       "n/a",
+       "n/a",
+       "-162",
+       "n/a"
+      ],
+      [
+       "Consolidated",
+       "20,793",
+       "25%",
+       "-760",
+       "-3.7%"
+      ]
+     ],
+     "note": "Source: Swiggy Q2 FY27 shareholder letter (via Inc42 and Open). Out-of-home and consolidated margins are our calculations."
+    }
+   },
+   {
+    "h": "Food delivery margin keeps compounding",
+    "p": [
+     "Adjusted EBITDA has risen in four of the last six quarters and hit a record in Q2 FY27."
+    ],
+    "line": {
+     "title": "Food delivery adjusted EBITDA by quarter",
+     "unit": "₹ crore",
+     "points": [
+      [
+       "Q4 FY25",
+       212
+      ],
+      [
+       "Q1 FY26",
+       192
+      ],
+      [
+       "Q2 FY26",
+       240
+      ],
+      [
+       "Q3 FY26",
+       272
+      ],
+      [
+       "Q4 FY26",
+       297
+      ],
+      [
+       "Q1 FY27",
+       292
+      ],
+      [
+       "Q2 FY27",
+       341
+      ]
+     ],
+     "note": "Source: Swiggy Q4 FY26 shareholder letter; Q1 and Q2 FY27 via Inc42."
+    }
+   },
+   {
+    "h": "Instamart losses: flat for seven quarters",
+    "p": [
+     "Absolute losses have not fallen; only the loss as a share of GOV has improved, from about -18% to -9.7%."
+    ],
+    "line": {
+     "title": "Instamart adjusted EBITDA by quarter",
+     "unit": "₹ crore",
+     "points": [
+      [
+       "Q4 FY25",
+       -840
+      ],
+      [
+       "Q1 FY26",
+       -896
+      ],
+      [
+       "Q2 FY26",
+       -849
+      ],
+      [
+       "Q3 FY26",
+       -908
+      ],
+      [
+       "Q4 FY26",
+       -858
+      ],
+      [
+       "Q1 FY27",
+       -778
+      ],
+      [
+       "Q2 FY27",
+       -895
+      ]
+     ],
+     "note": "Source: Swiggy Q4 FY26 shareholder letter; Q1 and Q2 FY27 via Inc42 and Open."
+    }
+   },
+   {
+    "h": "Dark-store network growth",
+    "bars": {
+     "title": "Instamart dark stores at quarter end",
+     "unit": "stores",
+     "items": [
+      [
+       "Q4 FY25",
+       1021
+      ],
+      [
+       "Q1 FY26",
+       1062
+      ],
+      [
+       "Q2 FY26",
+       1102
+      ],
+      [
+       "Q3 FY26",
+       1136
+      ],
+      [
+       "Q4 FY26",
+       1143
+      ],
+      [
+       "Q1 FY27",
+       1171
+      ],
+      [
+       "Q2 FY27",
+       1240
+      ]
+     ],
+     "note": "Source: Swiggy Q4 FY26 shareholder letter and Q2 FY27 letter (via Inc42). Q1 FY27 derived as 1,240 minus 69 added in Q2."
+    }
+   },
+   {
+    "h": "GOV mix: quick commerce nearly half",
+    "share": {
+     "title": "Consumer GOV by segment, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Food delivery",
+       48.3
+      ],
+      [
+       "Instamart",
+       44.4
+      ],
+      [
+       "Out-of-home",
+       7.3
+      ]
+     ],
+     "note": "Source: Swiggy Q2 FY27 shareholder letter. Our calculation on segment GOV."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: contribution margin bridge to breakeven",
+    "p": [
+     "Quick-commerce economics stack in layers. Take rate, ad income and fees, minus last-mile delivery, dark-store opex and discounts, give contribution margin. Subtract fixed costs (tech, brand, corporate) to get adjusted EBITDA. Instamart is at about -1% contribution and -9.7% EBITDA, so roughly 8.7 points of GOV are fixed-cost layers that only scale can absorb.",
+     "Management's two markers map onto this bridge. ₹30 contribution per order fixes the variable layer. Moving NOV from about ₹26,400 crore to ₹60,000 crore annualised (about 2.3x) spreads fixed costs. Both must happen; growth with negative contribution only scales the loss."
+    ],
+    "list": [
+     "Per-order view: at ₹9,230 crore GOV and 130.3 million orders, GOV per order is about ₹708 (derived).",
+     "Contribution per order is about -₹7 today (-1% of ₹708, illustrative) against a ₹30 target, a gap of roughly ₹37.",
+     "Adjusted EBITDA per order is about -₹69 (derived), so fixed-cost absorption is the bigger gap.",
+     "Store density: 1,192 orders per active store per day, up from 1,089, is the throughput KPI that drives contribution.",
+     "Inventory-model transition: owning inventory raises gross margin capture but adds working capital.",
+     "Cash runway: ₹13,662 crore cash at about ₹700 crore quarterly burn is ample, but competitive spend sets the real burn."
+    ]
+   },
+   {
+    "h": "How segment EBITDA adds up to -₹760 crore",
+    "p": [
+     "Food delivery covers less than 40% of the Instamart loss."
+    ],
+    "bridge": {
+     "title": "Adjusted EBITDA by segment, Q2 FY27",
+     "unit": "₹ crore",
+     "start": 341,
+     "start_label": "Food delivery",
+     "end_label": "Consolidated",
+     "items": [
+      [
+       "Instamart",
+       -895
+      ],
+      [
+       "Out-of-home",
+       8
+      ],
+      [
+       "Platform innovations",
+       -162
+      ],
+      [
+       "Unallocated and other (derived residual)",
+       -52
+      ]
+     ],
+     "note": "Source: Swiggy Q2 FY27 shareholder letter (via Inc42). Residual is our calculation: -760 - (341 - 895 + 8 - 162) = -52."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Food delivery: adjusted EBITDA margin rose from 2.8% to 3.4% of GOV YoY, about 60 bps of expansion, with EBITDA up 42% on 18% GOV growth. That is operating leverage: fixed costs grow slower than GOV. Value formats (Bolt and the ₹99 Store) now exceed 25% of volumes; they lower AOV but raise frequency, so margin per order must be watched.",
+     "Instamart: NOV of ₹6,594 crore (GOV net of discounts) grew 13% QoQ, and orders grew 13.8% QoQ. GOV grew faster than NOV, which hints at higher discounting. Contribution fell 82 bps QoQ to about -1%. This is a classic land-grab trade-off: buy share now with negative contribution, and fix margins as density rises. Month-one retention averaged above 60%, which supports the cohort-LTV argument.",
+     "Group view: revenue growth of 36% outran expense growth of 30%, and net loss fell 16% YoY. But adjusted EBITDA loss rose QoQ because platform innovations (including Toing) lost ₹162 crore and Instamart losses rose. Monthly transacting users reached 27.8 million, up 21%, so the cross-sell funnel between food and grocery is widening."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "The 'losses peaked' claim is guidance, not a result; Q1 FY27 also looked like a peak before Q2 rose again.",
+     "Margin as % of GOV flatters; absolute Instamart losses have stayed around ₹780-910 crore for seven quarters.",
+     "The ₹60,000 crore NOV breakeven needs about 2.3x scale in a market where Blinkit and Zepto are also expanding.",
+     "Value formats may lift volume but dilute AOV and margin per order in food delivery."
+    ]
+   }
+  ],
+  "so_what": [
+   "Food delivery is a cash cow; Instamart is a question mark that needs a market-share answer, not just growth.",
+   "In quick commerce, contribution per order and orders per store per day matter more than GOV growth.",
+   "Compare Swiggy with Eternal on the same layers: contribution, store density and fixed-cost absorption.",
+   "Watch whether NOV growth outpaces GOV growth; that is the cleanest signal that discounting is easing."
+  ],
+  "case_angle": "Case prompt: Swiggy's board asks whether to slow Instamart store additions to protect cash. Build a store-cohort model with orders per store per day, contribution per order and fixed cost per store. Show the NOV path to ₹60,000 crore annualised under fast and slow expansion, and the cumulative cash burn of each.",
+  "glossary": [
+   [
+    "GOV",
+    "Gross order value: total value of orders including taxes, fees and before discounts."
+   ],
+   [
+    "NOV",
+    "Net order value: GOV minus customer discounts."
+   ],
+   [
+    "Contribution margin",
+    "Revenue minus variable costs (delivery, store opex, discounts, payment), before fixed costs."
+   ],
+   [
+    "Adjusted EBITDA",
+    "EBITDA excluding ESOP costs and other non-cash or one-off items, per company definition."
+   ],
+   [
+    "MTU",
+    "Monthly transacting users: unique customers who placed at least one order in a month."
+   ],
+   [
+    "Dark store",
+    "A small warehouse closed to walk-in shoppers, used to fulfil quick-commerce orders."
+   ],
+   [
+    "Operating leverage",
+    "Profit growing faster than revenue because fixed costs grow slower than volume."
+   ],
+   [
+    "Throughput",
+    "Orders handled per store per day; the main driver of dark-store unit economics."
+   ]
+  ],
+  "sources": [
+   [
+    "Swiggy Q2: loss narrows 16% YoY to ₹922 cr, revenue jumps 36% (Inc42)",
+    "https://inc42.com/buzz/swiggy-q2-loss-narrows-16-yoy-to-%E2%82%B9922-cr-revenue-jumps-36/"
+   ],
+   [
+    "Swiggy Q2 analysis: have Instamart's losses finally peaked? (Open)",
+    "https://openthemagazine.com/business/swiggy-q2-analysis-have-instamarts-losses-finally-peaked"
+   ],
+   [
+    "Swiggy Q4 FY2026 shareholder letter",
+    "https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf"
+   ],
+   [
+    "Swiggy Q1 FY2027 shareholder letter",
+    "https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf"
+   ]
+  ]
  }
 ]
