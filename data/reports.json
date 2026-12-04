@@ -2823,5 +2823,953 @@
     "https://mailcontent.icicidirect.com/mailcontent/idirect_marutisuzuki_q1fy27.pdf"
    ]
   ]
+ },
+ {
+  "id": "hdfc-bank-q2-fy27-results",
+  "added": "2026-12-04",
+  "title": "HDFC Bank Q2 FY27: deposits +18.8% outrun loans +16.3%, but NIM slips to 3.16% and CASA falls to 31.6%",
+  "publisher": "HDFC Bank Ltd (investor relations)",
+  "published": "Oct 2026",
+  "sector": "Banking",
+  "kicker": "HDFC Bank has fixed its loan-to-deposit ratio by buying expensive time deposits, and it is paying for that in margin.",
+  "read_mins": 10,
+  "url": "https://www.hdfcbank.com/personal/about-us/investor-relations",
+  "numbers": [
+   [
+    "₹34,619 cr",
+    "Net interest income (+9.7% YoY)"
+   ],
+   [
+    "3.16%",
+    "NIM on total assets (3.26% in Q1)"
+   ],
+   [
+    "1.11%",
+    "Gross NPA ratio (1.24% a year ago)"
+   ],
+   [
+    "31.6%",
+    "CASA ratio, period-end"
+   ]
+  ],
+  "summary": [
+   "Standalone PAT rose 4.7% to ₹19,510 crore; excluding treasury gains it rose about 12.6%.",
+   "Period-end deposits grew 18.8% to about ₹33.27 lakh crore, ahead of gross advances at 16.3%, so the CD ratio is about 96.8% (derived).",
+   "NIM on total assets fell to 3.16% from 3.26% in Q1 as time deposits grew 22.8% and CASA grew only 10.8%.",
+   "Asset quality improved: GNPA 1.11%, NNPA 0.37%, total credit cost 0.44%."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "HDFC Bank reported Q2 FY27, the quarter to 30 September 2026, on 17 October 2026. Standalone net profit was ₹19,510 crore, up 4.7% YoY. Net interest income was ₹34,619 crore, up 9.7%. Net revenue was ₹48,450 crore, up 5.6%. Operating expenses were ₹18,970 crore, up 5.5%, and the cost-to-income ratio was 39.1%.",
+     "Non-interest income fell 3.6% to ₹13,830 crore because treasury gains dropped from ₹2,390 crore to ₹780 crore. Fees and commissions rose 9.6% to ₹9,690 crore. Profit excluding treasury gains was ₹18,930 crore, up 12.6%, which is a cleaner read of the core business.",
+     "On the balance sheet, period-end deposits were about ₹33.27 lakh crore, up 18.8% YoY and 4.9% QoQ. Gross advances were about ₹32.20 lakh crore, up 16.3%. Advances under management rose 15.3%. The bank also mobilised USD 11.5 billion of FCNR(B) swap deposits in the quarter."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Three lines matter most: deposits, margin and CASA. Deposit growth is accelerating, margin is falling for a second quarter, and the share of cheap CASA money keeps shrinking."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "Q4 FY26",
+      "Q1 FY27",
+      "Q2 FY27",
+      "Direction"
+     ],
+     "rows": [
+      [
+       "NIM on total assets",
+       "3.38%",
+       "3.26%",
+       "3.16%",
+       "Down 22 bps in two quarters (derived)"
+      ],
+      [
+       "CASA ratio",
+       "34.0%",
+       "32.0%",
+       "31.6%",
+       "Down"
+      ],
+      [
+       "GNPA ratio",
+       "1.15%",
+       "1.17%",
+       "1.11%",
+       "Better"
+      ],
+      [
+       "Credit cost",
+       "n/a",
+       "0.40%",
+       "0.44%",
+       "Slightly higher"
+      ],
+      [
+       "Standalone PAT",
+       "₹19,221 cr",
+       "₹19,060 cr",
+       "₹19,510 cr",
+       "Up"
+      ],
+      [
+       "NII",
+       "₹33,282 cr",
+       "₹33,534 cr",
+       "₹34,619 cr",
+       "Up"
+      ]
+     ],
+     "note": "Source: HDFC Bank Q2 FY27 results via Finology Ticker and HelloBanker; Q1 FY27 via Finology Ticker; Q4 FY26 via Angel One. Q4 FY26 CASA ratio from Q1 article's comparison. Q4 FY26 GNPA ratio as reported by Angel One (article text labels appear swapped)."
+    }
+   },
+   {
+    "h": "Asset quality: GNPA ratio is falling",
+    "p": [
+     "The gross NPA ratio dipped in Q1 on a seasonal agriculture effect and then fell again. Excluding agriculture, GNPA was 0.87% in Sep 2026 against 0.99% a year earlier."
+    ],
+    "line": {
+     "title": "Gross NPA ratio",
+     "unit": "%",
+     "points": [
+      [
+       "Sep 2025",
+       1.24
+      ],
+      [
+       "Mar 2026",
+       1.15
+      ],
+      [
+       "Jun 2026",
+       1.17
+      ],
+      [
+       "Sep 2026",
+       1.11
+      ]
+     ],
+     "note": "Source: HDFC Bank results via Finology Ticker, HelloBanker and Angel One."
+    }
+   },
+   {
+    "h": "Deposits are the growth engine, not CASA",
+    "bars": {
+     "title": "YoY growth by line, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Time deposits",
+       22.8
+      ],
+      [
+       "Total deposits",
+       18.8
+      ],
+      [
+       "Gross advances",
+       16.3
+      ],
+      [
+       "Advances under mgmt",
+       15.3
+      ],
+      [
+       "CASA deposits",
+       10.8
+      ],
+      [
+       "NII",
+       9.7
+      ],
+      [
+       "Net revenue",
+       5.6
+      ],
+      [
+       "Opex",
+       5.5
+      ],
+      [
+       "PAT",
+       4.7
+      ]
+     ],
+     "note": "Source: HDFC Bank Q2 FY27 results via Finology Ticker, HelloBanker, PSU Connect."
+    }
+   },
+   {
+    "h": "Where the revenue comes from",
+    "share": {
+     "title": "Net revenue mix, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Net interest income",
+       71.5
+      ],
+      [
+       "Fees and commissions",
+       20.0
+      ],
+      [
+       "Other non-interest income",
+       6.9
+      ],
+      [
+       "Treasury gains",
+       1.6
+      ]
+     ],
+     "note": "Source: HDFC Bank Q2 FY27 via Finology Ticker. Shares are our calculation; other non-interest income is the residual (₹3,360 cr, derived)."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: the post-merger funding trade-off",
+    "p": [
+     "After the 2023 HDFC Ltd merger, the bank carried a high loan book funded partly by borrowings, so its CD ratio was above 100%. The fix is to grow deposits faster than loans. That is what Q2 shows: deposits +18.8%, gross advances +16.3%.",
+     "The cost is in the mix. Time deposits grew 22.8% and CASA 10.8%, so the CASA ratio drifted from 34.0% to 31.6%. Costlier funding meets a loan book where yield fell to 7.6% from 7.8%. Margin is squeezed from both ends."
+    ],
+    "list": [
+     "CD ratio is about 96.8% on gross advances over deposits (derived); not a bank-reported figure.",
+     "Cost of funds is 4.4% against asset yield of 7.6%, a spread of about 3.2 points (derived).",
+     "Margin fell 10 bps QoQ and 22 bps in two quarters (derived).",
+     "Loan growth of 16.3% is now faster than most of the year, so the deposit race is working.",
+     "Credit cost of 0.44% is low; the margin hit is not a credit problem.",
+     "Management's lever is CASA recovery; without it NIM stays under pressure."
+    ]
+   },
+   {
+    "h": "How PAT rose ₹869 crore",
+    "p": [
+     "Higher NII did all the work. Lower other income, higher opex and tax together took back most of it."
+    ],
+    "bridge": {
+     "title": "Standalone PAT bridge, Q2 FY26 to Q2 FY27",
+     "unit": "₹ crore",
+     "start": 18641,
+     "start_label": "Q2 FY26 PAT",
+     "end_label": "Q2 FY27 PAT",
+     "items": [
+      [
+       "Net interest income",
+       3069
+      ],
+      [
+       "Other income",
+       -520
+      ],
+      [
+       "Operating expenses",
+       -990
+      ],
+      [
+       "Provisions",
+       -70
+      ],
+      [
+       "Tax and other (residual)",
+       -620
+      ]
+     ],
+     "note": "Source: HDFC Bank results via Finology Ticker (NII 34,619 vs 31,550; other income 13,830 vs 14,350; opex 18,970 vs 17,980; provisions 3,570 vs 3,500). Tax and residual is our calculation."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "NIM on total assets was 3.16% and 3.32% on interest-earning assets. NII grew 9.7% while average advances under management grew 14.1%, so NII is growing slower than loans: a sign of margin compression, not volume weakness. Yield on assets fell to 7.6% from 7.8% a year ago, while cost of funds was 4.4%.",
+     "Operating leverage is modest. Net revenue grew 5.6% and opex 5.5%, so cost-to-income stayed near 39.1%. Pre-provision profit growth is held down by treasury: excluding the ₹1,610 crore drop in treasury gains (derived), the core trend is stronger, as the 12.6% growth in PAT ex-treasury shows.",
+     "Returns are steady but not rising. ROA was 1.78% and ROE 13.5% as reported by the secondary source. Capital adequacy is 18.9%, well above the 11.9% requirement, which lowers ROE. Credit cost was 0.44% (32 bps net of recoveries), specific provision coverage 67%, and the stock of provisions ₹735 billion. Liquidity is comfortable: LCR averaged 113% and NSFR was 118%."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Figures come from press coverage of the results, not the investor presentation itself; verify against the bank's filing.",
+     "Sources differ on gross NPA in rupees (₹341 bn versus ₹358 bn in Finology; ₹35,810 crore in HelloBanker); the ratio of 1.11% is consistent.",
+     "ROA, ROE, and cost of funds each appear in one source only.",
+     "A CD ratio near 97% is derived and mixes period-end gross advances with deposits; the bank's own definition may differ."
+    ]
+   }
+  ],
+  "so_what": [
+   "Deposit mobilisation, not loan demand, is the binding constraint for large Indian banks.",
+   "Competing for time deposits protects liquidity but costs margin; CASA is the real franchise value.",
+   "Watch whether NIM stabilises near 3.1-3.2% in Q3 as repricing of deposits catches up.",
+   "Falling GNPA gives room to absorb a lower margin without hurting returns."
+  ],
+  "case_angle": "HDFC Bank's CFO must choose between paying up for time deposits to hold 16%+ loan growth and slowing loans to protect a 3.16% NIM. Build a model of NIM against CASA ratio and CD ratio, then test growth scenarios.",
+  "glossary": [
+   [
+    "NIM",
+    "Net interest margin: net interest income divided by average assets (total or interest-earning)."
+   ],
+   [
+    "CASA ratio",
+    "Current and savings account deposits as a share of total deposits; cheap, sticky funding."
+   ],
+   [
+    "CD ratio",
+    "Credit-deposit ratio: advances divided by deposits; above 100% means loans are partly funded by borrowings."
+   ],
+   [
+    "Cost of funds",
+    "Average interest cost of deposits and borrowings."
+   ],
+   [
+    "Credit cost",
+    "Provisions for loan losses as a share of average loans."
+   ],
+   [
+    "GNPA / NNPA",
+    "Gross and net non-performing assets as a share of loans; net is after provisions."
+   ],
+   [
+    "ROA",
+    "Return on assets: profit divided by average total assets."
+   ],
+   [
+    "FCNR(B) swap",
+    "Foreign currency deposits from NRIs swapped into rupees, used to raise deposits."
+   ]
+  ],
+  "sources": [
+   [
+    "HDFC Bank Q2 FY27 results analysis (Finology Ticker)",
+    "https://ticker.finology.in/discover/market-update/hdfc-bank-q2-fy27-results-analysis"
+   ],
+   [
+    "HDFC Bank Q2 results FY27 (HelloBanker)",
+    "https://hellobanker.in/hdfc-bank-q2-results-fy27-net-profit-rises-4-7-to-%e2%82%b919510-crore-npa-ratio-improves-to-1-11/"
+   ],
+   [
+    "HDFC Bank Q2 FY27 period-end advances and deposits (PSU Connect)",
+    "https://www.psuconnect.in/financial/hdfc-bank-q2-fy27-period-end-advances-cross-33-lakh-crore"
+   ],
+   [
+    "HDFC Bank Q1 FY27 results analysis (Finology Ticker)",
+    "https://ticker.finology.in/discover/market-update/hdfc-bank-q1-fy27-results-analysis"
+   ]
+  ]
+ },
+ {
+  "id": "sebi-fno-individual-trader-study-fy26",
+  "added": "2026-12-04",
+  "title": "SEBI F&O study FY26: 87.7% of individual traders still lose money, but net losses fall 18% to ₹91,685 crore as 20% of traders leave",
+  "publisher": "SEBI (Department of Economic and Policy Analysis II)",
+  "published": "Aug 2026",
+  "sector": "Capital Markets",
+  "kicker": "Fewer people traded F&O in FY26 and losses shrank, yet nearly nine in ten who stayed still lost, and options drove 92% of the damage.",
+  "read_mins": 10,
+  "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf",
+  "numbers": [
+   [
+    "87.7%",
+    "Individual F&O traders with net loss, FY26 (90.9% in FY25)"
+   ],
+   [
+    "₹91,685 cr",
+    "Aggregate net loss, FY26 (-18% vs ₹1,11,788 cr)"
+   ],
+   [
+    "~₹24,800 cr",
+    "Transaction costs paid in FY26, similar to FY25"
+   ],
+   [
+    "78.6 lakh",
+    "Individual traders in sample, FY26 (98.1 lakh in FY25)"
+   ]
+  ],
+  "summary": [
+   "SEBI's latest study (Aug 2026, covering FY25 and FY26) finds 87.7% of individual F&O traders lost money in FY26, down from 90.9% in FY25 and 91.1% in FY24.",
+   "Aggregate net losses fell about 18% to ₹91,685 crore in FY26. Cumulative losses over FY22 to FY26 are about ₹3.85 lakh crore.",
+   "Options caused about 92% of FY26 losses. Transaction costs of about ₹24,800 crore a year make a loss-maker's position worse: costs were 35% of gross losses.",
+   "Trader numbers fell from 98.1 lakh to 78.6 lakh after the FY25 index-derivative curbs, but SEBI says the study does not prove cause."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "SEBI's Department of Economic and Policy Analysis II published the study in August 2026. It follows the earlier FY22 to FY24 and FY25 studies. It tracks individual traders in equity derivatives using data from the top brokers, and measures profit and loss after transaction costs.",
+     "In FY26, 87.7% of individual traders had net losses. That is down from 90.9% in FY25 and 91.1% in FY24. On a gross basis, before costs, the share is 82.1%. So costs alone turn about 5.6 points of traders from winners into losers (derived). Options traders lost at 87.7%, while futures traders lost at about 66%.",
+     "Losses are concentrated. About 23% of traders account for nearly 90% of total losses. Average loss per loss-maker (₹1.47 lakh) is about 21% above average profit per profit-maker (₹1.22 lakh). The report also states that SEBI's FY25 measures on index derivatives coincided with lower participation but that the study cannot prove they caused it."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Loss incidence has barely moved in four years, but the number of traders peaked in FY25 and then dropped sharply. Average loss per trader rose even as the total fell."
+    ],
+    "table": {
+     "head": [
+      "Year",
+      "Traders (lakh)",
+      "Loss-makers (%)",
+      "Net P&L (₹ crore)",
+      "Avg loss per trader (₹)"
+     ],
+     "rows": [
+      [
+       "FY23",
+       "58.35",
+       "91.7%",
+       "-65,747",
+       "1,12,677"
+      ],
+      [
+       "FY24",
+       "86.26",
+       "91.1%",
+       "-74,812",
+       "86,728"
+      ],
+      [
+       "FY25",
+       "98.10",
+       "90.9%",
+       "-1,11,788",
+       "1,13,913"
+      ],
+      [
+       "FY26",
+       "78.60",
+       "87.7%",
+       "-91,685",
+       "1,16,654"
+      ]
+     ],
+     "note": "Source: SEBI study, Aug 2026 (Table 32, top-15 broker individual traders). The report gives FY25 average loss as both ₹1.13 and ₹1.14 lakh in text."
+    }
+   },
+   {
+    "h": "Losses jumped in FY25, then eased",
+    "p": [
+     "Net losses rose 49% in FY25 as trader numbers peaked, then fell 18% in FY26 as participation dropped."
+    ],
+    "line": {
+     "title": "Aggregate net loss of individual F&O traders",
+     "unit": "₹ crore",
+     "points": [
+      [
+       "FY23",
+       65747
+      ],
+      [
+       "FY24",
+       74812
+      ],
+      [
+       "FY25",
+       111788
+      ],
+      [
+       "FY26",
+       91685
+      ]
+     ],
+     "note": "Source: SEBI study, Aug 2026 (Table 32). Values shown as positive losses."
+    }
+   },
+   {
+    "h": "Who loses most: cohorts compared",
+    "bars": {
+     "title": "Share of traders with net loss, FY26 (by segment, age, income)",
+     "unit": "%",
+     "items": [
+      [
+       "Under-30 traders",
+       89
+      ],
+      [
+       "Income below ₹5 lakh",
+       88
+      ],
+      [
+       "All options traders",
+       87.7
+      ],
+      [
+       "Gross basis (before costs)",
+       82.1
+      ],
+      [
+       "Income above ₹1 crore",
+       81
+      ],
+      [
+       "Age above 60",
+       81
+      ],
+      [
+       "Futures traders",
+       66
+      ]
+     ],
+     "note": "Source: SEBI study, Aug 2026, via Business Today (21 Aug 2026). Age and income cut is based on about 55% of the sample for income."
+    }
+   },
+   {
+    "h": "Where the transaction cost goes",
+    "share": {
+     "title": "Individual traders' transaction costs, FY26 (about ₹24,859 cr)",
+     "unit": "%",
+     "items": [
+      [
+       "Brokerage",
+       44.3
+      ],
+      [
+       "STT",
+       26.7
+      ],
+      [
+       "Exchange charges",
+       15.8
+      ],
+      [
+       "GST",
+       11.0
+      ],
+      [
+       "Stamp duty",
+       1.3
+      ],
+      [
+       "SEBI fees",
+       0.9
+      ]
+     ],
+     "note": "Source: SEBI study, Aug 2026. STT was ₹6,645 crore, up 35% from ₹4,920 crore in FY25."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: separating skill, cost and behaviour",
+    "p": [
+     "A consultant would split the loss into three buckets: gross trading loss, transaction cost, and who is playing. Gross, 82.1% still lose, so costs are not the main story. But costs are a fixed drag that hits frequent traders hardest. Costs were 35% of gross losses for loss-makers against 21% of gross profits for winners.",
+     "The second lens is the customer. Under-30s are 43% of traders (31% in FY22) and 89% of them lose. About 43 lakh traders had no equity portfolio at end-FY26. For them, F&O is not hedging. It is speculation with high turnover on small capital."
+    ],
+    "list": [
+     "Participation fell about 20% in FY26, with exits of 45.7 lakh against 26 lakh in FY25.",
+     "New entrants fell from 43.1 lakh in FY24 to 34.3 lakh in FY25 and 20.8 lakh in FY26.",
+     "Index options losses fell about 20%, from ₹88,529 crore to ₹71,269 crore.",
+     "Traders below ₹5 lakh income are about three-quarters of the base, 43% of turnover and 53% of losses.",
+     "Expiry-day share of index options turnover fell from 70% to 59%.",
+     "Brokerage share of costs fell from 52% (FY22) to 44%, while STT rose from 13% to 27%."
+    ]
+   },
+   {
+    "h": "How net losses fell by ₹20,103 crore",
+    "p": [
+     "Almost all of the improvement came from index options. The rest is a residual covering futures, stock options and other items."
+    ],
+    "bridge": {
+     "title": "Net P&L bridge, FY25 to FY26",
+     "unit": "₹ crore",
+     "start": -111788,
+     "start_label": "FY25 net P&L",
+     "end_label": "FY26 net P&L",
+     "items": [
+      [
+       "Lower index options losses",
+       17260
+      ],
+      [
+       "Other (residual)",
+       2843
+      ]
+     ],
+     "note": "Source: SEBI study via Business Today (index options losses ₹88,529 cr to ₹71,269 cr; net P&L -₹1,11,788 cr to -₹91,685 cr). Residual is our calculation."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Loss concentration is the key statistic. FY26 net loss of ₹91,685 crore over 78.6 lakh traders gives ₹1.17 lakh each. But 68.9 lakh were loss-makers (derived from Table 32), so the average among losers is higher, at ₹1.47 lakh. Cumulative FY22 to FY26 losses are about ₹3.85 lakh crore, against cumulative transaction costs near ₹1 lakh crore, so costs equal roughly a quarter of net losses (derived).",
+     "Regulatory effect. SEBI's measures (one weekly expiry index per exchange, higher minimum contract size, upfront option premium collection, removal of expiry-day calendar-spread benefit, extra extreme loss margin on expiry day) took effect from Nov 2024 onwards. Between Q2 and Q4 FY25, participation fell 25.4% for all traders and 26.8% for index options. Yet premium turnover recovered: ₹65,935 crore average daily before the measures, ₹54,771 crore after (-17.4%), then ₹81,696 crore in Oct 2025 to Mar 2026. Average turnover per index options trader rose 12.3%. So fewer people trade, but the survivors trade more.",
+     "Cost structure. Costs of about ₹24,800 crore were flat between years, but average cost per trader rose from ₹26,027 to ₹31,628 as the base shrank. Sample-level studies in the report show 92.8% of traders in the sample are only options buyers, with an average loss of ₹1.3 lakh, while the few majorly options sellers lose an average of ₹51.7 lakh each."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "The report is based on top-15 broker data and a sample of about 5,000 traders for behavioural cuts, so sample figures are not population totals.",
+     "SEBI says it does not establish causality between the Nov 2024 measures and the fall in traders, so other factors may also explain it.",
+     "The report contains internal inconsistencies, such as FY25 loss-makers of 89.2 lakh (Table 32) and 92.83 lakh (Table 47), and 78.6 vs 81.6 vs 87.5 lakh traders for FY26.",
+     "Fewer traders is not the same as less speculation: turnover per remaining index options trader rose."
+    ]
+   }
+  ],
+  "so_what": [
+   "Retail F&O is a shrinking but still loss-heavy market; broker revenue per client matters more than client count.",
+   "STT and brokerage are now a larger drag than exchange charges; a platform with lower cost per trade can claim share.",
+   "Regulation worked on participation and loss size, not on loss incidence, which stays near 90%.",
+   "Wealth managers can pitch to the 43% under-30 base who exit after repeated losses."
+  ],
+  "case_angle": "A listed broker sees active F&O clients fall 20% after SEBI's study. Build a revenue model with clients, turnover per client and cost per trade, then test strategies: diversify into equity SIPs, or push algo and options-seller products.",
+  "glossary": [
+   [
+    "Equity derivatives segment (EDS)",
+    "Futures and options contracts on stocks and indices traded on exchanges."
+   ],
+   [
+    "Loss-maker",
+    "Trader whose net profit and loss after transaction costs is negative in the year."
+   ],
+   [
+    "Notional turnover",
+    "Contract value of all futures and options positions, far larger than premium paid."
+   ],
+   [
+    "STT",
+    "Securities Transaction Tax, levied on each trade; higher on options premium and futures sales."
+   ],
+   [
+    "0DTE",
+    "Zero days to expiry: options traded on the day they expire."
+   ],
+   [
+    "Extreme loss margin",
+    "Extra margin on short options on expiry day to cover tail risk."
+   ],
+   [
+    "Gross vs net P&L",
+    "Gross is before brokerage, taxes and fees; net is after them."
+   ],
+   [
+    "Exit rate",
+    "Share of traders who leave the segment in a period."
+   ]
+  ],
+  "sources": [
+   [
+    "SEBI study on individual traders in equity derivatives, FY25-FY26 (Aug 2026)",
+    "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf"
+   ],
+   [
+    "SEBI trading behaviour study, FY25-FY26 (Aug 2026)",
+    "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf"
+   ],
+   [
+    "Business Today: Rs 91,685 cr lost, 88% of traders lost money in FY26",
+    "https://www.businesstoday.in/markets/story/rs91685-cr-lost-88-of-individual-traders-lost-money-in-fy26-options-drove-92-of-losses-550474-2026-08-21"
+   ],
+   [
+    "Business Standard: Net losses of traders in F&O widens in FY25",
+    "https://www.business-standard.com/markets/news/net-losses-of-traders-in-fo-widens-in-fy25-sebi-study-125070701221_1.html"
+   ]
+  ]
+ },
+ {
+  "id": "apollo-hospitals-q2-fy27-results",
+  "added": "2026-12-04",
+  "title": "Apollo Hospitals Q2 FY27: revenue up 23% to ₹7,615 cr and EBITDA up 29% to ₹1,191 cr as occupancy hits 73% and HealthCo turns profitable",
+  "publisher": "Apollo Hospitals Enterprise Ltd (investor presentation)",
+  "published": "Nov 2026",
+  "sector": "Healthcare",
+  "kicker": "Full hospitals and a leaner Apollo 24|7 lifted group margin to 15.6%, but 44% of revenue sits in a 5.9%-margin pharmacy business.",
+  "read_mins": 10,
+  "url": "https://www.apollohospitals.com/investor-relations/",
+  "numbers": [
+   [
+    "₹7,615 cr",
+    "Consolidated revenue (+23% YoY)"
+   ],
+   [
+    "₹1,191 cr",
+    "EBITDA (+29%), 15.6% margin"
+   ],
+   [
+    "73%",
+    "Hospital occupancy (69% a year ago)"
+   ],
+   [
+    "₹1,86,880",
+    "Revenue per inpatient (+8%)"
+   ]
+  ],
+  "summary": [
+   "Revenue rose 23% to ₹7,614.9 crore and EBITDA rose 28.9% to ₹1,191 crore, a margin of 15.6% against 14.9%.",
+   "Healthcare Services grew revenue 23% to ₹3,899.8 crore at a 24.0% EBITDA margin, down from 24.6% as new hospitals dilute the mix.",
+   "Apollo HealthCo (digital and pharmacy distribution) earned ₹193 crore EBITDA on ₹3,285.7 crore revenue, a 5.9% margin, up from 4.1%; the 24|7 digital cost fell to ₹91 crore from ₹126 crore.",
+   "Management plans about 5,800 beds over five years, and a pharmacy price cap from 9 November 2026 is an unquantified risk."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Apollo Hospitals reported Q2 FY27, the quarter to 30 September 2026, on 4 November 2026. Consolidated revenue was ₹7,614.9 crore, up 23%. EBITDA was ₹1,191 crore, up 29%. PAT was ₹630 crore per Kotak Neo and ₹659.5 crore per another summary; the gap is probably the minority share, so we avoid using it in calculations.",
+     "Occupancy was 73% against 69% a year earlier, a period when a seasonal dip was expected. Inpatient discharges rose 14% to 185,980. Revenue per inpatient rose 8% to ₹1,86,880 as average length of stay fell to 3.07 days from 3.14. International patient revenue grew 37%. Beds stood at 8,522 across 48 hospitals, from 8,050 across 45.",
+     "The group runs three segments: Healthcare Services (hospitals), Apollo HealthCo (Apollo 24|7 digital plus pharmacy distribution) and Apollo Health and Lifestyle (AHLL: diagnostics, clinics and retail health). HealthCo added 222 net stores to reach 7,662. The hospital CEO, Dr Madhu Sasidhar, steps down on 14 November 2026."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Every segment grew by at least 20%, but margin is very uneven. Hospitals earn four times the margin of HealthCo, so mix matters more than growth."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "Revenue Q2 FY27",
+      "YoY",
+      "EBITDA",
+      "EBITDA margin"
+     ],
+     "rows": [
+      [
+       "Healthcare Services",
+       "₹3,899.8 cr",
+       "+23%",
+       "₹936.5 cr",
+       "24.0% (24.6% a year ago)"
+      ],
+      [
+       "Apollo HealthCo",
+       "₹3,285.7 cr",
+       "+23%",
+       "₹193 cr",
+       "5.9% (4.1%)"
+      ],
+      [
+       "AHLL",
+       "₹429.4 cr",
+       "+20%",
+       "₹61.5 cr",
+       "14.3% (9.5%)"
+      ],
+      [
+       "Consolidated",
+       "₹7,614.9 cr",
+       "+23%",
+       "₹1,191 cr",
+       "15.6% (14.9%)"
+      ],
+      [
+       "Established hospitals",
+       "n/a",
+       "n/a",
+       "₹971 cr",
+       "25.8% (+61 bps)"
+      ],
+      [
+       "New hospitals",
+       "n/a",
+       "n/a",
+       "-₹35 cr loss",
+       "Guided limit ₹50 cr a quarter"
+      ]
+     ],
+     "note": "Source: Apollo Hospitals Q2 FY27 results as reported by Multibagg (segment table), Kotak Neo and CompoundingAI (established and new hospitals)."
+    }
+   },
+   {
+    "h": "Revenue: a 21-23% growth run",
+    "p": [
+     "Revenue has grown above 20% for two straight quarters, and Q2 added about ₹570 crore on Q1."
+    ],
+    "line": {
+     "title": "Consolidated revenue by quarter",
+     "unit": "₹ crore",
+     "points": [
+      [
+       "Q1 FY26",
+       5842
+      ],
+      [
+       "Q2 FY26 (derived)",
+       6191
+      ],
+      [
+       "Q1 FY27",
+       7043
+      ],
+      [
+       "Q2 FY27",
+       7614.9
+      ]
+     ],
+     "note": "Source: Kotak Neo (Q1 FY26 and Q1 FY27); Q2 FY26 derived from reported 23% growth, so approximate."
+    }
+   },
+   {
+    "h": "Margin ladder: hospitals pay for the pharmacy",
+    "bars": {
+     "title": "EBITDA margin by business, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Established hospitals",
+       25.8
+      ],
+      [
+       "Healthcare Services",
+       24.0
+      ],
+      [
+       "Consolidated",
+       15.6
+      ],
+      [
+       "AHLL",
+       14.3
+      ],
+      [
+       "Apollo HealthCo",
+       5.9
+      ]
+     ],
+     "note": "Source: Apollo Hospitals Q2 FY27 results via Multibagg and CompoundingAI; HealthCo margin is as reported after 24|7 costs and ESOP expense."
+    }
+   },
+   {
+    "h": "Revenue mix",
+    "share": {
+     "title": "Revenue share by segment, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Healthcare Services",
+       51.2
+      ],
+      [
+       "Apollo HealthCo",
+       43.1
+      ],
+      [
+       "AHLL",
+       5.6
+      ]
+     ],
+     "note": "Source: Multibagg segment table; shares are our calculation on ₹7,614.9 crore."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: mix and operating leverage",
+    "p": [
+     "A hospital group earns money on bed utilisation. Beds are mostly a fixed cost, so each extra point of occupancy flows to EBITDA. Occupancy rose four points, which is why established hospitals reached a 25.8% margin even as new hospitals lost ₹35 crore.",
+     "The mix problem is the other side. HealthCo is 43% of revenue but only 16% of segment EBITDA (derived: 193 of 1,191). Faster pharmacy growth lowers group margin even when every segment improves. That is why the planned demerger of HealthCo in Q4 FY27 matters for how the market values each part."
+    ],
+    "list": [
+     "Occupancy is up 4 points to 73%, while revenue per inpatient grew only 8%; volume, not price, drove growth.",
+     "New-hospital loss of ₹35 crore sits inside the guided ₹50 crore limit; Hyderabad is at break-even and three others are due by end FY27.",
+     "HealthCo margin of 5.9% is below the 6.5-7% target; management now expects about 6% pro forma by Q4 FY27.",
+     "Apollo 24|7 cost fell to ₹91 crore from ₹126 crore; digital reached a ₹1 crore cash profit against a ₹39 crore loss.",
+     "AHLL swung to ₹26 crore PAT from a loss, with margin up to 14.3% from 9.5%."
+    ]
+   },
+   {
+    "h": "How EBITDA grew ₹267 crore",
+    "p": [
+     "Hospitals supplied most of the gain, but HealthCo's improvement is the largest relative one."
+    ],
+    "bridge": {
+     "title": "EBITDA bridge, Q2 FY26 to Q2 FY27",
+     "unit": "₹ crore",
+     "start": 924.0,
+     "start_label": "Q2 FY26 EBITDA (derived)",
+     "end_label": "Q2 FY27 EBITDA",
+     "items": [
+      [
+       "Healthcare Services",
+       156.1
+      ],
+      [
+       "Apollo HealthCo",
+       82.8
+      ],
+      [
+       "AHLL",
+       27.1
+      ],
+      [
+       "Other (residual)",
+       1.0
+      ]
+     ],
+     "note": "Source: Apollo Q2 FY27 results (HealthCo prior ₹110.2 cr); prior-year hospital, AHLL and group EBITDA derived from reported growth rates of 20%, 79% and 28.9%. Residual is our calculation."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Group EBITDA margin rose about 70 bps to 15.6%. Within it, Healthcare Services lost about 60 bps (24.6% to 24.0%) because new hospitals carry costs before they fill. Excluding them, established hospitals earn 25.8%, close to the 26% guide.",
+     "Revenue per inpatient is not ARPOB. Apollo's disclosed figure, ₹1,86,880, is revenue per patient; ARPOB is revenue per occupied bed per day. Dividing by a 3.07-day stay gives about ₹60,900 per patient-day (derived), a rough proxy only. Shorter stay with higher occupancy means beds turn faster, which supports margin.",
+     "Capital intensity is rising. Capital work in progress is ₹1,528.8 crore and Healthcare Services capital employed is ₹9,635.1 crore. Annualised Q2 hospital EBIT-type earnings give a rough return that will dip as the 1,395 beds planned for FY27 and about 320 more in FY28-29 come online. Gurugram is due in Q3 FY27. Management guides high-teens hospital growth and integrated HealthCo EBITDA above ₹1,500 crore for FY27."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "PAT is quoted as ₹630 crore and ₹659.5 crore by different outlets; check the filing.",
+     "The HealthCo ₹25,000 crore annualised run-rate target needs a large step-up from current levels; track quarterly HealthCo revenue against it.",
+     "The pharmacy price cap from 9 November 2026 is not yet quantified in guidance.",
+     "The Karnataka land-grant litigation is unprovisioned, with only an interim stay."
+    ]
+   }
+  ],
+  "so_what": [
+   "Hospital profit pools depend on occupancy; a four-point gain does more than a price rise.",
+   "Conglomerate discount is the case for demerging low-margin distribution from high-margin care.",
+   "Watch the pharmacy price cap and 24|7 cost discipline in Q3 FY27.",
+   "Capacity of 5,800 beds over five years raises both growth and execution risk."
+  ],
+  "case_angle": "Apollo's board must decide how to sequence new-bed launches against a HealthCo demerger. Build a unit-economics model per bed (occupancy, ARPOB, ramp-up losses) and a sum-of-the-parts valuation.",
+  "glossary": [
+   [
+    "ARPOB",
+    "Average revenue per occupied bed per day; the core pricing and case-mix metric for hospitals."
+   ],
+   [
+    "Occupancy",
+    "Share of available beds in use; with fixed costs, the main driver of hospital operating leverage."
+   ],
+   [
+    "EBITDA margin",
+    "Earnings before interest, tax, depreciation and amortisation divided by revenue."
+   ],
+   [
+    "HealthCo",
+    "Apollo's digital (Apollo 24|7) and pharmacy distribution business, planned for demerger."
+   ],
+   [
+    "AHLL",
+    "Apollo Health and Lifestyle: diagnostics, clinics, dental and retail health."
+   ],
+   [
+    "Ramp-up loss",
+    "Operating loss of a new hospital before it fills beds; Apollo guides to under ₹50 crore a quarter."
+   ],
+   [
+    "Demerger",
+    "Splitting a business into a separately listed company with shares issued to existing holders."
+   ],
+   [
+    "ESOP charge",
+    "Non-cash expense for employee stock options, included in the 24|7 cost."
+   ]
+  ],
+  "sources": [
+   [
+    "Apollo Hospitals Q2 FY27 results (Kotak Neo)",
+    "https://www.kotakneo.com/news/stocks/apollo-hospitals-q2-fy27-results-shares-in-focus/"
+   ],
+   [
+    "Apollo Hospitals Q2 FY27 results analysis (CompoundingAI)",
+    "https://compoundingai.in/market-news/apollohosp-q2-fy27-results-analysis"
+   ],
+   [
+    "Apollo Hospitals Q2 FY27 earnings call summary (CompoundingAI)",
+    "https://compoundingai.in/market-news/apollohosp-q2-fy27-earnings-call"
+   ],
+   [
+    "Apollo Hospitals Q1 FY27 results (Kotak Neo)",
+    "https://www.kotakneo.com/news/stocks/apollo-hospitals-results-q1-fy27-revenue-pat/"
+   ]
+  ]
  }
 ]
