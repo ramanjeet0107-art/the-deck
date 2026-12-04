@@ -1931,7 +1931,7 @@ function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return;
     <p class="kick">${esc(it.tag)} · ${esc(fmtD(it.date))} · ${mins} min read</p>
     <h1>${esc(it.title)}</h1>
     <p class="stand">${esc(it.body)}</p>
-    ${an.map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
+    ${an.map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${chartsOf(s)}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
     <div class="box"><b>Why it matters</b><p>${esc(it.why)}</p></div>
     ${it.article?`<button class="cta" data-art="${esc(id)}">Read the full analysis →</button>`:src?`<a class="cta" href="${esc(src)}" target="_blank" rel="noopener">Read the full report →</a><p class="tn">Opens the original source</p>`:""}
     <div class="dk-acts"><button class="btn o" data-copy="${esc(id)}">Copy link to share</button></div>
@@ -1941,6 +1941,29 @@ function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return;
 function dkProg(){ const d=$("#dk"), b=$("#dkProg"); if(!b) return; const h=d.scrollHeight-d.clientHeight; b.style.width=(h>0?Math.min(100,d.scrollTop/h*100):0)+"%"; }
 const fmtD=d=>{ try{ return new Date(d+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); }catch(e){ return d; } };
 const nextEd=()=>{ const n=new Date(); const t=new Date(n); t.setHours(7,0,0,0); if(n>=t) t.setDate(t.getDate()+1); return (t.getDate()===n.getDate()?"today":"tomorrow")+", 7:00 AM"; };
+
+
+/* ---------- charts: line, share, bridge, plus bars inside tables ---------- */
+const num=v=>{ const m=String(v).replace(/[,₹$€£\s]/g,"").replace("−","-").match(/-?\d+(\.\d+)?/); return m?parseFloat(m[0]):NaN; };
+function lineHTML(c){ const pts=(c.points||[]).map(([l,v])=>[l,+v]).filter(p=>isFinite(p[1])); if(pts.length<2) return "";
+  const W=320,H=150,L=8,R=8,T=18,B=26, vs=pts.map(p=>p[1]); let mn=Math.min(...vs), mx=Math.max(...vs); if(mn>0&&mn/mx>.5) mn=mn*.9; else mn=Math.min(0,mn); if(mx===mn) mx=mn+1;
+  const X=i=>L+i*(W-L-R)/(pts.length-1), Y=v=>T+(1-(v-mn)/(mx-mn))*(H-T-B);
+  const d=pts.map((p,i)=>`${i?"L":"M"}${X(i).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join(" ");
+  const step=Math.ceil(pts.length/6);
+  return `<figure class="ch"><figcaption>${esc(c.title||"")}${c.unit?` <span>(${esc(c.unit)})</span>`:""}</figcaption>
+   <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title||"Line chart")}"><line x1="${L}" x2="${W-R}" y1="${H-B}" y2="${H-B}" stroke="#E5D8C6"/>
+   <path d="${d} L${X(pts.length-1)} ${H-B} L${X(0)} ${H-B} Z" fill="#0F5B63" opacity=".08"/><path d="${d}" fill="none" stroke="#0F5B63" stroke-width="2.2" stroke-linejoin="round"/>
+   ${pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p[1])}" r="${i===pts.length-1?3.6:2.4}" fill="${i===pts.length-1?"#8E1F3E":"#0F5B63"}"/>${(i%step===0||i===pts.length-1)?`<text x="${X(i)}" y="${H-9}" text-anchor="${i===0?"start":i===pts.length-1?"end":"middle"}" class="ax">${esc(p[0])}</text><text x="${X(i)}" y="${Y(p[1])-7}" text-anchor="${i===0?"start":i===pts.length-1?"end":"middle"}" class="vl">${esc(String(p[1]))}</text>`:""}`).join("")}</svg>${c.note?`<p class="tn">${esc(c.note)}</p>`:""}</figure>`; }
+function shareHTML(c){ const it=(c.items||[]).map(([l,v])=>[l,+v]).filter(x=>x[1]>0); if(!it.length) return ""; const tot=it.reduce((a,x)=>a+x[1],0);
+  const pal=["#0F5B63","#8E1F3E","#B8863B","#4D6B5C","#8E857D","#2C4A70","#C9B79C"];
+  return `<figure class="ch"><figcaption>${esc(c.title||"")}${c.unit?` <span>(${esc(c.unit)})</span>`:""}</figcaption><div class="sbar">${it.map(([l,v],i)=>`<i style="width:${v/tot*100}%;background:${pal[i%pal.length]}" title="${esc(l)}"></i>`).join("")}</div>
+   <ul class="leg">${it.map(([l,v],i)=>`<li><i style="background:${pal[i%pal.length]}"></i>${esc(l)}<b>${esc(String(v))}${c.unit==="%"?"%":""}</b></li>`).join("")}</ul>${c.note?`<p class="tn">${esc(c.note)}</p>`:""}</figure>`; }
+function bridgeHTML(c){ const it=(c.items||[]).map(([l,v])=>[l,+v]); if(!it.length) return ""; let run=+c.start||0; const rows=[["Start",run,"t"]];
+  it.forEach(([l,v])=>{ rows.push([l,v,"d",run]); run+=v; }); rows.push(["End",run,"t"]);
+  const lo=Math.min(0,...rows.map(r=>r[2]==="d"?Math.min(r[3],r[3]+r[1]):r[1])), hi=Math.max(...rows.map(r=>r[2]==="d"?Math.max(r[3],r[3]+r[1]):r[1])), sp=(hi-lo)||1, P=v=>(v-lo)/sp*100;
+  return `<figure class="ch"><figcaption>${esc(c.title||"")}${c.unit?` <span>(${esc(c.unit)})</span>`:""}</figcaption>${rows.map(([l,v,k,b])=>{ const a=k==="t"?P(Math.min(0,v)):P(Math.min(b,b+v)), w=Math.max(1.5,k==="t"?Math.abs(P(v)-P(0)):Math.abs(P(b+v)-P(b)));
+   return `<div class="br"><span class="bl">${esc(k==="t"?(l==="Start"?(c.start_label||"Start"):(c.end_label||"End")):l)}</span><span class="bt wf"><i style="margin-left:${a}%;width:${w}%;background:${k==="t"?"#1A1410":v<0?"#8E1F3E":"#0F5B63"}"></i></span><span class="bv">${k==="d"&&v>0?"+":""}${esc(String(Math.round(v*100)/100))}</span></div>`; }).join("")}${c.note?`<p class="tn">${esc(c.note)}</p>`:""}</figure>`; }
+function chartsOf(s){ return (s.table?tableHTML(s.table):"")+(s.bars?barsHTML(s.bars):"")+(s.line?lineHTML(s.line):"")+(s.share?shareHTML(s.share):"")+(s.bridge?bridgeHTML(s.bridge):""); }
 
 /* ---------- REPORTS: the technical library (data/reports.json) ---------- */
 let REPORTS2=[], repSector="All", repQ="";
@@ -1959,7 +1982,8 @@ function renderReports(){ const v=$("#v-reports"); if(!v) return;
      ${(r.numbers||[]).length?`<p class="rn">${r.numbers.slice(0,2).map(([v,l])=>`<b>${esc(v)}</b> ${esc(l)}`).join("<i>·</i>")}</p>`:""}</button>`).join("")}`;
   const inp=$("#repQ"); inp&&inp.addEventListener("input",()=>{ repQ=inp.value; const pos=inp.selectionStart; renderReports(); const n=$("#repQ"); n.focus(); n.setSelectionRange(pos,pos); });
 }
-function tableHTML(t){ return `<div class="scroll"><table class="dt"><thead><tr>${t.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i&&/^[\s₹$€£+\-−~≈(]*[\d.,]+/.test(String(c))?"n":""}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${t.note?`<p class="tn">${esc(t.note)}</p>`:""}`; }
+function tableHTML(t){ const pure=v=>/^[\s₹$€£+\-−~≈]*\d[\d.,]*\s*(%|x|cr|crore|bn|B|M|K|tn|lakh cr|lakh|pp|bps)?$/i.test(String(v).trim()); const nc=t.head.map((_,j)=>j>0&&t.rows.length>1&&t.rows.every(r=>pure(r[j]))); const mx=t.head.map((_,j)=>nc[j]?Math.max(...t.rows.map(r=>Math.abs(num(r[j]))))||1:1);
+  return `<div class="scroll"><table class="dt"><thead><tr>${t.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,j)=>nc[j]?`<td class="n"><span class="cb" style="width:${Math.abs(num(c))/mx[j]*100}%"></span><span class="cv2">${esc(c)}</span></td>`:`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${t.note?`<p class="tn">${esc(t.note)}</p>`:""}`; }
 function barsHTML(b){ const mx=Math.max(...b.items.map(x=>Math.abs(+x[1])||0))||1;
   return `<figure class="bars2"><figcaption>${esc(b.title||"")}${b.unit?` <span>(${esc(b.unit)})</span>`:""}</figcaption>${b.items.map(([l,v])=>`<div class="br"><span class="bl">${esc(l)}</span><span class="bt"><i style="width:${Math.max(2,Math.abs(+v)/mx*100)}%"></i></span><span class="bv">${esc(v)}</span></div>`).join("")}${b.note?`<p class="tn">${esc(b.note)}</p>`:""}</figure>`; }
 function openReport(id){ const r=REPORTS2.find(x=>x.id===id); if(!r) return;
@@ -1967,7 +1991,7 @@ function openReport(id){ const r=REPORTS2.find(x=>x.id===id); if(!r) return;
    <div class="dk-w rep"><p class="kick">${esc(r.publisher)} · ${esc(r.published||"")} · ${esc(r.sector||"")}</p><h1>${esc(r.title)}</h1><p class="dk-dek">${esc(r.kicker||"")}</p>
    ${(r.numbers||[]).length?`<div class="nums big">${r.numbers.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`:""}
    ${(r.summary||[]).length?`<div class="box"><b>The short version</b><ul>${r.summary.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
-   ${(r.sections||[]).map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${s.table?tableHTML(s.table):""}${s.bars?barsHTML(s.bars):""}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
+   ${(r.sections||[]).map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${chartsOf(s)}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
    ${(r.so_what||[]).length?`<h2>So what, for a consultant</h2><ol>${r.so_what.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`:""}
    ${r.case_angle?`<div class="box"><b>In a case interview</b><p>${esc(r.case_angle)}</p></div>`:""}
    ${(r.glossary||[]).length?`<h2>Glossary</h2><dl>${r.glossary.map(([t,d])=>`<dt>${esc(t)}</dt><dd>${esc(d)}</dd>`).join("")}</dl>`:""}
@@ -2331,7 +2355,7 @@ html,body{background:var(--canvas)}
 .dt{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14px;margin:8px 0}
 .dt th{text-align:left;font-weight:600;border-bottom:1px solid var(--ink);padding:6px 8px 6px 0;font-size:12.5px;color:var(--ink2)}
 .dt td{border-bottom:1px solid var(--rule);padding:7px 8px 7px 0;vertical-align:top}
-.dt td.n,.dt th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dt td.n,.dt th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.dt td.n{white-space:nowrap}.dt td{overflow-wrap:anywhere}
 .tn{font-family:var(--sans)!important;font-size:12.5px!important;color:var(--mute)}
 .bars2{margin:14px 0}.bars2 figcaption{font-family:var(--sans);font-size:13px;font-weight:600;margin-bottom:8px}.bars2 figcaption span{font-weight:400;color:var(--mute)}
 .br{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr) auto;gap:8px;align-items:center;font-family:var(--sans);font-size:13px;margin:5px 0}
@@ -2386,6 +2410,22 @@ html,body{background:var(--canvas)}
 .dk-acts{margin:10px 0 6px}.dk-acts .btn{width:100%;margin:0;height:44px;background:transparent;border:1px solid var(--rule)}
 .an .tn{text-align:center}
 .full{white-space:nowrap}
+</style>
+<style>
+/* v9 charts */
+.ch{margin:16px 0 18px;padding:12px 0 6px;border-top:1px solid var(--rule)}
+.ch figcaption{font-family:var(--sans);font-size:13px;font-weight:600;margin-bottom:8px}.ch figcaption span{font-weight:400;color:var(--mute)}
+.ch svg{width:100%;height:auto;display:block;overflow:visible}
+.ch .ax{font:500 9px Inter,system-ui,sans-serif;fill:#8E857D}.ch .vl{font:600 9.5px Inter,system-ui,sans-serif;fill:#1A1410}
+.sbar{display:flex;height:22px;overflow:hidden;margin:4px 0 10px}.sbar i{display:block;height:100%}
+.leg{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:4px 14px}
+.leg li{display:flex;align-items:center;gap:7px;font-family:var(--sans)!important;font-size:13px!important;margin:0!important;line-height:1.3!important}
+.leg li i{width:10px;height:10px;flex:none}.leg li b{margin-left:auto;font-variant-numeric:tabular-nums}
+.wf{position:relative}.wf i{display:block;height:100%}
+.dt td.n{position:relative;padding-left:6px}
+.dt .cb{position:absolute;right:8px;top:50%;height:16px;transform:translateY(-50%);background:#0F5B63;opacity:.13;max-width:calc(100% - 8px)}
+.dt .cv2{position:relative}
+.bars2{border-top:1px solid var(--rule);padding-top:12px}
 </style>
 </body>
 </html>
