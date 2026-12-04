@@ -1909,5 +1909,919 @@
     "https://www.businesstoday.in/markets/stocks/story/bharti-airtel-tweaks-prepaid-pricing-target-price-will-vodafone-idea-jio-follow-suit-548979-2026-08-13"
    ]
   ]
+ },
+ {
+  "id": "hul-q2-fy27-results-volume-vs-margin",
+  "added": "2026-12-04",
+  "title": "HUL Q2 FY27: 15% USG is a 14-quarter high, but EBITDA margin slips 140 bps as commodity inflation outruns pricing",
+  "publisher": "Hindustan Unilever Ltd (investor relations)",
+  "published": "Oct 2026",
+  "sector": "Consumer",
+  "kicker": "HUL has bought back volume growth with price-pack investment and lower A&P, and the gross margin is paying for it.",
+  "read_mins": 10,
+  "url": "https://www.hul.co.in/investor-relations/results-and-presentations/",
+  "numbers": [
+   [
+    "15%",
+    "Underlying sales growth, Q2 FY27 (14-quarter high)"
+   ],
+   [
+    "7%",
+    "Underlying volume growth"
+   ],
+   [
+    "22.6%",
+    "EBITDA margin (-140 bps YoY)"
+   ],
+   [
+    "₹18,071 cr",
+    "Turnover, quarter to 30 Sep 2026"
+   ]
+  ],
+  "summary": [
+   "USG rose to 15% with 7% UVG, extending a five-quarter acceleration from 2% USG in Q2 FY26.",
+   "EBITDA grew 8% to ₹4,089 crore, but margin fell 140 bps to 22.6% as input costs rose faster than price.",
+   "Home Care led with 22% USG and double-digit volume, while Personal Care volume was flat and its segment profit fell about 9%.",
+   "A&P spend fell about 9% to ₹1,481 crore, cushioning margin; guidance of a 22-24% EBITDA band was retained."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Hindustan Unilever reported Q2 FY27, the quarter ended 30 September 2026, on 28 October 2026. Turnover was ₹18,071 crore against ₹15,742 crore a year ago. Underlying sales growth was 15%, the highest in 14 quarters, with underlying volume growth of 7%. For H1 FY27, turnover was ₹35,255 crore with 12% USG and 6% UVG.",
+     "Profit grew slower than sales. EBITDA rose 8% to ₹4,089 crore and the EBITDA margin fell 140 bps to 22.6%. PAT before exceptional items rose about 9% to ₹2,795 crore. Reported PAT was flat at ₹2,796 crore because the base quarter carried a one-off tax gain.",
+     "Management cited commodity inflation that is expected to persist in the near term. It kept its EBITDA margin guidance of 22-24%. The board declared an interim dividend of ₹19 per share. Figures exclude the ice cream business, demerged as Kwality Wall's in Q3 FY26."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The segment table shows a two-speed portfolio. Home Care and Beauty & Wellbeing carry volume. Foods expands margin. Personal Care is losing profit under palm-oil-led cost pressure."
+    ],
+    "table": {
+     "head": [
+      "Segment",
+      "Q2 FY27 revenue",
+      "YoY growth",
+      "Segment result",
+      "Result margin (derived)"
+     ],
+     "rows": [
+      [
+       "Home Care",
+       "₹6,878 cr",
+       "+21.4% (USG 22%)",
+       "₹1,111 cr (+2.6%)",
+       "16.2%"
+      ],
+      [
+       "Beauty & Wellbeing",
+       "₹4,319 cr",
+       "+15.7% (USG 16%)",
+       "₹1,235 cr (+16.4%)",
+       "28.6%"
+      ],
+      [
+       "Foods",
+       "₹3,849 cr",
+       "+8.5% (USG 9%)",
+       "₹834 cr (+15.7%)",
+       "21.7%"
+      ],
+      [
+       "Personal Care",
+       "₹2,617 cr",
+       "+7.9% (USG 9%)",
+       "₹449 cr (about -9%)",
+       "17.2%"
+      ],
+      [
+       "Company",
+       "₹18,071 cr turnover",
+       "USG 15%, UVG 7%",
+       "EBITDA ₹4,089 cr (+8%)",
+       "EBITDA 22.6%"
+      ]
+     ],
+     "note": "Source: HUL Q2 FY27 results as reported by Goodreturns and Finology Ticker. Result margin is our calculation (segment result / segment revenue)."
+    }
+   },
+   {
+    "h": "Five quarters of acceleration",
+    "p": [
+     "USG has stepped up every quarter since the GST-transition trough of Q2 FY26. Volume has grown with it, so this is not only price."
+    ],
+    "line": {
+     "title": "HUL underlying sales growth (USG), by quarter",
+     "unit": "%",
+     "points": [
+      [
+       "Q2 FY26",
+       2
+      ],
+      [
+       "Q3 FY26",
+       5
+      ],
+      [
+       "Q4 FY26",
+       7
+      ],
+      [
+       "Q1 FY27",
+       10
+      ],
+      [
+       "Q2 FY27",
+       15
+      ]
+     ],
+     "note": "Source: HUL quarterly results releases (Q3 FY26, Q4 FY26) and coverage of Q2 FY26, Q1 FY27 and Q2 FY27 by Outlook Business, Republic World and Goodreturns."
+    }
+   },
+   {
+    "h": "Growth by segment: Home Care runs away",
+    "bars": {
+     "title": "Underlying sales growth by segment, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Home Care",
+       22
+      ],
+      [
+       "Beauty & Wellbeing",
+       16
+      ],
+      [
+       "Personal Care",
+       9
+      ],
+      [
+       "Foods",
+       9
+      ]
+     ],
+     "note": "Source: HUL Q2 FY27 results via Finology Ticker and Goodreturns."
+    }
+   },
+   {
+    "h": "Where the revenue comes from",
+    "share": {
+     "title": "Segment revenue mix, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Home Care",
+       38.9
+      ],
+      [
+       "Beauty & Wellbeing",
+       24.5
+      ],
+      [
+       "Foods",
+       21.8
+      ],
+      [
+       "Personal Care",
+       14.8
+      ]
+     ],
+     "note": "Our calculation from reported segment revenues (sum ₹17,663 cr; excludes 'others' and eliminations)."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: price-volume-mix and the BCG matrix",
+    "p": [
+     "Split the 15% USG into 7% volume and roughly 8% price-mix (derived). That is healthy for top line. But price-mix of about 8% did not cover input inflation, because EBITDA margin still contracted. The gap shows up as a gross margin squeeze, partly offset by cutting A&P.",
+     "On a BCG-style lens, Home Care is the star on volume but a weak margin earner at about 16%. Beauty & Wellbeing is the cash cow with the highest result margin at about 29%. Personal Care looks like a question mark: flat volume, falling profit and exposure to palm oil."
+    ],
+    "list": [
+     "Price-mix (derived) ≈ USG − UVG ≈ 8 percentage points.",
+     "Home Care: double-digit UVG, segment result up only 2.6%, so it is buying share with price-pack architecture.",
+     "Beauty & Wellbeing: result up 16.4% on 15.7% sales growth, so it is the margin anchor.",
+     "Foods: result up 15.7% on 8.5% sales, signalling mix and cost efficiency.",
+     "Personal Care: result down about 9% on flat volume; pricing taken in skin cleansing.",
+     "A&P cut of about 9% is a lever that cannot be pulled every quarter."
+    ]
+   },
+   {
+    "h": "How the EBITDA margin moved",
+    "p": [
+     "A&P intensity fell about 220 bps, so the rest of the cost base, mainly materials, must have taken about 360 bps out of margin."
+    ],
+    "bridge": {
+     "title": "EBITDA margin bridge, Q2 FY26 to Q2 FY27",
+     "unit": "% of turnover",
+     "start": 24.0,
+     "start_label": "Q2 FY26",
+     "end_label": "Q2 FY27",
+     "items": [
+      [
+       "Lower A&P intensity (10.4% to 8.2%)",
+       2.2
+      ],
+      [
+       "Gross margin and other costs (residual)",
+       -3.6
+      ]
+     ],
+     "note": "Illustrative decomposition: start and end margins as reported; A&P share derived from ₹1,632 cr and ₹1,481 cr A&P on turnover; residual is our calculation."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Operating leverage is negative this quarter. Turnover grew about 14.8% but EBITDA grew 8%, an EBITDA-to-sales elasticity of about 0.55. In a commodity upcycle, an FMCG major with pricing power would usually show elasticity near 1. HUL is choosing volume over margin. That is consistent with its 'Winning in New India' plan and with defending share against regional brands and D2C entrants.",
+     "Purchases of stock-in-trade jumped to ₹3,654 crore from ₹2,257 crore, which points to a higher share of traded goods or outsourced manufacturing. That usually carries lower gross margin but lower capex intensity, so ROCE may hold even as EBITDA margin dips. HUL runs negative working capital, so faster sales growth also releases cash, which supports cash conversion.",
+     "The quality of earnings is mixed. PAT before exceptional items grew about 9%, but reported PAT was flat because Q2 FY26 had a ₹273 crore one-off tax gain. The 22-24% EBITDA guidance means the 22.6% print is near the floor. Any further commodity spike would force either price increases, which risk volume, or deeper A&P cuts, which risk brand equity."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Q2 FY26 is a weak, GST-disrupted base (2% USG, flat volume), so part of the acceleration is base effect.",
+     "A&P cuts flatter margin now but can weaken brand health and future volume.",
+     "Segment result margins are derived from news coverage of the segment table; check against the filed results.",
+     "Reported growth excludes ice cream; long-run comparisons need restated numbers."
+    ]
+   }
+  ],
+  "so_what": [
+   "For FMCG peers, HUL's print signals rural and mass demand is back after the GST cut.",
+   "Margin pressure from palm oil and packaging will hit the whole category in H2 FY27.",
+   "Watch the A&P-to-sales ratio next quarter: a rebound would test whether 22% EBITDA is defensible.",
+   "Home Care's volume-led share grab puts pressure on smaller detergent players."
+  ],
+  "case_angle": "You are advising HUL's CFO: with 15% USG but a 22.6% EBITDA margin, should the company take price in Home Care now or hold price for share? Build a price-volume-margin model and a commodity scenario tree.",
+  "glossary": [
+   [
+    "USG",
+    "Underlying sales growth: domestic consolidated sales growth excluding one-offs, exports and portfolio changes."
+   ],
+   [
+    "UVG",
+    "Underlying volume growth: the volume component of USG, net of price changes."
+   ],
+   [
+    "Price-mix",
+    "The part of sales growth not explained by volume: price increases plus shifts to premium packs."
+   ],
+   [
+    "A&P",
+    "Advertising and promotion spend, the main discretionary brand-investment line in FMCG."
+   ],
+   [
+    "EBITDA margin",
+    "Earnings before interest, tax, depreciation and amortisation as a share of turnover."
+   ],
+   [
+    "Segment result",
+    "Profit attributed to a reportable segment before unallocated costs, interest and tax."
+   ],
+   [
+    "Operating leverage",
+    "How much profit growth exceeds or trails revenue growth, driven by fixed versus variable costs."
+   ],
+   [
+    "PAT bei",
+    "Profit after tax before exceptional items, the cleaner measure of recurring earnings."
+   ]
+  ],
+  "sources": [
+   [
+    "HUL Q2 FY27 results analysis (Finology Ticker)",
+    "https://ticker.finology.in/discover/market-update/hul-q2-fy27-results-analysis"
+   ],
+   [
+    "HUL Q2FY27 results: sales growth hits 14-quarter high (Goodreturns)",
+    "https://www.goodreturns.in/news/hul-q2fy27-results-sales-growth-hits-14-quarter-high-margins-shrink-dividend-announced-1543541.html"
+   ],
+   [
+    "HUL press release: March quarter and FY2026 results",
+    "https://www.hul.co.in/news/press-releases/2026/march-quarter-and-financial-year-2026-results/"
+   ],
+   [
+    "HUL press release: quarter ended 31 December 2025",
+    "https://www.hul.co.in/news/press-releases/2026/results-for-the-quarter-ended-31st-december-2025/"
+   ]
+  ]
+ },
+ {
+  "id": "nasscom-strategic-review-2026",
+  "added": "2026-12-04",
+  "title": "Nasscom Strategic Review 2026: India tech crosses $315 billion at 6.1%, but 2.3% hiring shows AI decoupling revenue from headcount",
+  "publisher": "Nasscom",
+  "published": "Feb 2026",
+  "sector": "Tech",
+  "kicker": "Indian tech is growing again, but the linear revenue-per-head model is breaking as AI lifts productivity.",
+  "read_mins": 9,
+  "url": "https://nasscom.in/knowledge-center/publications",
+  "numbers": [
+   [
+    "$315 bn",
+    "Industry revenue, FY26E (+6.1%)"
+   ],
+   [
+    "$246 bn",
+    "Export revenue (+5.6%)"
+   ],
+   [
+    "5.95 mn",
+    "Headcount, +135k net adds"
+   ],
+   [
+    "$10-12 bn",
+    "Nasscom's first estimate of AI revenue"
+   ]
+  ],
+  "summary": [
+   "Revenue is estimated at $315 billion in FY26, up 6.1% from $297 billion, faster than FY25.",
+   "Exports reached $246 billion (+5.6%) and the domestic market grew about 7.9%, faster than exports.",
+   "Headcount grew only about 2.3% to 5.95 million, so revenue per employee is rising.",
+   "Nasscom puts AI revenue at $10-12 billion and calls FY26-27 investment and capability-building years."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Nasscom's Strategic Review 2026, released on 24 February 2026, estimates Indian technology industry revenue at $315 billion for FY26. That is up 6.1% from a restated $297 billion in FY25. The industry includes IT services, BPM, engineering R&D, software products and hardware.",
+     "Exports are estimated at $246 billion, up 5.6% from $233 billion, led by APAC and the Middle East. The domestic market grew about 7.9%. Net hiring was about 135,000, taking headcount to about 5.95 million. Over 2 million professionals have been upskilled in AI, of whom 200,000-300,000 in advanced AI.",
+     "For the first time Nasscom estimated AI revenue, at $10-12 billion. It reports that about 85% of the top 25 providers run some agentic AI platform and about 70% made AI-native acquisitions. GCCs and ER&D are named as the main growth engines."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The core ratio is revenue growth versus headcount growth. At 6.1% versus about 2.3%, revenue per employee is rising about 4% a year (derived)."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "FY25E (restated)",
+      "FY26E",
+      "Change"
+     ],
+     "rows": [
+      [
+       "Total revenue",
+       "$297 bn",
+       "$315 bn",
+       "+6.1%"
+      ],
+      [
+       "Export revenue",
+       "$233 bn",
+       "$246 bn",
+       "+5.6%"
+      ],
+      [
+       "Domestic revenue (derived)",
+       "~$64 bn",
+       "~$69 bn",
+       "+7.9%"
+      ],
+      [
+       "Headcount",
+       "5.82 mn",
+       "5.95 mn",
+       "+2.3% (stated)"
+      ],
+      [
+       "Net additions",
+       "133k",
+       "135k",
+       "+2k"
+      ],
+      [
+       "AI revenue",
+       "n/a",
+       "$10-12 bn",
+       "First estimate"
+      ]
+     ],
+     "note": "Source: Nasscom Strategic Review 2026 press release; DQ India; Business Standard. Domestic revenue is our derivation (total minus exports). Headcount figures imply about 2.2%."
+    }
+   },
+   {
+    "h": "Growth recovers after the FY24 trough",
+    "p": [
+     "Headline growth bottomed in FY24 and has improved for two years, though it is still below FY23."
+    ],
+    "line": {
+     "title": "Industry revenue growth, as published in each Strategic Review",
+     "unit": "%",
+     "points": [
+      [
+       "FY23",
+       8.4
+      ],
+      [
+       "FY24",
+       3.8
+      ],
+      [
+       "FY25",
+       5.1
+      ],
+      [
+       "FY26",
+       6.1
+      ]
+     ],
+     "note": "Source: Nasscom Strategic Reviews 2024, 2025 and 2026 as reported by Deccan Herald, YourStory and DQ India. Each figure is that year's first estimate; Nasscom has since restated FY25 (Business Standard cites 5.9%)."
+    }
+   },
+   {
+    "h": "Segment size: services still dominate",
+    "bars": {
+     "title": "Revenue by segment, FY26E",
+     "unit": "US$ bn",
+     "items": [
+      [
+       "IT services",
+       149
+      ],
+      [
+       "ER&D",
+       63
+      ],
+      [
+       "BPM",
+       59
+      ],
+      [
+       "Software products",
+       23
+      ],
+      [
+       "Hardware",
+       21
+      ]
+     ],
+     "note": "Source: Nasscom Strategic Review 2026, via YourStory and the Nasscom press release."
+    }
+   },
+   {
+    "h": "The portfolio mix",
+    "share": {
+     "title": "Share of FY26E industry revenue by segment",
+     "unit": "%",
+     "items": [
+      [
+       "IT services",
+       47.3
+      ],
+      [
+       "ER&D",
+       20.0
+      ],
+      [
+       "BPM",
+       18.7
+      ],
+      [
+       "Software products",
+       7.3
+      ],
+      [
+       "Hardware",
+       6.7
+      ]
+     ],
+     "note": "Our calculation from Nasscom segment revenues ($315 bn total)."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: the productivity-pyramid model",
+    "p": [
+     "Indian IT priced work by effort: revenue grew with people. AI breaks that link. If revenue grows 6% while headcount grows 2%, the pyramid is narrowing at the base and revenue per head is rising.",
+     "The strategic question is who captures the productivity. If clients demand the gains back through lower rates, revenue deflates. If providers move to outcome-based pricing and platform IP, margins expand. Nasscom's data on agentic platforms and AI acquisitions shows the top 25 are betting on the second path."
+    ],
+    "list": [
+     "Revenue per employee rising about 4% a year (derived) signals non-linear growth.",
+     "ER&D and GCCs are growing faster than core IT services.",
+     "Domestic demand (+7.9%) is outpacing exports (+5.6%).",
+     "AI revenue of $10-12 bn is about 3-4% of industry revenue (derived).",
+     "About 70% of the top 25 bought AI-native firms: capability is being acquired, not built.",
+     "Risk: AI-led deflation in run-the-business contracts."
+    ]
+   },
+   {
+    "h": "How FY26 revenue was built",
+    "p": [
+     "Exports added $13 billion and the domestic market about $5 billion."
+    ],
+    "bridge": {
+     "title": "Industry revenue, FY25E to FY26E",
+     "unit": "US$ bn",
+     "start": 297,
+     "start_label": "FY25E",
+     "end_label": "FY26E",
+     "items": [
+      [
+       "Exports (+5.6%)",
+       13
+      ],
+      [
+       "Domestic (+7.9%, derived)",
+       5
+      ]
+     ],
+     "note": "Source: Nasscom Strategic Review 2026; domestic change is total minus exports."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Exports are about 78% of revenue (derived), so global IT spending sets the ceiling. Nasscom cites global IT services spend growth of 4.2% in CY26 versus 3.8% in CY25. India growing exports at 5.6% means it is still taking share, though the spread over the market is thin. The FY26 mix shows ER&D at $63 billion and BPM at $59 billion, so ER&D is now larger than BPM.",
+     "Headcount grew far slower than revenue. Using 5.95 million employees and $315 billion, revenue per employee is about $53,000 (derived). The incremental ratio is higher: $18 billion of new revenue on about 135,000 net adds, about $133,000 per added employee (derived). That is the operating leverage AI promises, but it also signals weaker fresher hiring and pyramid compression.",
+     "For listed services firms, this maps to EBIT margin resilience but slower revenue CAGR in legacy application maintenance. Deal structures are shifting to fixed-price and outcome-based contracts, which move productivity risk to the vendor. The AI revenue estimate of $10-12 billion is a range, not audited segment data, so treat it as directional."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "FY26 numbers were estimates made in February 2026, before the fiscal year closed.",
+     "Nasscom restates prior years often (GCCs were added in 2024), so long time series are not like-for-like.",
+     "AI revenue has no standard definition across firms.",
+     "Headcount growth of 2.3% does not match the 5.82 to 5.95 million figures exactly (about 2.2%)."
+    ]
+   }
+  ],
+  "so_what": [
+   "Consulting and services firms should plan for revenue growth without matching headcount growth.",
+   "GCCs and ER&D are where new demand sits; pure-play application maintenance is shrinking in relevance.",
+   "Pricing models will shift to outcomes as AI compresses effort.",
+   "Talent strategy moves from mass fresher hiring to AI-skilled lateral hiring."
+  ],
+  "case_angle": "A mid-tier Indian IT services firm grows 4% while the industry grows 6.1%. Diagnose using revenue per employee, segment mix and deal pricing, and recommend whether to acquire an AI-native firm or build a GCC-as-a-service practice.",
+  "glossary": [
+   [
+    "ER&D",
+    "Engineering research and development services: product design, embedded software and testing for clients."
+   ],
+   [
+    "BPM",
+    "Business process management: outsourced operations such as finance, customer care and HR processes."
+   ],
+   [
+    "GCC",
+    "Global capability centre: an offshore in-house unit owned by a multinational."
+   ],
+   [
+    "Revenue per employee",
+    "Total revenue divided by headcount, a measure of labour productivity."
+   ],
+   [
+    "Pyramid",
+    "The staffing ratio of juniors to seniors; a broad base lowers average cost per head."
+   ],
+   [
+    "Outcome-based pricing",
+    "Contracts priced on delivered results, not effort or hours."
+   ],
+   [
+    "Agentic AI",
+    "AI systems that plan and execute multi-step tasks with limited human input."
+   ],
+   [
+    "Restatement",
+    "Revision of prior-period figures for new definitions or data, which breaks like-for-like comparison."
+   ]
+  ],
+  "sources": [
+   [
+    "Nasscom Strategic Review 2026 press release (PDF)",
+    "https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf"
+   ],
+   [
+    "Nasscom outlook: India's tech industry to grow 6.1% to $315 bn (DQ India)",
+    "https://www.dqindia.com/news/nasscom-outlook-indias-tech-industry-to-grow-61-to-315-bn-in-fy26-11151228"
+   ],
+   [
+    "IT services to cross $300 bn milestone (Business Standard)",
+    "https://www.business-standard.com/industry/news/it-services-to-cross-300-bn-milestone-in-revenue-for-fy26-126022400801_1.html"
+   ],
+   [
+    "Tech industry growth slows to 3.8% in FY24 from 8.4% (Deccan Herald)",
+    "https://www.deccanherald.com/business/economy/tech-industry-growth-slows-down-to-38-in-fy24-from-84-in-fy23-nasscom-2898409"
+   ]
+  ]
+ },
+ {
+  "id": "maruti-suzuki-q2-fy27-results",
+  "added": "2026-12-04",
+  "title": "Maruti Suzuki Q2 FY27: record 6.97 lakh units and 26% sales growth, but EBIT falls 17% as raw materials eat the GST windfall",
+  "publisher": "Maruti Suzuki India Ltd (investor relations)",
+  "published": "Oct 2026",
+  "sector": "Auto",
+  "kicker": "The GST cut filled Maruti's order book; commodity inflation and treasury losses emptied its margin.",
+  "read_mins": 10,
+  "url": "https://www.marutisuzuki.com/corporate/investors",
+  "numbers": [
+   [
+    "6,96,654",
+    "Units sold, Q2 FY27 (+26.5% YoY)"
+   ],
+   [
+    "₹50,616 cr",
+    "Net sales (+26.1%)"
+   ],
+   [
+    "8.9%",
+    "EBITDA margin (-308 bps YoY)"
+   ],
+   [
+    "40.8%",
+    "Domestic market share (+220 bps)"
+   ]
+  ],
+  "summary": [
+   "Volumes hit a record 696,654 units, with domestic sales up 33.6% while exports fell 2% to 108,119.",
+   "Net sales rose 26.1% to ₹50,616 crore, but EBIT fell 17% to ₹2,804 crore, an EBIT margin of about 5.5% (derived).",
+   "Raw material cost rose 48% to ₹37,488 crore on West Asia-linked commodity inflation.",
+   "Standalone PAT fell 27% to ₹2,415 crore as non-operating income halved on mark-to-market losses."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Maruti Suzuki reported Q2 FY27, the quarter to 30 September 2026, on 27 October 2026. It sold a record 696,654 vehicles, up 26.5% YoY. Domestic sales were about 588,535 units (derived), up 33.6%. Exports fell about 2% to 108,119 units on West Asia logistics, Europe shipment issues and Mexico tariffs.",
+     "Net sales rose to ₹50,616 crore from ₹40,136 crore. Operating profit (EBIT) fell to ₹2,804 crore from ₹3,382 crore, though it rose 10.8% QoQ. Standalone PAT was ₹2,415 crore, down 27%. Non-operating income fell to ₹430 crore from ₹966 crore on mark-to-market losses.",
+     "Domestic market share rose to 40.8%. Pending orders were about 200,000 at end-September and network inventory about 17 days. New capacity of nearly 500,000 units a year has come from Kharkhoda plant 2 and a fourth line at Hansalpur. Management guides to mid-teens FY27 volume growth."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Revenue per unit is stable, but the cost line has broken away. EBITDA margin has dropped from about 12% to under 9% in two quarters."
+    ],
+    "table": {
+     "head": [
+      "Quarter",
+      "Volume (units)",
+      "Net sales / revenue",
+      "EBITDA margin",
+      "PAT"
+     ],
+     "rows": [
+      [
+       "Q1 FY26",
+       "5,27,861",
+       "₹38,593 cr",
+       "12.0%",
+       "₹3,758 cr"
+      ],
+      [
+       "Q2 FY26",
+       "5,50,874",
+       "₹40,136 cr",
+       "~12.0% (derived)",
+       "₹3,303 cr (restated)"
+      ],
+      [
+       "Q4 FY26",
+       "6,76,209",
+       "₹52,449 cr",
+       "11.7%",
+       "₹3,590 cr"
+      ],
+      [
+       "Q1 FY27",
+       "6,82,724",
+       "₹52,456 cr",
+       "8.2%",
+       "₹3,352 cr"
+      ],
+      [
+       "Q2 FY27",
+       "6,96,654",
+       "₹50,616 cr (net sales)",
+       "8.9%",
+       "₹2,415 cr"
+      ]
+     ],
+     "note": "Source: Maruti Suzuki press releases; ICICI Direct Q1 FY27 result update (total operating income basis for Q1 FY26, Q4 FY26, Q1 FY27); Autocar Professional and IndiaIPO for Q2 FY27. Q2 FY26 margin derived from the reported 308 bps fall. Q3 FY26 EBITDA not in sources reviewed."
+    }
+   },
+   {
+    "h": "Volume: six quarters of step-up",
+    "p": [
+     "The GST cut in September 2025 lifted volume by about a third within two quarters, and new capacity has kept it rising."
+    ],
+    "line": {
+     "title": "Total sales volume by quarter",
+     "unit": "units",
+     "points": [
+      [
+       "Q1 FY26",
+       527861
+      ],
+      [
+       "Q2 FY26",
+       550874
+      ],
+      [
+       "Q3 FY26",
+       667769
+      ],
+      [
+       "Q4 FY26",
+       676209
+      ],
+      [
+       "Q1 FY27",
+       682724
+      ],
+      [
+       "Q2 FY27",
+       696654
+      ]
+     ],
+     "note": "Source: Maruti Suzuki quarterly press releases; ICICI Direct; Q1 FY27 derived from H1 FY27 (1,379,378) minus Q2 FY27."
+    }
+   },
+   {
+    "h": "Top line up, bottom line down",
+    "bars": {
+     "title": "YoY change by line item, Q2 FY27",
+     "unit": "%",
+     "items": [
+      [
+       "Domestic volume",
+       33.6
+      ],
+      [
+       "Total volume",
+       26.5
+      ],
+      [
+       "Net sales",
+       26.1
+      ],
+      [
+       "Exports",
+       -2.1
+      ],
+      [
+       "EBIT",
+       -17.1
+      ],
+      [
+       "Standalone PAT",
+       -26.9
+      ]
+     ],
+     "note": "Source: Maruti Suzuki Q2 FY27 results via Investywise, Autocar Professional and IndiaIPO; export, EBIT and PAT changes derived from reported values."
+    }
+   },
+   {
+    "h": "Where each rupee went",
+    "share": {
+     "title": "Cost structure, Q1 FY27 (share of total operating income)",
+     "unit": "%",
+     "items": [
+      [
+       "Raw materials",
+       76.9
+      ],
+      [
+       "Other expenses",
+       10.2
+      ],
+      [
+       "EBITDA",
+       8.2
+      ],
+      [
+       "Employee cost",
+       4.7
+      ]
+     ],
+     "note": "Source: ICICI Direct Q1 FY27 result update (₹52,456 cr income; ₹2,457 cr employee; ₹5,336 cr other; ₹4,311 cr EBITDA); shares are our calculation."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: operating leverage under input inflation",
+    "p": [
+     "Normally a 26% volume jump on a largely fixed cost base gives strong operating leverage. Maruti got the opposite. Raw materials are a variable cost of about three-quarters of sales, so a commodity spike swamps the fixed-cost absorption.",
+     "The diagnosis is a pricing lag. Supplier contracts moved from quarterly to monthly pricing for aluminium, plastics and rubber, so costs reset faster than retail prices. Management chose to protect demand after the GST cut, so margin is the shock absorber."
+    ],
+    "list": [
+     "Raw material ratio rose to 76.9% of income in Q1 FY27 from 70.9% a year earlier (ICICI Direct).",
+     "Management said commodities cut EBIT margin by about 300 bps in Q1 FY27.",
+     "About 110 bps of that came from monthly pricing of aluminium, plastics and rubber.",
+     "Average realisation is flat at about ₹7.3 lakh per unit, so pricing has not offset costs.",
+     "Fixed-cost absorption from new Kharkhoda capacity helps only once volumes fill it.",
+     "Treasury mark-to-market losses add volatility below EBIT."
+    ]
+   },
+   {
+    "h": "How PAT fell ₹888 crore",
+    "p": [
+     "Lower EBIT and lower treasury income split the damage almost equally; lower tax softened it."
+    ],
+    "bridge": {
+     "title": "Standalone PAT bridge, Q2 FY26 to Q2 FY27",
+     "unit": "₹ crore",
+     "start": 3302.8,
+     "start_label": "Q2 FY26 PAT",
+     "end_label": "Q2 FY27 PAT",
+     "items": [
+      [
+       "EBIT",
+       -578.3
+      ],
+      [
+       "Non-operating income",
+       -536.3
+      ],
+      [
+       "Tax, finance cost and other (residual)",
+       226.7
+      ]
+     ],
+     "note": "Source: Maruti Suzuki Q2 FY27 results (EBIT ₹2,803.7 cr vs ₹3,382.0 cr; non-operating income ₹429.8 cr vs ₹966.1 cr; PAT ₹2,414.9 cr vs ₹3,302.8 cr restated). Residual is our calculation."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "EBIT margin on net sales fell to about 5.5% from about 8.4% (derived). EBITDA margin was 8.9%, down 308 bps YoY but up about 70 bps QoQ, so Q1 FY27 at 8.2% looks like the trough. Depreciation is rising with new capacity: ₹1,780 crore in Q1 FY27 against ₹1,556 crore a year earlier. That raises fixed costs just as gross margin compresses, so breakeven utilisation is higher.",
+     "Unit economics: Q1 FY27 average realisation was about ₹7.32 lakh against ₹6.94 lakh a year earlier, up about 5.5%. Raw material per vehicle rose faster, since the RM ratio rose six points. EBITDA per vehicle fell to about ₹63,000 in Q1 FY27 from about ₹87,500 a year earlier (derived from ICICI Direct data). That is the core metric to track.",
+     "Capital allocation remains strong. FY26 PAT was a record ₹14,445 crore and the dividend was ₹140 per share. The balance sheet carries a large treasury book, which is why mark-to-market swings move PAT. ROCE will dip as new plants add capital before they reach full utilisation. Exports were 18.5% of FY26 volume (derived) and are now falling, which removes a higher-realisation lever."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Different sources give UV growth as 52% or 68%; check the official segment table.",
+     "Q2 FY26 comparatives are restated for the Suzuki Motor Gujarat amalgamation.",
+     "EBITDA per vehicle is derived from broker data, not company disclosure.",
+     "Guidance of mid-teens FY27 volume growth relies on hatchback demand that Nomura flags as at risk in FY28."
+    ]
+   }
+  ],
+  "so_what": [
+   "Auto OEMs with high raw-material intensity are most exposed to West Asia-led commodity spikes.",
+   "Volume share gains do not equal profit gains when pricing lags costs.",
+   "Watch for price increases in H2 FY27 and their effect on the 200,000-plus order book.",
+   "Suppliers with monthly commodity pass-through clauses are protected; OEMs are not."
+  ],
+  "case_angle": "Maruti's CEO must choose between a 2-3% price increase and absorbing costs to protect a 40.8% share. Build an EBITDA-per-vehicle model, a price elasticity scenario and a competitor response matrix.",
+  "glossary": [
+   [
+    "EBIT",
+    "Earnings before interest and tax; Maruti reports it as operating profit."
+   ],
+   [
+    "EBITDA per vehicle",
+    "EBITDA divided by units sold, the key unit-economics metric for automakers."
+   ],
+   [
+    "Average realisation",
+    "Revenue per vehicle sold, net of discounts and taxes."
+   ],
+   [
+    "RM ratio",
+    "Raw material cost as a share of revenue, the largest variable cost for an OEM."
+   ],
+   [
+    "Mark-to-market",
+    "Revaluing investments at current market prices, booking gains or losses through profit."
+   ],
+   [
+    "Network inventory",
+    "Days of vehicle stock held across dealers and in transit."
+   ],
+   [
+    "Operating leverage",
+    "Profit sensitivity to volume from fixed costs; turns negative if variable costs rise faster."
+   ],
+   [
+    "Amalgamation",
+    "Merger of a subsidiary into the parent, here Suzuki Motor Gujarat from 1 December 2025."
+   ]
+  ],
+  "sources": [
+   [
+    "Maruti Suzuki Q2 net profit drops 27% (Autocar Professional)",
+    "https://www.autocarpro.in/news/maruti-suzuki-q2-net-profit-drops-27-percent-to-rs-2415-crore-amid-input-cost-inflation-135496"
+   ],
+   [
+    "Maruti Suzuki Q2 FY27 financial results (Investywise)",
+    "https://www.investywise.com/maruti-suzuki-india-q2-h1-fy27-financial-results/"
+   ],
+   [
+    "Maruti Suzuki FY2025-26 results press release",
+    "https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-announces-financial-results-for-fy2025-26"
+   ],
+   [
+    "ICICI Direct Maruti Suzuki Q1 FY27 result update (PDF)",
+    "https://mailcontent.icicidirect.com/mailcontent/idirect_marutisuzuki_q1fy27.pdf"
+   ]
+  ]
  }
 ]
