@@ -20,9 +20,9 @@
    bright mint of fintech apps.
    --------------------------------------------------------------- */
 :root{
-  --canvas:#E5EAE6; --paper:#FFFFFF; --ink:#12302A; --ink2:#4A5D56; --mute:#86958F;
-  --rule:#CBD5CF; --tint:#EFF3F0; --hl:#F0D565; --pen:#B5352C; --ok:#1E7A4D;
-  --on-dark:#E6EEEA; --on-dark2:#A9C1B6; --on-dark3:#7F9C91; --dark-rule:rgba(255,255,255,.14); --pine2:#24473F;
+  --canvas:#E5EAE6; --paper:#FFFFFF; --ink:#101A17; --ink2:#4A5D56; --mute:#86958F;
+  --rule:#CBD5CF; --tint:#EFF3F0; --hl:#C9A75A; --pen:#B5352C; --ok:#1E7A4D;
+  --on-dark:#E6EEEA; --on-dark2:#A9C1B6; --on-dark3:#7F9C91; --dark-rule:rgba(255,255,255,.14); --pine2:#1D3B32;
   --serif:'Archivo','Helvetica Neue',Arial,sans-serif;
   --sans:'Archivo','Helvetica Neue',Arial,sans-serif;
   --top:env(safe-area-inset-top,0px); --bot:env(safe-area-inset-bottom,0px);
@@ -1071,7 +1071,7 @@ function readMins(id){ return Math.max(3,Math.round(articleWords(id)/200)); }
 /* ---------- STORY ART: a consulting-diagram illustration per story type ---------- */
 const ART_KIND = {"Pricing":"pricing","Market entry":"entry","M&A":"mna","report":"report"};
 function art(kind, cls=""){
-  const Y="var(--hl)", L="#5E8A7C", D="#2C5A4F";
+  const Y="var(--hl)", L="#8DB0A2", D="#2A3F38";
   if(kind==="pricing") return `<svg class="art ${cls}" viewBox="0 0 320 150" aria-hidden="true">
     <path d="M10 130H310" stroke="${D}" stroke-width="1.5"/>
     ${[40,80,120,160,200,240,280].map(x=>`<path d="M${x} 126V134" stroke="${D}" stroke-width="1.5"/>`).join("")}
@@ -1806,7 +1806,7 @@ function goalsHTML(){ const g=goals(), done=g.filter(x=>x[1]).length, C=2*Math.P
   <div><h3>${done===4?"Done for today. Nice work.":"Today's goals"}</h3><div class="gl">${g.map(([t,d,tab,c])=>`<button class="${d?"d":""}" data-tab="${tab}"><i></i><span>${t}</span>${c&&!d?`<em>${c}</em>`:""}</button>`).join("")}</div></div></div>`; }
 
 function confetti(){ if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const cols=["#F0D565","#12302A","#5E8A7C","#E0742B","#fff"];
+  const cols=["#C9A75A","#101A17","#8DB0A2","#E0742B","#fff"];
   for(let i=0;i<46;i++){ const c=document.createElement("i"); c.className="cf"; c.style.left=Math.random()*100+"vw"; c.style.background=cols[i%5];
     c.style.setProperty("--dx",(Math.random()*120-60)+"px"); c.style.animationDelay=Math.random()*.4+"s"; document.body.appendChild(c); setTimeout(()=>c.remove(),2300); } }
 
@@ -1832,7 +1832,7 @@ $("#nav").innerHTML=NAVT.map(([k,l,s])=>`<button data-tab="${k}">${s}${l}</butto
 const IMGB="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/";
 const IMG={"cng-hike":"0d8bfd6f-5400-482a-9aa6-2c00d5990dc2/ai_generated_d025412dcafdb148.jpg","dmart-model":"28c243e6-456c-4f37-935d-9b833dd8807a/ai_generated_cbf339e07e3e5fcd.jpg","zomato-blinkit":"be2d3a16-6f75-4826-b46d-84d6ff1a7523/ai_generated_ba95bb643db9abf3.jpg","indigo-low-cost":"bba14d55-d59c-490a-85e5-ee3a170df12f/ai_generated_a6c532e139d89207.jpg","walmart-flipkart":"533b6044-573e-454e-a1db-a8b0ade7a289/ai_generated_bdee156a0e79856e.jpg","netflix-self-disruption":"e5a2d94f-d13a-40f5-a6e8-d3ba66334ce8/ai_generated_b94b037c3fd84ee5.jpg","jio-free-data":"ca67dbcb-934d-4c9f-b956-4929c4c052fc/ai_generated_6cd9002ba5ed14f8.jpg","reliance-disney":"7c53d456-3cdd-494c-836d-7c93150db768/ai_generated_2c5059bf71ec1633.jpg","byjus-collapse":"43041653-1596-4c41-82fe-15553b61302a/ai_generated_c74d82e933b4d17b.jpg","tata-starbucks":"235cfb0a-de53-4a04-81f9-14a143489c32/ai_generated_78405e50ef669df5.jpg","apple-india-manufacturing":"2678c93e-e03c-44cb-93db-e7f178d8e240/ai_generated_53573a204b6e3c70.jpg","air-india-turnaround":"9e484e2d-ffb7-4a93-bffb-18310904d449/ai_generated_3f2abc9170b6d751.jpg","amul-cooperative":"7c609208-fb58-4899-9dae-9653c8ea3ec1/ai_generated_00c339e09762c4ca.jpg","birla-opus-paints":"569f5c8c-5594-41fa-9908-1d79e392452c/ai_generated_1f90d7306182a792.jpg","maggi-crisis":"b910bed0-c137-445d-952a-c94c39a7a3db/ai_generated_80f06c5afda5c301.jpg","nykaa-model":"da2cc7a5-e1b9-45c1-b103-b60fbb3344ac/ai_generated_7d9ae4b4a21a024b.jpg","nokia-fall":"42fdde9b-dd34-4450-86fd-1b656233af42/ai_generated_e299591b01717327.jpg","swiggy-2025":"2f43a320-47c1-4390-b5d5-3362b4e4b7c5/ai_generated_ba006305c77d3adf.jpg","tata-kuno":"44e6c766-3692-41ae-9410-5ec74386b90e/ai_generated_36aed623dd260c22.jpg","kfc-merger":"bea7609b-44ac-4817-9c47-2fe48ac85df2/ai_generated_a00bf74d6d2be361.jpg"};
 /* ITEMS: built-in stories, replaced by data/shorts.json when the app is online */
-let ITEMS = SHORTS.map(([id,tag,title,body,why],i)=>({id,tag,title,body,why,date:"2026-11-0"+(1+(i%9)),url:url(id),image:IMG[id]?IMGB+IMG[id]:""}));
+let ITEMS = SHORTS.map(([id,tag,title,body,why],i)=>({id,tag,title,body,why,date:"2026-11-0"+(1+(i%9)),url:url(id),image:""}));
 const pic=(it,i)=> it.image?`<img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.remove()">${cover(it.tag,i+3)}`:cover(it.tag,i+3);
 function todays(){ const dates=[...new Set(ITEMS.map(x=>x.date))].sort().reverse(); const latest=ITEMS.filter(x=>x.date===dates[0]);
   const pool=latest.length>=6?latest:ITEMS.slice().sort((a,b)=>b.date.localeCompare(a.date)); return pool.slice(0,12); }
