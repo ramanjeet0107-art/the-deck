@@ -1803,7 +1803,7 @@ function checkGoals(){ const g=goals(), done=g.filter(x=>x[1]).length;
   const gc=$("#goalsCard"); if(gc) gc.outerHTML=goalsHTML(); }
 function goalsHTML(){ const g=goals(), done=g.filter(x=>x[1]).length, C=2*Math.PI*32;
   return `<div class="goals" id="goalsCard"><div class="ring"><svg viewBox="0 0 78 78"><circle cx="39" cy="39" r="32" fill="none" stroke="var(--tint)" stroke-width="9"/><circle cx="39" cy="39" r="32" fill="none" stroke="${done===4?"var(--ok)":"var(--hl)"}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-done/4)}" style="transition:stroke-dashoffset .6s"/></svg><b>${done}/4</b></div>
-  <div><h3>${done===4?"Done for today. Nice work.":"Today's goals"}</h3><p class="ne">Next edition ${nextEd()}</p><div class="gl">${g.map(([t,d,tab,c])=>`<button class="${d?"d":""}" data-tab="${tab}"><i></i><span>${t}</span>${c&&!d?`<em>${c}</em>`:""}</button>`).join("")}</div></div></div>`; }
+  <div><h3>${done===4?"Done for today. Nice work.":"Today's goals"}</h3><div class="gl">${g.map(([t,d,tab,c])=>`<button class="${d?"d":""}" data-tab="${tab}"><i></i><span>${t}</span>${c&&!d?`<em>${c}</em>`:""}</button>`).join("")}</div></div></div>`; }
 
 function confetti(){ if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const cols=["#C9A75A","#101A17","#8DB0A2","#E0742B","#fff"];
@@ -1834,16 +1834,18 @@ const IMG={"cng-hike":"0d8bfd6f-5400-482a-9aa6-2c00d5990dc2/ai_generated_d025412
 /* ITEMS: built-in stories, replaced by data/shorts.json when the app is online */
 let ITEMS = SHORTS.map(([id,tag,title,body,why],i)=>({id,tag,title,body,why,date:"2026-11-0"+(1+(i%9)),url:url(id),image:""}));
 const pic=(it,i)=> it.image?`<img src="${esc(it.image)}" alt="" loading="lazy" onerror="this.remove()">${cover(it.tag,i+3)}`:cover(it.tag,i+3);
+function editions(){ const dates=[...new Set(ITEMS.map(x=>x.date))].sort().reverse().slice(0,4); return dates.map(d=>[d,ITEMS.filter(x=>x.date===d).slice(0,30)]); }
 function todays(){ const dates=[...new Set(ITEMS.map(x=>x.date))].sort().reverse(); const latest=ITEMS.filter(x=>x.date===dates[0]);
   const pool=latest.length>=6?latest:ITEMS.slice().sort((a,b)=>b.date.localeCompare(a.date)); return pool.slice(0,30); }
-function ordered(){ const pref=E.topics||[]; const t=todays(); const lead=t.find(x=>x.article);
+function orderDay(t){ const pref=E.topics||[]; const lead=t.find(x=>x.article);
   const rest=t.filter(x=>x!==lead).sort((a,b)=>(pref.includes(b.tag)?1:0)-(pref.includes(a.tag)?1:0)); return lead?[lead,...rest]:rest; }
+function ordered(){ return editions().flatMap(([d,t])=>orderDay(t).map(it=>({...it,_day:d}))); }
 const fullBtn=it=> it.article?`<button class="full" data-art="${esc(it.id)}">Full story ${ic.arrow}</button>`:`<a class="full" href="${esc(it.url||url(it.id))}" target="_blank" rel="noopener" data-fullread="${esc(it.id)}">Full story ${ic.arrow}</a>`;
 function renderShorts(){
   const list=ordered(), n=list.length;
   $("#v-shorts").innerHTML=`<div class="feed" id="feed">${list.map((it,i)=>`
-   <div class="short" data-sid="${esc(it.id)}"><article class="sc">
-     <div class="sc-art">${pic(it,i)}<span class="sc-n">${i+1} of ${n}</span>${it.image&&it.credit?`<span class="cred">${esc(it.credit)}</span>`:""}<span class="sc-tag">${it.article?"Story of the day":esc(it.tag)}</span>${i===0?`<span class="hint">${ic.up} Swipe up</span>`:""}</div>
+   ${(i===0||list[i-1]._day!==it._day)&&i>0?`<div class="short daybrk"><div class="db"><p class="kick">Earlier edition</p><h3>${esc(dayLabel(it._day))}</h3><p>${list.filter(x=>x._day===it._day).length} shorts · keep swiping</p></div></div>`:""}<div class="short" data-sid="${esc(it.id)}"><article class="sc">
+     <div class="sc-art">${pic(it,i)}<span class="sc-n">${esc(dayLabel(it._day))} · ${list.filter(x=>x._day===it._day).indexOf(it)+1}/${list.filter(x=>x._day===it._day).length}</span>${it.image&&it.credit?`<span class="cred">${esc(it.credit)}</span>`:""}<span class="sc-tag">${it.article?"Story of the day":esc(it.tag)}</span>${i===0?`<span class="hint">${ic.up} Swipe up</span>`:""}</div>
      <div class="sc-b"><h3 data-short="${esc(it.id)}">${esc(it.title)}</h3><p data-short="${esc(it.id)}">${esc(it.body)}</p><div class="why"><b>Why it matters</b>${esc(it.why)}</div>
        <div class="sc-act">
          <button class="ab lk ${E.likes[it.id]?"on":""}" data-like="${esc(it.id)}" aria-label="Like">${ic.heart(E.likes[it.id])}</button>
@@ -1852,7 +1854,7 @@ function renderShorts(){
          ${fullBtn(it)}
        </div></div></article></div>`).join("")}
    <div class="short"><div class="end"><div class="big" style="color:#E0742B">${ic.fire.replace("<svg",'<svg width="64" height="64"')}</div>
-     <h3>You're all caught up</h3><p>${streak()} day streak · Level ${level()}. Next edition: ${nextEd()}.</p>
+     <h3>That's the last four editions</h3><p>${streak()} day streak · Level ${level()}. Next edition: ${nextEd()}.</p>
      <button class="btn y" data-tab="decode">Play today's Decode</button><button class="btn o" style="color:#fff" data-tab="today">Back to Today</button></div></div></div>`;
   sizeFeed();
   const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; const id=e.target.dataset.sid; if(!id) return;
@@ -2004,6 +2006,29 @@ function renderOb(){
 }
 function finishOb(){ E.onb=true; E.topics=[...obPick]; saveE(); $("#ob").classList.remove("on"); renderShorts(); go("today"); }
 
+/* ---------- TODAY: one structured front page ---------- */
+const DAYMS=86400000;
+function dayLabel(d){ const t=today(); if(d===t) return "Today"; const y=new Date(Date.now()-DAYMS).toLocaleDateString("en-CA"); if(d===y) return "Yesterday"; return fmtD(d); }
+renderToday=function(){
+  const v=$("#v-today"); if(!v) return; const t=todays();
+  const lead=ITEMS.filter(x=>x.article).sort((a,b)=>b.date.localeCompare(a.date))[0]||t[0];
+  const brief=t.filter(x=>x!==lead).slice(0,6);
+  const st=(quizState&&quizState[TODAY_KEY])||{}, qd=Math.min(4,st.step||0), poll=rotated(POLLS)[0], voted=votes[poll.id]!==undefined;
+  const reps=REPORTS2.slice().sort((a,b)=>String(b.added||"").localeCompare(String(a.added||""))).slice(0,3);
+  const nowD=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  v.innerHTML=`<p class="dateline">${nowD}<span>Next edition ${nextEd()}</span></p>
+   ${lead?`<button class="lead" data-short="${esc(lead.id)}"><div class="lead-i">${pic(lead,0)}</div><p class="kick">${lead.article?"Story of the day":"Top story"} · ${esc(lead.tag)}</p><h2>${esc(lead.title)}</h2><p class="lead-d">${esc(lead.body)}</p><span class="more">${lead.article?"Read the full analysis":"Read the full story"} →</span></button>`:""}
+   <div class="sech"><h3>In brief</h3><button data-tab="shorts">All shorts →</button></div>
+   <ol class="brief">${brief.map(it=>`<li><button data-short="${esc(it.id)}"><span class="kick">${esc(it.tag)}</span><b>${esc(it.title)}</b></button></li>`).join("")}</ol>
+   ${goalsHTML()}
+   <div class="duo"><button data-tab="decode"><p class="kick">Decode</p><b>${qd>=4?"Done for today":"4 words to learn"}</b><span>${qd>=4?"Back tomorrow with 4 more":qd?`${qd} of 4 answered`:"Guess what consultants mean"}</span></button>
+     <button data-tab="yourcall"><p class="kick">Your call</p><b>${voted?"You voted":"Today's dilemma"}</b><span>${esc(poll.q)}</span></button></div>
+   ${caseCard()}
+   <div class="sech"><h3>From the reports desk</h3><button data-tab="reports">Library →</button></div>
+   ${reps.length?reps.map(r=>`<button class="rrow" data-rep="${esc(r.id)}"><p class="kick">${esc(r.publisher)} · ${esc(r.published||"")}</p><h4>${esc(r.title)}</h4>${(r.numbers||[]).length?`<p class="rn">${r.numbers.slice(0,2).map(([a,b])=>`<b>${esc(a)}</b> ${esc(b)}`).join("<i>·</i>")}</p>`:""}</button>`).join(""):`<p class="empty" style="text-align:left;padding:10px 0">The first technical breakdowns are being researched and will appear here shortly.</p>`}
+   <p class="fine">The Deck by Grow · Consulting news, decoded daily</p>`;
+};
+
 /* ---------- wiring ---------- */
 const _go=go;
 go=function(tab){ if(tab==="saved") tab="you"; if(!tab||!$("#v-"+tab)) tab="today";
@@ -2012,7 +2037,7 @@ go=function(tab){ if(tab==="saved") tab="you"; if(!tab||!$("#v-"+tab)) tab="toda
   closeDeck(); closeArticle(); closePop(); closeSheet(); closeArt();
   if(location.hash!=="#"+tab) history.replaceState(null,"","#"+tab);
   if(tab==="shorts") sizeFeed(); if(tab==="you") renderYou(); if(tab==="today") renderToday(); window.scrollTo(0,0); };
-const _rt=renderToday; renderToday=function(){ _rt(); const sc=storyCard(); if(sc){ const h=$("#v-today .hero"); if(h) h.style.display="none"; } $("#v-today").insertAdjacentHTML("afterbegin",goalsHTML()+sc+caseCard()); };
+
 const _ry=renderYou; renderYou=function(){ _ry(); $("#v-you").insertAdjacentHTML("afterbegin",`<div class="prog"><div class="lv"><span>Level ${level()} · ${E.xp} XP</span><span>${streak()} day streak</span></div><div class="bar2"><i style="width:${E.xp%100}%"></i></div>${badgesHTML()}</div><label class="toggle rem"><span><b>Daily reminder at 7 AM</b><em>A nudge when the new deck lands. Works in the Play Store app.</em></span><input type="checkbox" id="remT" ${E.remind?"checked":""}><i></i></label>`); const r=$("#remT"); r&&r.addEventListener("change",()=>{E.remind=r.checked;saveE();toast(r.checked?"Reminder set for 7 AM":"Reminder off");}); };
 const _oi=openItem; openItem=function(kind,id,m){ _oi(kind,id,m); if(!E.read[today()]){ E.read[today()]=id; addXP(10,"story read"); } else if(!E.read[id]){ E.read[id]=1; saveE(); } };
 const _v=vote; vote=function(id,i){ const had=votes[id]!==undefined; _v(id,i); if(!had) addXP(5,"vote"); };
@@ -2306,5 +2331,32 @@ html,body{background:var(--canvas)}
 .hl{background:linear-gradient(transparent 55%,#F2DFC2 55%,#F2DFC2 92%,transparent 92%)}
 </style>
 <style>.cred{position:absolute;right:8px;bottom:8px;z-index:2;max-width:60%;font-size:10.5px;color:#fff;background:rgba(0,0,0,.45);padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cred2{font-family:var(--sans)!important;font-size:12px!important;color:var(--mute);margin:-12px 0 14px}</style>
+<style>
+/* v7: structured front page */
+.dateline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2);padding:8px 0;border-bottom:1px solid var(--rule);margin:2px 0 14px}
+.dateline span{color:var(--claret);font-weight:600}
+.lead{display:block;width:100%;text-align:left;padding:0 0 18px;border-bottom:1px solid var(--ink)}
+.lead-i{position:relative;height:200px;background:var(--tint);margin-bottom:12px;overflow:hidden}.lead-i svg{width:100%;height:100%}
+.lead h2{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.08;letter-spacing:-.015em;margin:2px 0 8px}
+.lead-d{font-family:var(--serif);font-size:17px;line-height:1.5;color:var(--ink2);margin-bottom:8px}
+.sech{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid var(--ink);margin-top:22px;padding-top:8px}
+.sech h3{font-family:var(--serif);font-weight:600;font-size:21px}
+.sech button{font-size:13px;font-weight:600;color:var(--claret)}
+.brief{list-style:none;counter-reset:b;margin:4px 0 6px}
+.brief li{counter-increment:b;border-bottom:1px solid var(--rule)}
+.brief button{display:grid;grid-template-columns:28px minmax(0,1fr);width:100%;text-align:left;padding:10px 0;gap:0 6px}
+.brief button::before{content:counter(b);grid-row:span 2;font-family:var(--serif);font-size:22px;line-height:1;color:var(--claret)}
+.brief .kick{margin:0 0 2px;font-size:11.5px}
+.brief b{font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.25}
+.goals{margin-top:18px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:4px 0 14px}
+.duo button{text-align:left;border-top:1px solid var(--ink);padding-top:10px}
+.duo b{display:block;font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.15;margin-bottom:4px}
+.duo span{font-size:13.5px;color:var(--ink2);line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.casec{border-top:1px solid var(--ink)!important;border-bottom:1px solid var(--ink)!important;margin:6px 0 0!important}
+.daybrk .db{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:28px;border-top:3px solid var(--ink);background:var(--paper);border-left:1px solid var(--rule);border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.daybrk h3{font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.05;margin:4px 0 8px}
+.daybrk p:last-child{color:var(--ink2)}
+</style>
 </body>
 </html>
