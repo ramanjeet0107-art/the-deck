@@ -1071,7 +1071,7 @@ function readMins(id){ return Math.max(3,Math.round(articleWords(id)/200)); }
 /* ---------- STORY ART: a consulting-diagram illustration per story type ---------- */
 const ART_KIND = {"Pricing":"pricing","Market entry":"entry","M&A":"mna","report":"report"};
 function art(kind, cls=""){
-  const Y="var(--hl)", L="#8DB0A2", D="#2A3F38";
+  const Y="#2F6B55", L="#1C2723", D="rgba(28,39,35,.22)";
   if(kind==="pricing") return `<svg class="art ${cls}" viewBox="0 0 320 150" aria-hidden="true">
     <path d="M10 130H310" stroke="${D}" stroke-width="1.5"/>
     ${[40,80,120,160,200,240,280].map(x=>`<path d="M${x} 126V134" stroke="${D}" stroke-width="1.5"/>`).join("")}
@@ -1761,14 +1761,14 @@ const url = id => SITE.replace(/\/$/,"")+"/p/"+id;
 
 /* cover art per topic: geometric, pine + highlighter */
 function cover(tag,seed){
-  const Y="#C9A75A",L="#8DB0A2",D="rgba(255,255,255,.07)",W="#E9EEEB"; let r=seed*9301%233280;
+  const Y="#2F6B55",L="#1C2723",D="rgba(28,39,35,.08)",W="#1C2723"; let r=seed*9301%233280;
   const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
-  const bg=`<defs><linearGradient id="gq${seed}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#173A30"/><stop offset="1" stop-color="#0A1512"/></linearGradient></defs><rect width="320" height="200" fill="url(#gq${seed})"/>`+Array.from({length:6},(_,i)=>`<path d="M0 ${30+i*32}H320" stroke="${D}" stroke-width="1"/>`).join("");
+  const bg=`<defs><linearGradient id="gq${seed}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1ECE2"/><stop offset="1" stop-color="#E7E0D2"/></linearGradient></defs><rect width="320" height="200" fill="url(#gq${seed})"/>`+Array.from({length:6},(_,i)=>`<path d="M0 ${30+i*32}H320" stroke="${D}" stroke-width="1"/>`).join("");
   let g="";
   const sp=Array.from({length:7},()=>`<circle cx="${(rnd()*300+10)|0}" cy="${(rnd()*180+10)|0}" r="${(rnd()*3+1.5).toFixed(1)}" fill="${rnd()>.7?Y:L}" opacity=".7"/>`).join("");
   if(tag==="Pricing"){ let y=160,x=30,s=""; for(let i=0;i<5;i++){s+=`H${x+=46}V${y-=16+rnd()*14}`;} g=`<path d="M20 160${s}" fill="none" stroke="${L}" stroke-width="2" stroke-linejoin="round"/><path d="M${x} ${y}V${y-34}H300" fill="none" stroke="${Y}" stroke-width="2.5"/><circle cx="300" cy="${y-34}" r="10" fill="${Y}"/>`; }
   else if(tag==="M&A"){ g=`<circle cx="130" cy="100" r="62" fill="none" stroke="${L}" stroke-width="2"/><circle cx="192" cy="100" r="62" fill="none" stroke="${L}" stroke-width="2"/><path d="M161 46a62 62 0 0 1 0 108a62 62 0 0 1 0-108z" fill="${Y}" fill-opacity=".85"/>`; }
-  else if(tag==="Market entry"){ g=[0,1].map(a=>[0,1].map(b=>`<rect x="${100+a*64}" y="${36+b*64}" width="56" height="56" ${a===1&&b===0?`fill="${Y}"`:`fill="none" stroke="${L}" stroke-width="1.6"`}/>`).join("")).join("")+`<path d="M128 128C150 70 175 60 192 64" fill="none" stroke="${W}" stroke-width="3" stroke-dasharray="6 6"/><circle cx="192" cy="64" r="9" fill="#0E2219" stroke="${W}" stroke-width="3"/>`; }
+  else if(tag==="Market entry"){ g=[0,1].map(a=>[0,1].map(b=>`<rect x="${100+a*64}" y="${36+b*64}" width="56" height="56" ${a===1&&b===0?`fill="${Y}"`:`fill="none" stroke="${L}" stroke-width="1.6"`}/>`).join("")).join("")+`<path d="M128 128C150 70 175 60 192 64" fill="none" stroke="${W}" stroke-width="3" stroke-dasharray="6 6"/><circle cx="192" cy="64" r="9" fill="#F1ECE2" stroke="${W}" stroke-width="3"/>`; }
   else if(tag==="Strategy"){ g=`<path d="M40 160L120 110L180 130L280 50" fill="none" stroke="${L}" stroke-width="2" stroke-linejoin="round"/><path d="M40 160L120 150L200 165L280 175" fill="none" stroke="${D}" stroke-width="2" stroke-dasharray="8 8"/><path d="M262 44l22 4-6 22" fill="none" stroke="${Y}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="120" cy="110" r="8" fill="${Y}"/>`; }
   else if(tag==="Operations"){ g=`<rect x="30" y="140" width="260" height="12" rx="6" fill="${D}"/>`+[0,1,2,3].map(i=>`<rect x="${46+i*64}" y="${100-(i%2)*14}" width="42" height="${40+(i%2)*14}" rx="3" fill="${i===2?Y:L}"/>`).join("")+`<circle cx="60" cy="146" r="10" fill="${W}"/><circle cx="260" cy="146" r="10" fill="${W}"/>`; }
   else if(tag==="Crisis"){ g=`<path d="M30 60L90 70L130 50L170 140L210 120L290 150" fill="none" stroke="${L}" stroke-width="2" stroke-linejoin="round"/><circle cx="170" cy="140" r="12" fill="${Y}"/><path d="M170 70V110" stroke="${Y}" stroke-width="2" stroke-linecap="round"/><circle cx="170" cy="40" r="5" fill="${Y}"/>`; }
@@ -1949,7 +1949,7 @@ $("#sheetS").addEventListener("click",e=>{ if(e.target.id==="sheetS"||e.target.c
 /* ---------- onboarding ---------- */
 let obStep=0, obPick=new Set(E.topics||[]);
 function renderOb(){
-  const art=`<svg viewBox="0 0 320 220" aria-hidden="true"><rect x="70" y="20" width="150" height="190" rx="18" fill="#1D3B32"/><rect x="100" y="10" width="150" height="190" rx="18" fill="#E7D49A"/><rect x="116" y="30" width="118" height="70" rx="8" fill="#0C1613"/><path d="M126 86h30v-16h30v-16h38" fill="none" stroke="#E7D49A" stroke-width="5"/><rect x="116" y="112" width="104" height="9" rx="4" fill="#0C1613"/><rect x="116" y="130" width="84" height="9" rx="4" fill="#0C1613" opacity=".5"/><rect x="116" y="148" width="94" height="9" rx="4" fill="#0C1613" opacity=".5"/></svg>`;
+  const art=`<svg viewBox="0 0 320 220" aria-hidden="true"><rect x="70" y="20" width="150" height="190" rx="18" fill="#E4DFD4"/><rect x="100" y="10" width="150" height="190" rx="18" fill="#FFFDF8" stroke="#141A17" stroke-width="2"/><rect x="116" y="30" width="118" height="70" rx="8" fill="#F1ECE2"/><path d="M126 86h30v-16h30v-16h38" fill="none" stroke="#2F6B55" stroke-width="3"/><rect x="116" y="112" width="104" height="8" rx="4" fill="#141A17"/><rect x="116" y="130" width="84" height="8" rx="4" fill="#141A17" opacity=".35"/><rect x="116" y="148" width="94" height="8" rx="4" fill="#141A17" opacity=".35"/></svg>`;
   const steps=[
     [`<h2>Consulting news, in 60 words.</h2><p>Swipe through today's business stories in two minutes. Then go deep on one, the way a consultant would.</p>`, "Next"],
     [`<h2>What do you want more of?</h2><p>Pick a few. We'll show these first.</p><div class="tp">${TOPICS.map(t=>`<button class="${obPick.has(t)?"on":""}" data-obt="${t}">${t==="Report of the week"?"Reports":t}</button>`).join("")}</div>`, "Next"],
@@ -2099,6 +2099,62 @@ h1,h2,h3,h4,.mast h1,.view-head h2,.frame h3,.sc-b h3,.end h3,.ob h2,.sheet h3,.
 .dk ul{padding-left:20px}
 .dk dt{font-weight:700;font-size:15px;margin-top:10px}.dk dd{color:var(--ink2);font-size:15.5px}
 .dk-src a{color:var(--ok)}
+</style>
+
+<style>
+/* v5 ivory editorial theme: ivory ground, white cards, near-black ink, deep green labels. No green blocks, no gold. */
+:root{--canvas:#F6F3EC;--paper:#FFFDF8;--ink:#141A17;--ink2:#4A524D;--mute:#8C918C;--rule:#E4DFD4;--tint:#F1ECE2;--hl:#EADFC2;--ok:#2F6B55;--pine2:#2A302D;
+ --on-dark:#F6F3EC;--on-dark2:#C9C6BD;--on-dark3:#9C9990;--dark-rule:rgba(255,255,255,.16);
+ --lift:0 1px 2px rgba(20,26,23,.04),0 10px 28px -16px rgba(20,26,23,.2)}
+html,body{background:var(--canvas)}
+.hero{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--rule);box-shadow:var(--lift)!important;border-radius:12px}
+.hero-art{background:var(--tint);padding:18px 22px 6px}
+.hero-kind{background:transparent!important;color:var(--ok)!important;padding:0!important;font-weight:600!important;font-size:13px!important}
+.hero h2{color:var(--ink)!important;font-size:30px!important}
+.hero p{color:var(--ink2)!important}
+.hero-modes button{border:1px solid var(--rule)!important;background:var(--paper);color:var(--ink)}
+.hero-modes span{color:var(--mute)!important}
+.hero-modes .main{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.hero-modes .main span{color:#C9C6BD!important}
+.tile{box-shadow:none!important;border:1px solid var(--rule);border-radius:12px}
+.t-quiz{background:var(--paper)!important;color:var(--ink)!important}
+.t-quiz .t-k{color:var(--ok)}
+.t-quiz .t-p{color:var(--ink2)!important}
+.t-dots i{background:var(--rule)}
+.thumb{background:var(--tint)!important;border-radius:8px}
+.sc-art,.sod-i,.dk-img,.ex .cv{background:var(--tint)!important}
+.sc-tag{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--rule)!important;backdrop-filter:none}
+.sc-n{background:var(--paper)!important;color:var(--ink2)!important;border:1px solid var(--rule)}
+.hint{color:var(--ink)!important}
+.casec{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--rule)}
+.casec .k{color:var(--ok)!important}
+.casec .m{color:var(--ink2)!important}
+.end{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--rule)}
+.end h3{color:var(--ink)!important}
+.end p{color:var(--ink2)!important}
+.end .btn.o{color:var(--ink)!important;border-color:var(--rule)}
+.btn.y{background:var(--ink)!important;color:#fff!important}
+.ob{background:var(--canvas)!important;color:var(--ink)!important}
+.ob p{color:var(--ink2)!important}
+.ob .skip{color:var(--mute)!important}
+.ob .dots i{background:var(--rule)!important}
+.ob .dots i.on{background:var(--ink)!important}
+.ob .tp button{border-color:var(--rule)!important;color:var(--ink)!important;background:var(--paper)}
+.ob .tp button.on{background:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
+.ob .go{background:var(--ink)!important;color:#fff!important}
+.join-band{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--rule)}
+.join-band em{color:var(--ink2)!important}
+.join-band .jb-btn{background:var(--ink)!important;color:#fff!important}
+.pill.xp::before{background:var(--ok)}
+.pill.fire svg{color:#B5552C}
+.bar2 i{background:var(--ok)}
+.bdg .got{background:var(--ink)}
+.bdg .got svg{color:#EADFC2}
+.ring circle:last-child{stroke:var(--ok)!important}
+.goals,.qt button,.prog,.cbox,.sod{background:var(--paper)}
+.nav{background:rgba(255,253,248,.94)}
+.dk{background:var(--paper)}.dk-bar{background:rgba(255,253,248,.94)}
+.hl{background:linear-gradient(transparent 55%,#EADFC2 55%,#EADFC2 92%,transparent 92%)}
 </style>
 </body>
 </html>
