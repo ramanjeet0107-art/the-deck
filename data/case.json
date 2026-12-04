@@ -1,0 +1,34 @@
+{
+ "title": "Should a CNG distributor open EV chargers at its pumps?",
+ "brief": "You advise a city gas company in Mumbai. It sells CNG to cabs and autos from 300+ fuel stations. EV cabs are growing. The CEO asks: should we install fast EV chargers at our stations?",
+ "ask": "Structure the problem. What would you need to know, and what would you recommend?",
+ "hints": [
+  "Start with the objective: protect the fuel business, or build a new profit pool?",
+  "Split it into market (how many EVs, where, who charges), economics (cost of a charger vs earnings per day) and fit (sites, customers, skills).",
+  "Do a quick payback sum for one charger. Utilisation is the number that decides everything."
+ ],
+ "tree": [
+  [
+   "Market",
+   "EV cab and fleet growth in Mumbai",
+   "Where fleets charge today: depots or public stations"
+  ],
+  [
+   "Economics",
+   "Cost per charger, electricity cost, price per unit",
+   "Hours used per day (utilisation)"
+  ],
+  [
+   "Fit and risk",
+   "Existing prime sites and fleet relationships",
+   "Cannibalising CNG, grid capacity, competitors"
+  ]
+ ],
+ "maths": [
+  "Illustrative only: one 30 kW fast charger costs about ₹12 lakh installed.",
+  "If it runs 6 hours a day, it sells 180 units (kWh) a day.",
+  "At ₹6 margin per unit: ₹1,080 a day, about ₹3.9 lakh a year.",
+  "Payback ≈ 12 ÷ 3.9 ≈ 3 years. At only 3 hours a day, payback doubles to about 6 years."
+ ],
+ "rec": "Yes, but as a pilot. Put chargers at 10 high-traffic stations near cab hubs, sign 2–3 fleet operators up front to guarantee utilisation, and expand only if chargers run 5+ hours a day. It hedges the core CNG business as cabs slowly switch."
+}
