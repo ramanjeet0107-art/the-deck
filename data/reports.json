@@ -8961,5 +8961,1032 @@
     "https://pressinsider.com/news/india-pe-investments-dive-33-as-big-buyouts-slow-says-report/"
    ]
   ]
+ },
+ {
+  "id": "nykaa-q2fy27-results",
+  "added": "2026-12-05",
+  "title": "Nykaa Q2FY27: GMV up 30% to ₹6,151 crore, EBITDA margin 8.7% and Beauty crosses 10% of NSV",
+  "publisher": "FSN E-Commerce Ventures Ltd (Nykaa)",
+  "published": "Nov 2026",
+  "sector": "Retail",
+  "kicker": "Revenue grew 28% but EBITDA grew 65%, because Beauty hit a 10.5% margin and Fashion broke even, so Nykaa is now an operating-leverage story, not a growth-at-any-cost one.",
+  "read_mins": 10,
+  "url": "https://www.nykaa.com/investor-relations",
+  "numbers": [
+   [
+    "₹6,151 cr",
+    "Consolidated GMV, Q2FY27 (+30% YoY)"
+   ],
+   [
+    "₹263 cr",
+    "EBITDA, Q2FY27 (+65% YoY)"
+   ],
+   [
+    "8.7%",
+    "EBITDA margin (+196 bps YoY)"
+   ],
+   [
+    "₹101 cr",
+    "PAT, Q2FY27 (+207% YoY)"
+   ]
+  ],
+  "summary": [
+   "Consolidated GMV grew 30% YoY to ₹6,151 crore and revenue from operations grew 28% to ₹3,006 crore, against ₹2,346 crore in Q2FY26.",
+   "EBITDA rose 65% to ₹263 crore and margin expanded 196 bps to 8.7%. PAT rose 207% to ₹101 crore, a 3.4% PAT margin.",
+   "Beauty NSV grew 28% to ₹2,536 crore and Beauty EBITDA grew 51% to ₹267 crore, a 10.5% margin, the first time above 10%.",
+   "Fashion NSV grew 47% to ₹509 crore and Fashion EBITDA was about ₹1 crore versus a ₹12 crore loss a year ago, its third straight positive quarter."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "FSN E-Commerce Ventures reported Q2FY27 results on 4 November 2026 for the quarter ended 30 September 2026. Consolidated GMV was ₹6,151 crore, up 30% YoY. Revenue from operations was ₹3,006 crore, up 28%. Gross profit was ₹1,382 crore, up 31%, so gross margin rose 106 bps to about 46%. EBITDA was ₹263 crore, up 65%, at an 8.7% margin. PAT was ₹101 crore, up 207%.",
+     "The quarter's story is incremental margin. Revenue added about ₹660 crore YoY while EBITDA added about ₹104 crore, an incremental EBITDA margin near 16%. Marketing and S&D fell 50 bps to 15.2% of revenue. Employee and other expenses fell 87 bps to 11.9%. Fulfilment rose 47 bps, which is the only cost line moving the wrong way.",
+     "Segment disclosure shows two engines. Beauty, which includes e-commerce, 338 stores, the Superstore eB2B arm and House of Nykaa beauty brands, earned ₹267 crore EBITDA at 10.5% of NSV. Fashion grew NSV 47% to ₹509 crore and posted about ₹1 crore EBITDA. House of Nykaa reached an annualised GMV run rate of ₹4,000 crore, and Nykaa agreed to buy 82% of Simply Nam for up to ₹33 crore."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The table puts consolidated and segment KPIs side by side. EBITDA growth is more than twice revenue growth at every level, which is the signature of fixed-cost absorption."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "Q2FY26",
+      "Q2FY27",
+      "YoY"
+     ],
+     "rows": [
+      [
+       "Consolidated GMV",
+       "₹4,744 cr",
+       "₹6,151 cr",
+       "+30%"
+      ],
+      [
+       "Revenue from operations",
+       "₹2,346 cr",
+       "₹3,006 cr",
+       "+28%"
+      ],
+      [
+       "EBITDA (margin)",
+       "₹159 cr (6.8%)",
+       "₹263 cr (8.7%)",
+       "+65%"
+      ],
+      [
+       "PAT",
+       "₹34 cr",
+       "₹101 cr",
+       "+207%"
+      ],
+      [
+       "Beauty GMV",
+       "₹3,551 cr",
+       "₹4,454 cr",
+       "+25%"
+      ],
+      [
+       "Beauty NSV",
+       "₹1,981 cr",
+       "₹2,536 cr",
+       "+28%"
+      ],
+      [
+       "Beauty EBITDA (% of NSV)",
+       "₹178 cr (9.0%)",
+       "₹267 cr (10.5%)",
+       "+51%"
+      ],
+      [
+       "Fashion EBITDA (% of NSV)",
+       "-₹12 cr (-3.5%)",
+       "~₹1 cr (0.2%)",
+       "+₹13 cr swing"
+      ]
+     ],
+     "note": "Source: Nykaa Q2FY27 earnings call transcript (4 Nov 2026); Upstox and Multibagg coverage of the investor presentation; Business Standard for Q2FY26 base. Company-reported PAT growth of 207% implies a base near ₹33 crore; reported Q2FY26 PAT was ₹34.4 crore."
+    }
+   },
+   {
+    "h": "Five quarters of margin expansion",
+    "p": [
+     "Consolidated EBITDA margin has risen every quarter for five quarters. Revenue has grown 25-29% YoY in each of them."
+    ],
+    "line": {
+     "title": "Consolidated EBITDA margin by quarter",
+     "unit": "% of revenue",
+     "points": [
+      [
+       "Q2FY26",
+       6.8
+      ],
+      [
+       "Q3FY26",
+       8.0
+      ],
+      [
+       "Q4FY26",
+       8.4
+      ],
+      [
+       "Q1FY27",
+       8.5
+      ],
+      [
+       "Q2FY27",
+       8.7
+      ]
+     ],
+     "note": "Source: Company results via Business Standard (Q2FY26), Angel One (Q3FY26, Q4FY26), Kotak Neo (Q1FY27, reported 8.45%) and earnings call (Q2FY27). Revenue: ₹2,346 cr, ₹2,873 cr, ₹2,648 cr, ₹2,782 cr, ₹3,006 cr."
+    }
+   },
+   {
+    "h": "Profit grows faster than the top line",
+    "bars": {
+     "title": "YoY growth by line item, Q2FY27",
+     "unit": "% YoY",
+     "items": [
+      [
+       "PAT",
+       207
+      ],
+      [
+       "Consolidated EBITDA",
+       65
+      ],
+      [
+       "Beauty EBITDA",
+       51
+      ],
+      [
+       "Fashion NSV",
+       47
+      ],
+      [
+       "Gross profit",
+       31
+      ],
+      [
+       "GMV",
+       30
+      ],
+      [
+       "Revenue",
+       28
+      ],
+      [
+       "Beauty NSV",
+       28
+      ]
+     ],
+     "note": "Source: Nykaa Q2FY27 earnings call transcript and investor presentation coverage."
+    }
+   },
+   {
+    "h": "Beauty store network mix",
+    "p": [
+     "Beauty retail reached 338 stores in 111 cities after 14 openings in the quarter. Multi-brand stores dominate the format mix."
+    ],
+    "share": {
+     "title": "Beauty store count by format, end Q2FY27 (338 stores)",
+     "unit": "%",
+     "items": [
+      [
+       "Multi-brand Nykaa stores",
+       74.9
+      ],
+      [
+       "House of Nykaa stores",
+       20.4
+      ],
+      [
+       "Brand boutiques",
+       4.7
+      ]
+     ],
+     "note": "Source: Nykaa Q2FY27 earnings call (253 multi-brand, 69 House of Nykaa, 16 boutiques). Percentages are our calculation."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: operating leverage",
+    "p": [
+     "Operating leverage is the ratio of EBITDA growth to revenue growth. In Q2FY27 it was about 2.3x (65% over 28%). The drivers are mostly fixed-cost lines. Employee and other expenses are semi-fixed, so they fall as a share of a revenue base growing 28%. Marketing is variable in theory, but repeat customers lower the blended CAC, so it also scales sub-linearly.",
+     "The test is whether leverage persists without one-offs. Gross margin also rose 106 bps, helped by mix shift to House of Nykaa owned brands and ad income. That part is structural if owned brands keep outgrowing the platform. Fulfilment rising 47 bps is the cost of retail expansion, Nykaa Now quick delivery and deeper eB2B reach."
+    ],
+    "list": [
+     "Incremental EBITDA margin about 16% (₹104 cr on ₹660 cr incremental revenue) versus an 8.7% average margin.",
+     "Beauty is the cash engine: 10.5% of NSV, up 150 bps YoY, with retail like-for-like growth in the early 20s.",
+     "Fashion is at the inflection: NSV +47% while CAC fell 30%, so contribution now covers the fixed base.",
+     "House of Nykaa at ₹535 cr quarterly NSV (+39%) lifts gross margin because owned brands keep the brand margin.",
+     "Superstore eB2B shows productivity gains: retailers per BDE +26%, GMV per BDE +14%, S&D improved 363 bps.",
+     "Capex is about 1% of revenue and H1 ROCE is 27.3%, so growth is capital-light."
+    ]
+   },
+   {
+    "h": "How the EBITDA margin moved",
+    "p": [
+     "Management attributed the 196 bps YoY expansion to four cost lines. Gross margin and overhead absorption did most of the work."
+    ],
+    "bridge": {
+     "title": "Consolidated EBITDA margin, Q2FY26 to Q2FY27",
+     "unit": "% of revenue",
+     "start": 6.78,
+     "start_label": "Q2FY26 EBITDA margin",
+     "end_label": "Q2FY27 EBITDA margin",
+     "items": [
+      [
+       "Gross margin expansion",
+       1.06
+      ],
+      [
+       "Marketing and S&D efficiency",
+       0.5
+      ],
+      [
+       "Employee and other expenses",
+       0.87
+      ],
+      [
+       "Higher fulfilment cost",
+       -0.47
+      ]
+     ],
+     "note": "Source: Nykaa Q2FY27 earnings call (bps changes by line). Start is ₹159 cr / ₹2,346 cr; end of 8.74% matches the reported 8.7% (₹263 cr / ₹3,006 cr = 8.75%, rounding)."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Unit of account matters. Nykaa reports GMV (gross order value incl. taxes and cancellations), NSV (GMV net of returns, discounts and taxes) and revenue (which mixes inventory-led sales with marketplace commissions and ad income). Revenue/GMV was about 49% in Q2FY27 (₹3,006 cr / ₹6,151 cr). Beauty NSV/GMV was about 57%, so Beauty margins quoted as % of NSV look lower than they would as % of revenue. Segment EBITDA of Beauty (₹267 cr) exceeds consolidated EBITDA (₹263 cr), which means Fashion, Others and unallocated corporate costs net to a small negative.",
+     "Margin structure: gross margin about 46% (+106 bps), marketing and S&D 15.2% of revenue, employee and other expenses 11.9%, fulfilment up 47 bps. H1FY27 revenue was ₹5,788 crore (+29%) and EBITDA ₹499 crore (8.6%), with PAT ₹181 crore (+215%). FY26 revenue was ₹10,022 crore and EBITDA ₹752 crore (7.5%), so the H1 run rate implies further full-year margin expansion if festive Q3 holds. The gap between EBITDA (₹263 cr) and PAT (₹101 cr) reflects D&A on stores and warehouses, lease interest under Ind AS 116 and tax.",
+     "Capital efficiency: capex about 1% of revenue, fixed-asset turnover 10.8x (9.9x in FY26), ROCE 27.3% in H1FY27, and working capital about 28 days. Operating cash flow was negative in H1 because of festive inventory build. Fashion's long-term target is high single-digit EBITDA margin by FY30. The cumulative customer base reached 65 million (+32%), with 22.1 million annual unique transacting Beauty customers and Beauty AOV up 5%."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "H1 operating cash flow was negative on festive inventory build; EBITDA growth is not yet cash conversion.",
+     "Fashion EBITDA of about ₹1 crore (0.1-0.2% of NSV) is breakeven, not proof of a durable margin.",
+     "Fulfilment cost rose 47 bps; Nykaa Now and store expansion could keep pressing it.",
+     "Superstore's GMV-to-NSV gap is partly GST-driven; management expects to lap it from Q3, which flatters future growth."
+    ]
+   }
+  ],
+  "so_what": [
+   "Nykaa's earnings now grow about 2x faster than revenue; the valuation debate is about how long that lasts.",
+   "Beauty at 10.5% of NSV sets the benchmark the Fashion arm must approach to justify its capital.",
+   "Owned brands (₹4,000 cr GMV run rate) are the real gross-margin lever, so House of Nykaa M&A will continue.",
+   "Watch Q3FY27 festive numbers and H2 cash flow to test whether margin gains convert to cash."
+  ],
+  "case_angle": "Nykaa Beauty earns 10.5% EBITDA on NSV while Fashion just broke even. As a consultant, how would you allocate the next ₹500 crore of capex and marketing across stores, Nykaa Now, House of Nykaa M&A and Fashion customer acquisition, and what payback and contribution margin thresholds would you set?",
+  "glossary": [
+   [
+    "GMV",
+    "Gross merchandise value: total order value placed on the platform, including taxes, before returns and cancellations."
+   ],
+   [
+    "NSV",
+    "Net sales value: GMV net of cancellations, returns, discounts and taxes; Nykaa's base for segment margins."
+   ],
+   [
+    "EBITDA margin",
+    "EBITDA divided by revenue from operations (consolidated) or by NSV (segments)."
+   ],
+   [
+    "Operating leverage",
+    "The ratio of EBITDA growth to revenue growth; above 1 means fixed costs are being absorbed."
+   ],
+   [
+    "Incremental margin",
+    "Change in EBITDA divided by change in revenue over the same period."
+   ],
+   [
+    "House of Brands",
+    "Nykaa's owned-brand portfolio (House of Nykaa), e.g. Dot & Key, Kay Beauty, Nykaa Cosmetics."
+   ],
+   [
+    "eB2B",
+    "Electronic business-to-business distribution; Superstore by Nykaa supplies beauty products to small retailers."
+   ],
+   [
+    "ROCE",
+    "Return on capital employed: EBIT divided by equity plus debt capital used in the business."
+   ]
+  ],
+  "sources": [
+   [
+    "Nykaa Q2FY27 earnings call transcript",
+    "https://www.nykaa.com/media/wysiwyg/uiTools/2026-11/Transcript-Nykaa-Q2FY27-Earnings-Call.pdf"
+   ],
+   [
+    "Upstox: Nykaa Q2 FY27 results, net profit triples to ₹101 crore",
+    "https://upstox.com/news/market-news/earnings/nykaa-q2-fy-27-results-net-profit-jumps-three-fold-to-101-crore-yo-y-gmv-grew-30/article-202981/"
+   ],
+   [
+    "Multibagg: Nykaa Beauty EBITDA rises 51% in Q2FY27",
+    "https://www.multibagg.ai/market-pulse/articles/nykaa-beauty-ebitda-retail-growth-ppt-cmw36nbvq00bl2gtavtmx8qoh"
+   ],
+   [
+    "Business Standard: Nykaa Q2FY26 net profit triples to ₹34 crore",
+    "https://www.business-standard.com/companies/quarterly-results/nykaa-q2fy26-net-profit-triples-to-rs-34-crore-on-strong-sales-125110701801_1.html"
+   ]
+  ]
+ },
+ {
+  "id": "bajaj-finance-q2-fy27-overlay-masks-credit-cost-fall",
+  "added": "2026-12-05",
+  "title": "Bajaj Finance Q2 FY27: AUM up 26% to Rs 5.85 lakh crore, PAT up 29% to Rs 6,367 crore as core credit cost falls and overlays build",
+  "publisher": "Bajaj Finance Ltd",
+  "published": "Oct 2026",
+  "sector": "Lending",
+  "kicker": "Bajaj Finance is growing AUM in the mid-20s with flat cost ratios and falling core loan losses, and it is parking the credit-cost savings in management overlays rather than in reported ROE.",
+  "read_mins": 10,
+  "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e7c0f169-e396-4a7d-a57d-b1f7c47f6290.pdf",
+  "numbers": [
+   [
+    "Rs 5,84,624 cr",
+    "Consolidated AUM (+26% YoY)"
+   ],
+   [
+    "Rs 13,335 cr",
+    "Net interest income (+24% YoY)"
+   ],
+   [
+    "Rs 6,367 cr",
+    "PAT (+29% YoY)"
+   ],
+   [
+    "1.06% / 0.42%",
+    "GNPA / NNPA (-18 bps YoY each)"
+   ]
+  ],
+  "summary": [
+   "Consolidated AUM rose 26% YoY to Rs 5,84,624 crore, with Rs 37,680 crore added in the quarter. Net interest income rose 24% to Rs 13,335 crore and net total income 23% to Rs 15,974 crore.",
+   "Opex-to-NTI held at 33.0% (33.1% a year ago). PPOP rose 23% to Rs 10,699 crore.",
+   "Loan losses and provisions were Rs 2,166 crore, including a Rs 337 crore management and macro overlay. Ex-overlay, loan losses fell 12% YoY and the annualised loan-loss ratio was about 1.32% versus a reported 1.56% (1.88% a year ago).",
+   "PAT rose 29% to Rs 6,367 crore; ROA 4.6%, ROE 20.6%. Customer franchise reached 128.85 million after 4.42 million additions; FY27 AUM growth guidance is 26-27%."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Bajaj Finance reported Q2 FY27 (quarter ended 30 September 2026) consolidated results in October 2026. AUM grew 26% YoY to Rs 5,84,624 crore. Standalone AUM was Rs 4,26,879 crore, housing subsidiary Bajaj Housing Finance (BHFL) Rs 1,58,205 crore (+25%) and broking arm Bajaj Financial Securities Rs 12,058 crore (+59%).",
+     "Earnings grew faster than the balance sheet. NII rose 24%, opex grew in line with income, and PAT rose 29% to Rs 6,367 crore. The gap came from credit cost. Core loan losses fell, but management booked a Rs 337 crore overlay on top of a Rs 296 crore overlay in Q1 FY27.",
+     "The mix is shifting. Gold loans roughly doubled to Rs 24,195 crore (about 4.1% of the book), MSME grew only 3% after last year's stress, and the captive two- and three-wheeler book shrank 66% to Rs 2,387 crore. Management kept FY27 AUM growth guidance at 26-27% and guided 60-62 million new loans for the year."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "The income line grew at 23-24% and opex at about 23%, so operating leverage was neutral. All the extra earnings growth came from the provisioning line."
+    ],
+    "table": {
+     "head": [
+      "Metric (consolidated)",
+      "Q2 FY26",
+      "Q1 FY27",
+      "Q2 FY27",
+      "YoY"
+     ],
+     "rows": [
+      [
+       "AUM (Rs crore)",
+       "4,62,261",
+       "5,46,944",
+       "5,84,624",
+       "+26%"
+      ],
+      [
+       "Net interest income (Rs crore)",
+       "10,785",
+       "12,571",
+       "13,335",
+       "+24%"
+      ],
+      [
+       "Net total income (Rs crore)",
+       "12,982*",
+       "15,224",
+       "15,974",
+       "+23%"
+      ],
+      [
+       "Opex to NTI",
+       "33.1%",
+       "33.4%",
+       "33.0%",
+       "-10 bps"
+      ],
+      [
+       "Loan losses and provisions (Rs crore)",
+       "2,080*",
+       "1,993",
+       "2,166",
+       "+4%"
+      ],
+      [
+       "GNPA / NNPA",
+       "1.24% / 0.60%",
+       "0.96% / 0.39%",
+       "1.06% / 0.42%",
+       "-18 / -18 bps"
+      ],
+      [
+       "PAT (Rs crore)",
+       "4,948",
+       "6,081",
+       "6,367",
+       "+29%"
+      ],
+      [
+       "Customer franchise (mn)",
+       "110.64",
+       "124.43",
+       "128.85",
+       "+16%"
+      ]
+     ],
+     "note": "Source: Bajaj Finance Q2 FY27 and Q1 FY27 results as reported by Finology Ticker, Kotak Neo, Business Today and Free Press Journal. *Q2 FY26 NTI and loan losses as restated in the Q2 FY27 release; originally reported as Rs 13,170 crore and Rs 2,269 crore."
+    }
+   },
+   {
+    "h": "AUM compounding: Rs 1.2 lakh crore added in a year",
+    "p": [
+     "AUM has added Rs 22,000-38,000 crore every quarter. The last two quarters were the largest additions in the series."
+    ],
+    "line": {
+     "title": "Consolidated AUM, quarter-end",
+     "unit": "Rs '000 crore",
+     "points": [
+      [
+       "Q2 FY26",
+       462.3
+      ],
+      [
+       "Q3 FY26",
+       484.5
+      ],
+      [
+       "Q4 FY26",
+       510.0
+      ],
+      [
+       "Q1 FY27",
+       546.9
+      ],
+      [
+       "Q2 FY27",
+       584.6
+      ]
+     ],
+     "note": "Source: Bajaj Finance quarterly results via Business Today, InvestyWise and Kotak Neo."
+    }
+   },
+   {
+    "h": "NII by quarter",
+    "bars": {
+     "title": "Consolidated net interest income",
+     "unit": "Rs crore",
+     "items": [
+      [
+       "Q2 FY26",
+       10785
+      ],
+      [
+       "Q3 FY26",
+       11317
+      ],
+      [
+       "Q4 FY26",
+       11781
+      ],
+      [
+       "Q1 FY27",
+       12571
+      ],
+      [
+       "Q2 FY27",
+       13335
+      ]
+     ],
+     "note": "Source: Bajaj Finance quarterly results via Business Today, InvestyWise and Kotak Neo."
+    }
+   },
+   {
+    "h": "Where the book sits",
+    "share": {
+     "title": "Lending AUM mix, 30 Sep 2026",
+     "unit": "%",
+     "items": [
+      [
+       "Mortgages",
+       32
+      ],
+      [
+       "Urban consumer",
+       30
+      ],
+      [
+       "MSME",
+       13
+      ],
+      [
+       "Commercial",
+       13
+      ],
+      [
+       "Rural consumer",
+       12
+      ]
+     ],
+     "note": "Source: Bajaj Finance Q2 FY27 investor presentation as summarised by Multibagg; rounded percentages."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: lending unit economics (ROA tree)",
+    "p": [
+     "Break ROA into NII/assets, plus fees, minus opex, minus credit cost, minus tax. Bajaj Finance runs one of India's richest NII yields among large lenders, but it spends about a third of net total income on opex because of its origination-heavy, many-product model. Credit cost is the swing factor that decides whether ROA lands at 4.3% or 4.7%.",
+     "Q2 FY27 shows a book that is moving down the risk curve in places (mortgages, gold, loan against securities) and up it in others (rural, microfinance, commercial vehicles from a low base). The overlay strategy keeps reported credit cost near 1.5-1.6% while core losses run near 1.3%. That is a cushion against the newer, less seasoned segments."
+    ],
+    "list": [
+     "Yield lever: NIM moderated about 10-12 bps QoQ per commentary, so growth now comes from volume, not spread.",
+     "Funding lever: consolidated cost of funds fell 9 bps QoQ to 7.31%; deposits were Rs 69,754 crore, 14% of borrowings.",
+     "Cost lever: opex-to-NTI at 33.0%; guidance is a 25-40 bps improvement for FY27, a slow operating-leverage story.",
+     "Risk lever: annualised loan losses 1.56% of average AUF reported, about 1.32% ex-overlay, against 1.88% a year ago.",
+     "Capital lever: CRAR 20.33% (Tier 1 19.43%), down about 90 bps YoY; a Rs 11,700 crore QIP plus Rs 5,800 crore promoter warrants rebuild headroom.",
+     "Output: ROA 4.6%, ROE 20.6%, inside the long-term 4.3-4.7% and 19-21% bands."
+    ]
+   },
+   {
+    "h": "How PAT moved from Rs 4,948 crore to Rs 6,367 crore",
+    "p": [
+     "Income growth did most of the work. Opex absorbed a third of it, and the overlay kept the provisioning line roughly flat YoY."
+    ],
+    "bridge": {
+     "title": "Consolidated PAT bridge, Q2 FY26 to Q2 FY27",
+     "unit": "Rs crore",
+     "start": 4948,
+     "start_label": "Q2 FY26 PAT",
+     "end_label": "Q2 FY27 PAT",
+     "items": [
+      [
+       "Net total income growth",
+       2992
+      ],
+      [
+       "Higher operating expenses",
+       -978
+      ],
+      [
+       "Higher loan losses (incl. Rs 337 cr overlay)",
+       -86
+      ],
+      [
+       "Tax, associates and other (residual)",
+       -509
+      ]
+     ],
+     "note": "Source: Q2 FY27 release via Finology Ticker (restated Q2 FY26 NTI Rs 12,982 crore, PPOP Rs 8,685 crore, loan losses Rs 2,080 crore). Q2 FY26 opex derived as NTI minus PPOP; tax and other is the residual."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "Spread: NII of Rs 13,335 crore on average AUM of about Rs 5.66 lakh crore implies an annualised NII/AUM of about 9.4% (illustrative; AUM is not the same as interest-earning assets). Management indicated NIM compressed about 10-12 bps QoQ as the mix tilted to mortgages and gold, partly offset by a 9 bps fall in cost of funds to 7.31%. Non-interest income grew about 20% to Rs 2,639 crore, slower than NII, so fee intensity is drifting down.",
+     "Operating leverage: opex of Rs 5,275 crore grew about 23% YoY, in line with NTI, giving a cost-to-income ratio of 33.0% and an opex-to-NII ratio of about 39.6% (5,275 / 13,335). PPOP of Rs 10,699 crore equals about 7.6% of average AUM annualised (illustrative). There is little jaw yet; the guided 25-40 bps opex-to-NTI gain is modest.",
+     "Credit: stage 2 plus stage 3 assets rose Rs 1,601 crore QoQ to 2.02% of loans (1.87% in Q1 FY27), and Rs 1,047 crore of that came from gold loans after short-tenor schemes were discontinued. GNPA rose 10 bps QoQ to 1.06% but fell 18 bps YoY; PCR on stage 3 is about 60%. Cumulative overlays stood at about Rs 512 crore per one summary, on top of an estimated Rs 350-500 crore LGD-flooring buffer inside stage-based provisions. Ex-overlay PAT growth would have been roughly 34%."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "The overlay is discretionary. It flatters future quarters if released and makes YoY credit-cost comparisons hard; reported 1.56% and core 1.32% tell different stories.",
+     "Restatements muddy the base: Q2 FY26 NTI and loan losses in the Q2 FY27 release (Rs 12,982 crore and Rs 2,080 crore) differ from the figures first reported (Rs 13,170 crore and Rs 2,269 crore).",
+     "Fast growth in rural (+63%), microfinance (+54%) and CV/tractor (+89%) books is unseasoned; their losses show up with a 12-18 month lag.",
+     "Gold loans doubled and already drove two-thirds of the QoQ rise in stage 2+3. A falling gold price would test LTV discipline in a new business."
+    ]
+   }
+  ],
+  "so_what": [
+   "Bajaj Finance is still a 25%-plus AUM compounder at a 20% ROE, with no visible cost-to-income improvement.",
+   "Earnings quality is high this quarter: provisions are being over-built, not under-built.",
+   "The mix shift toward mortgages and gold lowers risk and NIM together; watch yield more than GNPA.",
+   "The QIP and warrants reset capital for a balance-sheet target of Rs 11 lakh crore by FY30."
+  ],
+  "case_angle": "A large NBFC grows AUM 26% while NIM compresses and core credit cost falls. Should it release overlays to lift ROE, cut opex, or reprice the book? Build an ROA tree and test each lever.",
+  "glossary": [
+   [
+    "AUM",
+    "Assets under management: total loans managed, including those on the books of subsidiaries."
+   ],
+   [
+    "NII",
+    "Net interest income: interest earned on loans minus interest paid on borrowings."
+   ],
+   [
+    "NTI",
+    "Net total income: NII plus fees, commissions and other operating income."
+   ],
+   [
+    "Opex-to-NTI",
+    "Operating expenses divided by net total income; the cost-to-income ratio for a lender."
+   ],
+   [
+    "Management overlay",
+    "An extra provision booked on judgment, above what the expected credit loss model requires."
+   ],
+   [
+    "Stage 2 / Stage 3",
+    "Ind AS 109 buckets: stage 2 loans show a significant rise in credit risk; stage 3 loans are credit-impaired (90+ days past due)."
+   ],
+   [
+    "GNPA / NNPA",
+    "Gross and net non-performing assets as a share of loans; net is after specific provisions."
+   ],
+   [
+    "LGD",
+    "Loss given default: the share of an exposure lost if the borrower defaults."
+   ]
+  ],
+  "sources": [
+   [
+    "Bajaj Finance Q2 FY27 results analysis - Finology Ticker",
+    "https://ticker.finology.in/discover/market-update/bajaj-finance-q2-fy27-results-analysis"
+   ],
+   [
+    "Bajaj Finance Q2 FY27 results - Kotak Neo",
+    "https://www.kotakneo.com/news/stocks/bajaj-finance-share-price-and-q2-fy-27-results/"
+   ],
+   [
+    "Bajaj Finance Q2 FY27: provisioning and gold-loan pivot - Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/bajaj-q2-83a80772-c528-4d6b-b9f6-f084e10d8189"
+   ],
+   [
+    "Bajaj Finance Q2 FY26 results - Business Today",
+    "https://www.businesstoday.in/markets/stocks/story/bajaj-finance-q2-results-pat-rises-23-to-rs-4948-crore-new-loans-up-26-501528-2025-11-10"
+   ]
+  ]
+ },
+ {
+  "id": "redseer-india-online-retail-2026-h1-festive",
+  "added": "2026-12-05",
+  "title": "Redseer India Online Retail 2026: H1 GMV up 25% to $38 billion, CY26 heads past $90 billion, and quick commerce jumps from 4% to 22% of the market",
+  "publisher": "Redseer Strategy Consultants",
+  "published": "Sep 2026",
+  "sector": "Retail",
+  "kicker": "Indian e-retail is re-accelerating to its fastest year in five, but the growth now comes from quick commerce, grocery, Gen Z and Tier 2+ rather than from mobiles in metros.",
+  "read_mins": 10,
+  "url": "https://redseer.com/reports/india-online-retail-2026-the-fastest-year-in-five-and-the-new-engines-behind-it/",
+  "numbers": [
+   [
+    "$38 bn",
+    "Online retail GMV, H1 2026 (+25% YoY)"
+   ],
+   [
+    "$90 bn+",
+    "CY2026 GMV outlook (+22-24%)"
+   ],
+   [
+    "~$9 bn",
+    "Quick commerce GMV, H1 2026"
+   ],
+   [
+    "35%",
+    "Quick + value commerce share of online retail, H1 2026"
+   ]
+  ],
+  "summary": [
+   "H1 2026 online retail GMV grew about 25% YoY to about $38 billion (₹3.55 lakh crore), the strongest first half in four years; Redseer projects CY2026 at $90 billion+ (₹8.41 lakh crore), growing 22-24%.",
+   "Quick commerce grew from about $1 billion in H1 2023 to about $9 billion in H1 2026, and from 4% to 22% of online retail; with value commerce, the two formats hold 35% share and over two-thirds of incremental H1 GMV.",
+   "Category mix is rotating: grocery is projected to grow 50-53% in CY26 and overtake mobiles (2-3% growth) as the second-largest category, with share moving from about 16% to about 19%.",
+   "Festive 2026 GMV is projected at $15-16 billion (+25%, versus 16% last year), with quick commerce growing 110-120% and lifting its festive share from 11% to 18%."
+  ],
+  "sections": [
+   {
+    "h": "What the report says",
+    "p": [
+     "Redseer's September 2026 report reviews H1 2026, projects the festive season and sets a CY2026 outlook for Indian online retail. The headline is re-acceleration. H1 GMV reached about $38 billion, up about 25% YoY. Redseer calls it the strongest first half in four years, at roughly twice the pace of the previous two first halves. H2 is expected to grow 21-25%, taking the year past $90 billion at 22-24% growth, the fastest in five years.",
+     "The growth engines have changed. Quick commerce (QC) and value commerce together rose from 13% of online retail in H1 2023 to 35% in H1 2026. They delivered more than two-thirds of the GMV added in H1 2026. QC alone moved from about $1 billion to about $9 billion in H1 GMV, and from 8 million to over 60 million monthly transacting users (MTUs).",
+     "The demand side has shifted too. Gen Z (ages 14-29) went from about 20% of online shoppers in 2022 to 38-40% in H1 2026, and from about 10% to about 35% of GMV. Tier 2+ cities now outgrow metros in fashion and beauty and personal care (BPC). Grocery, BPC and home and furniture make up about 40% of CY26 GMV but about three-fifths of incremental GMV, while mobiles are flat."
+    ]
+   },
+   {
+    "h": "The numbers that matter",
+    "p": [
+     "Read the table as a mix-shift story. Total growth looks healthy, but the incremental dollar is concentrated in low-AOV, high-frequency baskets, mostly delivered through dark stores."
+    ],
+    "table": {
+     "head": [
+      "Metric",
+      "Earlier",
+      "Latest",
+      "Change"
+     ],
+     "rows": [
+      [
+       "Online retail GMV (H1)",
+       "~$30.4 bn H1'25 (implied)",
+       "~$38 bn H1'26",
+       "+~25% YoY"
+      ],
+      [
+       "Quick commerce GMV (H1)",
+       "~$1 bn H1'23",
+       "~$9 bn H1'26",
+       "~9x; ~108% CAGR (derived)"
+      ],
+      [
+       "QC monthly transacting users",
+       "8 mn H1'23",
+       "60 mn+ H1'26",
+       "~7.5x"
+      ],
+      [
+       "QC + value commerce share of online retail",
+       "13% H1'23",
+       "35% H1'26",
+       "+22 pp"
+      ],
+      [
+       "Gen Z share of online GMV",
+       "~10% (2022)",
+       "~35% (H1'26)",
+       "+~25 pp"
+      ],
+      [
+       "Grocery share of online GMV",
+       "~16% (2025)",
+       "~19% (2026E)",
+       "+~3 pp; growth 50-53%"
+      ],
+      [
+       "Festive GMV",
+       "+16% growth (2025)",
+       "$15-16 bn, +~25% (2026E)",
+       "+~9 pp growth"
+      ],
+      [
+       "Festive online shoppers",
+       "160 mn (2025)",
+       "180-185 mn (2026E)",
+       "+13-16%"
+      ]
+     ],
+     "note": "Source: Redseer, India Online Retail 2026 report (Sep 2026) and Redseer article on quick, value and Gen Z commerce (Oct 2026). H1'25 base is our calculation ($38 bn ÷ 1.25); QC CAGR is our calculation."
+    }
+   },
+   {
+    "h": "Three years of format and cohort shift",
+    "p": [
+     "Redseer gives only start and end points, so this is a before-and-after view rather than a time series. Every pair moves by more than 15 percentage points in three to four years."
+    ],
+    "bars": {
+     "title": "Share of online retail, start vs H1 2026",
+     "unit": "%",
+     "items": [
+      [
+       "QC share, H1'23",
+       4
+      ],
+      [
+       "QC share, H1'26",
+       22
+      ],
+      [
+       "QC + value share, H1'23",
+       13
+      ],
+      [
+       "QC + value share, H1'26",
+       35
+      ],
+      [
+       "Gen Z GMV share, 2022",
+       10
+      ],
+      [
+       "Gen Z GMV share, H1'26",
+       35
+      ]
+     ],
+     "note": "Source: Redseer, Oct 2026 article accompanying the India Online Retail 2026 report. Gen Z values are Redseer's approximate ('about') figures."
+    }
+   },
+   {
+    "h": "Tier 2+ has overtaken metros",
+    "bars": {
+     "title": "YoY GMV growth by city tier, H1 2024 vs H1 2026",
+     "unit": "%",
+     "items": [
+      [
+       "Fashion, metros, H1'24",
+       12
+      ],
+      [
+       "Fashion, Tier 2+, H1'24",
+       5
+      ],
+      [
+       "Fashion, metros, H1'26",
+       16
+      ],
+      [
+       "Fashion, Tier 2+, H1'26",
+       19
+      ],
+      [
+       "BPC, metros, H1'24",
+       30
+      ],
+      [
+       "BPC, Tier 2+, H1'24",
+       26
+      ],
+      [
+       "BPC, metros, H1'26",
+       22
+      ],
+      [
+       "BPC, Tier 2+, H1'26",
+       30
+      ]
+     ],
+     "note": "Source: Redseer, Oct 2026 article on the India Online Retail 2026 findings."
+    }
+   },
+   {
+    "h": "Festive 2026: who holds the GMV",
+    "p": [
+     "Quick commerce takes seven points of festive share in one year. All of it comes from horizontal e-commerce, as value commerce holds at 10%."
+    ],
+    "share": {
+     "title": "Projected festive 2026 GMV by business model",
+     "unit": "%",
+     "items": [
+      [
+       "Rest of e-commerce (horizontals, verticals)",
+       72
+      ],
+      [
+       "Quick commerce",
+       18
+      ],
+      [
+       "Value commerce",
+       10
+      ]
+     ],
+     "note": "Source: Redseer festive 2026 projection. 2025 split was 79% / 11% / 10%."
+    }
+   },
+   {
+    "h": "Category growth outlook for CY2026",
+    "bars": {
+     "title": "Projected CY2026 online GMV growth by category (range midpoints)",
+     "unit": "% YoY",
+     "items": [
+      [
+       "Grocery",
+       51.5
+      ],
+      [
+       "Beauty and personal care",
+       37.5
+      ],
+      [
+       "Home and furniture",
+       32.5
+      ],
+      [
+       "Electronics (H1 actual)",
+       22
+      ],
+      [
+       "Mobiles",
+       2.5
+      ]
+     ],
+     "note": "Source: Redseer via IBEF and YourStory coverage (Oct 2026). Midpoints of Redseer ranges: grocery 50-53%, BPC 36-39%, home and furniture 31-34%, mobiles 2-3%. Electronics is the H1 2026 actual; H2 is guided to 12-15%."
+    }
+   },
+   {
+    "h": "Reading it like a consultant: growth decomposition and the S-curve",
+    "p": [
+     "Decompose GMV growth into users × frequency × AOV, and then by format. QC MTUs rose about 7.5x while QC GMV rose about 9x, so GMV per MTU rose from about $125 to about $150 per half-year (our calculation). Most QC growth is therefore user acquisition, not wallet deepening. That matters because user adoption flattens first in metros, where Redseer already sees the format near saturation.",
+     "The category view is an S-curve argument. Mobiles are a mature, replacement-cycle category at near-zero growth. Grocery is early on its curve: Redseer puts e-commerce at about 3% of a $658 billion grocery market in 2025, heading to about 7% of $992 billion by 2030. Even with QC's high growth, the TAM headroom sits in grocery penetration, not in more smartphones."
+    ],
+    "list": [
+     "Users: QC MTUs 8 mn to 60 mn+; festive shoppers 160 mn to 180-185 mn.",
+     "Frequency: grocery and BPC are replenishment categories that lift order frequency per user.",
+     "AOV: mix shift to grocery lowers blended AOV; QC benchmarks need ₹500+ AOV for dark-store profitability (Redseer, May 2026).",
+     "Format share: QC + value 13% to 35% of online retail in three years.",
+     "Cohort: Gen Z spend per shopper rose from about half to about 90% of the average shopper.",
+     "Geography: Tier 2+ fashion growth flipped from 7 pp behind metros to 3 pp ahead."
+    ]
+   },
+   {
+    "h": "What an order costs to move",
+    "p": [
+     "Redseer's per-order logistics stack shows last mile as the largest single block, at about 42% of cost. Value commerce wins on this line because it batches deliveries instead of promising minutes."
+    ],
+    "bridge": {
+     "title": "Logistics cost per order, by leg",
+     "unit": "₹ per order",
+     "start": 20,
+     "start_label": "First mile",
+     "end_label": "Total cost per order",
+     "items": [
+      [
+       "Middle mile",
+       11
+      ],
+      [
+       "Last mile",
+       22
+      ]
+     ],
+     "note": "Source: Redseer, 'Two Engines, One Basket' (Oct 2026). Legs sum to ₹53, in line with the ₹50-55 per-order delivery cost Redseer cites for a value-commerce player, roughly half of quick commerce."
+    }
+   },
+   {
+    "h": "Technical deep dive",
+    "p": [
+     "The rupee and dollar figures imply a conversion near ₹93.4 per USD (₹3.55 lakh crore for $38 billion; ₹8.41 lakh crore for $90 billion). Redseer's May 2026 FY26 piece used ₹85 per USD, so dollar growth rates across editions are depressed by about 9% of rupee depreciation. CY26 at $90 billion+ also means H2 must deliver at least about $52 billion, which is about 58% of the year. That is consistent with festive seasonality: the $15-16 billion festive window alone is about 17% of annual GMV in roughly 30-35 days.",
+     "QC's ~108% three-year CAGR (H1'23 to H1'26) means it doubled each year, as Redseer states. QC at $9 billion is about 24% of H1 GMV by straight division, versus Redseer's stated 22% share. The gap likely reflects definitional scope (for example, QC sales of non-retail items or a different base), so treat the share as approximate. The unit-economics constraint is dark-store throughput: Redseer's earlier benchmark is 1,200-1,400 orders per store per day at ₹500+ AOV for mature metro profitability. Rapid store additions in Tier 2 cities dilute utilisation and push contribution margin down before it recovers.",
+     "For brands, the operating-leverage point is channel concentration. In BPC, Redseer finds masstige and premium are 59% of QC spend against 37% across the market, and digitally native brands hold 37% of QC BPC GMV against 17% of total BPC. QC is a premiumisation channel with high trade spend and retail-media intensity. Brand-side contribution margin depends on take rate plus ad spend as a share of GMV, not just on gross margin."
+    ]
+   },
+   {
+    "h": "What to be sceptical about",
+    "list": [
+     "Most of the numbers are approximate ('about', ranges), and the full chart data sits behind a download; the H1'25 base and QC CAGR in this note are derived.",
+     "Festive and CY26 figures are projections made in September 2026, before the season closed; Redseer has an incentive to frame each year as a breakout.",
+     "Dollar-denominated growth mixes in exchange rates: ₹85 in the FY26 piece versus about ₹93 here, so editions are not directly comparable.",
+     "QC share (22%) and QC GMV ($9 bn on $38 bn) do not reconcile exactly, and the grocery share of online retail (~16-19%) sits uneasily with e-commerce at ~3% of a $658 billion grocery market."
+    ]
+   }
+  ],
+  "so_what": [
+   "For FMCG and food brands, grocery and BPC are where incremental online GMV is; build QC-specific pack sizes and assortment rather than porting marketplace SKUs.",
+   "Electronics and mobile brands should plan for low-growth online volumes and lean on financing, exchange and premium mix rather than reach.",
+   "Tier 2+ is now the growth geography in fashion and BPC; value-commerce platforms with ₹50-55 per-order logistics are the cheaper route in.",
+   "Gen Z is about a third of GMV at near-average spend; brand building has to happen on their discovery surfaces (video, social, QC search)."
+  ],
+  "case_angle": "Likely case: 'Should a mid-size BPC brand shift 30% of its online budget to quick commerce?' Structure it as channel contribution margin: GMV × (gross margin − platform take rate − ad spend as % of GMV − returns). Use Redseer's mix facts (QC BPC 59% masstige/premium, DNBs 37% of QC BPC GMV, QC 18% of online BPC) to argue fit, then test the downside: dark-store saturation in metros and rising trade spend. A sizing variant: estimate CY2030 online grocery GMV as $992 bn × ~7% ≈ $69 bn and split by QC versus value commerce.",
+  "glossary": [
+   [
+    "GMV (gross merchandise value)",
+    "Value of goods ordered on a platform before returns, cancellations and discounts."
+   ],
+   [
+    "Quick commerce (QC)",
+    "Delivery of daily-need goods within about 30 minutes from dark stores close to customers."
+   ],
+   [
+    "Value commerce",
+    "Low-price e-commerce aimed at Bharat and Tier 2+ shoppers, with unbranded or regional assortment and batched delivery."
+   ],
+   [
+    "MTU (monthly transacting user)",
+    "A unique user who places at least one order in a month."
+   ],
+   [
+    "Dark store",
+    "A closed micro-warehouse used only for online order fulfilment, not walk-in shopping."
+   ],
+   [
+    "First, middle and last mile",
+    "Logistics legs: pickup from seller, line-haul between hubs, and final delivery to the customer."
+   ],
+   [
+    "DNB (digitally native brand)",
+    "A brand that started and scaled mainly through online channels."
+   ],
+   [
+    "Masstige",
+    "Mass-prestige: products priced above mass brands but below luxury."
+   ]
+  ],
+  "sources": [
+   [
+    "Redseer: India Online Retail 2026 — H1 Review, Festive and CY2026 Outlook (Sep 2026)",
+    "https://redseer.com/reports/india-online-retail-2026-the-fastest-year-in-five-and-the-new-engines-behind-it/"
+   ],
+   [
+    "Redseer: Quick commerce, value commerce and Gen Z now drive India's online retail growth (Oct 2026)",
+    "https://redseer.com/articles/quick-commerce-value-commerce-and-genz-now-drive-indias-online-retail-growth/"
+   ],
+   [
+    "Redseer: Two Engines, One Basket (Oct 2026)",
+    "https://redseer.com/articles/two-engines-one-basket-how-quick-and-value-commerce-are-rewriting-indias-retail-story/"
+   ],
+   [
+    "IBEF: India's online retail to cross US$ 90 billion in 2026 (Redseer)",
+    "https://www.ibef.org/news/india-s-online-retail-to-cross-us-90-billion-in-2026-redseer"
+   ]
+  ]
  }
 ]
