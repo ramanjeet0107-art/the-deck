@@ -1813,10 +1813,12 @@ function confetti(){ if(matchMedia("(prefers-reduced-motion: reduce)").matches) 
 /* ---------- icons ---------- */
 const ic = {
   shorts:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M9 9l3-3 3 3M9 15l3 3 3-3"/></svg>',
+  learn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5 12 3l9 3.5-9 3.5z"/><path d="M7 8.5V14c0 1.4 2.2 3 5 3s5-1.6 5-3V8.5"/><path d="M21 6.5V12"/></svg>',
   explore:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
   fire:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 3.5 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"/></svg>',
   heart:on=>`<svg viewBox="0 0 24 24" fill="${on?"currentColor":"none"}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 3c0 5.4-7.5 10-7.5 10z"/></svg>`,
   star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>',
+  play:'<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',
   arrow:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
   up:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 15l6-6 6 6"/></svg>',
   copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>'
@@ -1825,8 +1827,8 @@ const ic = {
 /* ---------- views ---------- */
 const main=$("main");
 main.insertAdjacentHTML("afterbegin",`<section class="view" id="v-shorts"></section>`);
-$("#v-reports").insertAdjacentHTML("afterend",`<section class="view" id="v-explore"></section><section class="view" id="v-case"></section>`);
-const NAVT=[["today","Today",I.today],["shorts","Shorts",ic.shorts],["reports","Reports",I.reports],["decode","Decode",I.decode],["explore","Explore",ic.explore]];
+$("#v-reports").insertAdjacentHTML("afterend",`<section class="view" id="v-explore"></section><section class="view" id="v-case"></section><section class="view" id="v-learn"></section>`);
+const NAVT=[["today","Today",I.today],["shorts","Shorts",ic.shorts],["reports","Reports",I.reports],["learn","Learn",ic.learn],["explore","Explore",ic.explore]];
 $("#nav").innerHTML=NAVT.map(([k,l,s])=>`<button data-tab="${k}">${s}${l}</button>`).join("");
 
 const IMGB="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/";
@@ -1878,7 +1880,7 @@ function renderExplore(){
 }
 /* in-app reader for new daily deep stories */
 function openArt(id){ const it=ITEMS.find(x=>x.id===id); if(!it||!it.article) return; const a=it.article;
-  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></div>
+  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><span class="bar-r"><button class="lis" data-listen aria-label="Listen">${ic.play} Listen</button><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></span></div>
    <div class="dk-w"><div class="dk-img">${pic(it,0)}</div>${it.image&&it.credit?`<p class="cred2">Photo: ${esc(it.credit)}</p>`:""}<h1>${esc(it.title)}</h1>${a.dek?`<p class="dk-dek">${esc(a.dek)}</p>`:""}
    <div class="why" style="margin:18px 0"><b>In 30 seconds</b>${esc(it.body)}</div>
    ${(a.sections||[]).map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
@@ -1886,7 +1888,7 @@ function openArt(id){ const it=ITEMS.find(x=>x.id===id); if(!it||!it.article) re
    ${(a.sources||[]).length?`<h2>Sources</h2><ul class="dk-src">${a.sources.map(([t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>`:""}</div>`;
   $("#dk").classList.add("on"); $("#dk").scrollTop=0;
   if(!E.read[today()]){ E.read[today()]=id; addXP(10,"story read"); } }
-const closeArt=()=>$("#dk").classList.remove("on");
+const closeArt=()=>{ stopListen(); $("#dk").classList.remove("on"); };
 /* ---------- SATURDAY CASE CHALLENGE ---------- */
 const CASE={title:"Should a CNG distributor open EV chargers at its pumps?",
  brief:"You advise a city gas company in Mumbai. It sells CNG to cabs and autos from 300+ fuel stations. EV cabs are growing. The CEO asks: should we install fast EV chargers at our stations?",
@@ -1925,7 +1927,7 @@ function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return;
   const mins=Math.max(2,Math.round(words/200));
   const rel=ITEMS.filter(x=>x.tag===it.tag&&x.id!==id).slice(0,3);
   const src=it.url||"";
-  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button><i class="dk-prog" id="dkProg"></i></div>
+  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>${esc(it.tag)}</span><span class="bar-r"><button class="lis" data-listen aria-label="Listen">${ic.play} Listen</button><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></span><i class="dk-prog" id="dkProg"></i></div>
    <article class="dk-w an">
     ${it.image?`<div class="dk-img">${pic(it,0)}</div>${it.credit?`<p class="cred2">Photo: ${esc(it.credit)}</p>`:""}`:""}
     <p class="kick">${esc(it.tag)} · ${esc(fmtD(it.date))} · ${mins} min read</p>
@@ -1987,7 +1989,7 @@ function tableHTML(t){ const pure=v=>/^[\s₹$€£+\-−~≈]*\d[\d.,]*\s*(%|x|
 function barsHTML(b){ const mx=Math.max(...b.items.map(x=>Math.abs(+x[1])||0))||1;
   return `<figure class="bars2"><figcaption>${esc(b.title||"")}${b.unit?` <span>(${esc(b.unit)})</span>`:""}</figcaption>${b.items.map(([l,v])=>`<div class="br"><span class="bl">${esc(l)}</span><span class="bt"><i style="width:${Math.max(2,Math.abs(+v)/mx*100)}%"></i></span><span class="bv">${esc(v)}</span></div>`).join("")}${b.note?`<p class="tn">${esc(b.note)}</p>`:""}</figure>`; }
 function openReport(id){ const r=REPORTS2.find(x=>x.id===id); if(!r) return;
-  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>Technical breakdown</span><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></div>
+  $("#dk").innerHTML=`<div class="dk-bar"><button class="icon-btn" data-dkclose aria-label="Close">${I.close}</button><span>Technical breakdown</span><span class="bar-r"><button class="lis" data-listen aria-label="Listen">${ic.play} Listen</button><button class="icon-btn" data-ssave="${esc(id)}" aria-label="Save">${bm(isSaved(id))}</button></span></div>
    <div class="dk-w rep"><p class="kick">${esc(r.publisher)} · ${esc(r.published||"")} · ${esc(r.sector||"")}</p><h1>${esc(r.title)}</h1><p class="dk-dek">${esc(r.kicker||"")}</p>
    ${(r.numbers||[]).length?`<div class="nums big">${r.numbers.map(([v,l])=>`<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>`:""}
    ${(r.summary||[]).length?`<div class="box"><b>The short version</b><ul>${r.summary.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`:""}
@@ -2006,7 +2008,7 @@ async function loadLive(){ if(location.protocol==="file:") return;
   try{ const r=await fetch("data/shorts.json",{cache:"no-store"}); if(r.ok){ const d=await r.json(); if(Array.isArray(d)&&d.length){ ITEMS=d.map(x=>({...x,url:x.url||""})); } } }catch(e){}
   try{ const r=await fetch("data/reports.json",{cache:"no-store"}); if(r.ok){ const d=await r.json(); if(Array.isArray(d)) REPORTS2=d; } }catch(e){}
   try{ const r=await fetch("data/case.json",{cache:"no-store"}); if(r.ok){ const c=await r.json(); if(c&&c.title){ Object.assign(CASE,c); if(E.caseId!==c.title){ E.caseId=c.title; E.caseDone=0; E.caseNote=""; saveE(); } } } }catch(e){}
-  renderShorts(); renderExplore(); renderCase(); renderReports(); renderToday(); }
+  renderShorts(); renderExplore(); renderCase(); renderReports(); renderLearn(); renderToday(); }
 
 /* ---------- masthead, sheet, badges ---------- */
 const BADGES = [
@@ -2068,12 +2070,75 @@ renderToday=function(){
    <p class="fine">The Deck by Grow · Consulting news, decoded daily</p>`;
 };
 
+/* ---------- LEARN: frameworks, flashcards, market-sizing drills ---------- */
+const FW=[
+ {id:"profit",n:"Profitability tree",use:"Profits are falling and you need to find out why.",steps:["Profit = Revenue − Cost","Revenue = Volume × Price; split volume by segment, channel, region","Cost = Fixed + Variable; split variable cost per unit","Compare each branch over time and against competitors","Go deep only on the branch that moved"],ex:"A café's profit fell 20%. Revenue is flat, so look at cost: milk prices rose 30%. Variable cost per cup explains most of the drop.",trap:"Listing every branch without saying which one moved. Quantify, then dig.",tag:"Pricing"},
+ {id:"sizing",n:"Market sizing",use:"Estimate how big a market is when no data exists.",steps:["Pick top-down (population → users → spend) or bottom-up (units × price)","Segment early: city type, income, age","State each assumption with a round number","Calculate step by step out loud","Sanity-check against something you know"],ex:"Premium coffee in Mumbai: 2 crore people → 20% office-goers → 25% buy premium coffee → 3 cups a week × ₹250. Illustrative numbers.",trap:"False precision. ₹1,200 crore is fine; ₹1,187.4 crore looks like you didn't round.",tag:"Market entry"},
+ {id:"porter",n:"Porter's five forces",use:"Judge how attractive and profitable an industry is.",steps:["Threat of new entrants","Bargaining power of buyers","Bargaining power of suppliers","Threat of substitutes","Rivalry among existing players"],ex:"Paints: high entry barriers (dealers, capex) kept rivalry low for decades, until a cash-rich group entered.",trap:"Describing forces without concluding whether the industry is attractive.",tag:"Market entry"},
+ {id:"bcg",n:"BCG growth-share matrix",use:"Decide where to invest across a portfolio of businesses.",steps:["X-axis: relative market share","Y-axis: market growth rate","Stars: invest","Cash cows: harvest cash","Question marks: pick winners; Dogs: fix or exit"],ex:"For a food-delivery group, food is a cash cow, quick commerce a star, and a small events business a question mark.",trap:"Treating the four boxes as final answers. Use them to start the conversation.",tag:"Strategy"},
+ {id:"ansoff",n:"Ansoff matrix",use:"Choose a growth path.",steps:["Market penetration: existing product, existing market","Product development: new product, existing market","Market development: existing product, new market","Diversification: new product, new market (riskiest)"],ex:"A carmaker launching an electric SUV for its existing buyers is product development, and must watch cannibalisation.",trap:"Ignoring that risk rises sharply as you move towards diversification.",tag:"Strategy"},
+ {id:"unit",n:"Unit economics",use:"Check whether each order, customer or store makes money.",steps:["Revenue per unit (order value × take rate)","Minus variable costs (delivery, discounts, payment fees)","= Contribution margin per unit","Compare LTV with CAC (aim for at least 3×)","Find the volume where fixed costs are covered"],ex:"A dark store breaks even once orders per day pass the level where rent and staff are covered by contribution.",trap:"Confusing growth with profitability. Volume can't fix a negative contribution margin.",tag:"Operations"},
+ {id:"breakeven",n:"Break-even and payback",use:"Decide if an investment is worth it.",steps:["Break-even volume = Fixed cost ÷ Contribution per unit","Payback = Investment ÷ Annual cash flow","Test the sensitivity: what if volume is 30% lower?","Compare with alternatives and cost of capital"],ex:"A ₹12 lakh charger earning ₹3.9 lakh a year pays back in about 3 years. Illustrative numbers.",trap:"Using one scenario. Always show a downside case.",tag:"Pricing"},
+ {id:"pricing",n:"Pricing: three Cs",use:"Set or change a price.",steps:["Cost-based: the floor","Competitor-based: the market reference","Customer value-based: the ceiling (willingness to pay)","Check price elasticity: how volume reacts","Choose a strategy: penetration, skimming, EDLP"],ex:"A ₹1 CNG hike barely moves volume in the short run because drivers can't switch vehicles quickly: inelastic demand.",trap:"Pricing only on cost and leaving value on the table.",tag:"Pricing"},
+ {id:"mna",n:"M&A synergies",use:"Judge whether a merger creates value.",steps:["Cost synergies: procurement, overheads, network","Revenue synergies: cross-sell, pricing power","Subtract integration costs and the control premium","Phase them: cost synergies come first","Check culture and systems fit"],ex:"Two KFC operators merging save on supply chain quickly; revenue gains take years.",trap:"Counting revenue synergies as certain. Most mergers over-promise them.",tag:"M&A"},
+ {id:"value",n:"Value chain",use:"Find where money is made or lost in an industry.",steps:["Map every step from raw material to customer","Estimate the margin each step captures","Spot bottlenecks and middlemen","Ask who has power and why"],ex:"Amul shifted margin to farmers by owning collection, processing and the brand.",trap:"Drawing the chain without numbers on it.",tag:"Operations"},
+ {id:"entry",n:"Market entry",use:"A company wants to enter a new market or country.",steps:["Is the market attractive? (size, growth, profitability)","Can we win? (capabilities, competitors, customers)","How do we enter? (build, buy, partner, franchise)","What could go wrong, and how fast do we break even?"],ex:"Walmart bought Flipkart because building from scratch against Amazon was too slow.",trap:"Jumping to the entry mode before proving the market is worth it.",tag:"Market entry"},
+ {id:"crisis",n:"Crisis response",use:"A brand faces a sudden reputational or regulatory shock.",steps:["Contain: stop the harm","Communicate: one clear, honest message","Correct: fix the root cause with independent checks","Come back: relaunch with a story"],ex:"Maggi recovered after a 2015 ban by recalling stock, proving safety and relaunching with nostalgia.",trap:"Sounding defensive before showing concern for customers.",tag:"Crisis"}
+];
+const DRILLS=[
+ {q:"How many cups of chai are sold on Mumbai's streets every day?",s:[["Population of Mumbai","about 2 crore people"],["Share who drink street chai on a given day","say 25% → 50 lakh people"],["Cups per drinker","about 2 → 1 crore cups"],["Sanity check","about 1 lakh stalls × 100 cups ≈ 1 crore. Consistent."]],a:"Roughly 1 crore cups a day (illustrative)."},
+ {q:"What is the annual market for two-wheeler helmets in India?",s:[["New two-wheelers sold a year","about 1.8 crore"],["Helmets per new bike","about 1.5 (rider + pillion)"],["Replacement demand","existing fleet ~20 crore × 1 helmet every 4 years ≈ 5 crore"],["Total units and value","~7.7 crore helmets × ₹800 ≈ ₹6,000 crore"]],a:"About ₹6,000 crore a year (illustrative)."},
+ {q:"How many EV fast chargers would Bengaluru need for its cabs?",s:[["Cabs in Bengaluru","say 1.5 lakh"],["Share electric in 5 years","30% → 45,000 EV cabs"],["Fast-charge sessions a day per cab","1 → 45,000 sessions"],["Sessions per charger per day","about 15 (1 hour each, 15 busy hours) → 3,000 chargers"]],a:"About 3,000 fast chargers (illustrative)."},
+ {q:"What revenue does a busy metro-station coffee kiosk make a year?",s:[["Daily footfall at the station","1 lakh"],["Share who pass the kiosk and buy","0.5% → 500 cups"],["Average ticket","₹120 → ₹60,000 a day"],["Annual (330 days)","≈ ₹2 crore"]],a:"About ₹2 crore a year (illustrative)."},
+ {q:"How many quick-commerce orders does Delhi NCR place a day?",s:[["Households in Delhi NCR","about 75 lakh"],["Share using quick commerce","30% → 22 lakh households"],["Orders per user household a week","2.5 → 55 lakh a week"],["Per day","≈ 8 lakh orders"]],a:"About 8 lakh orders a day (illustrative)."}
+];
+let learnMode="home", fcIdx=0, drillIdx=0, drillStep=0;
+function fcDeck(){ const box=(E.fc=E.fc||{}); const keys=Object.keys(TERMS); const now=Date.now();
+  return keys.filter(k=>!box[k]||box[k]<=now).sort((a,b)=>(box[a]||0)-(box[b]||0)); }
+function renderLearn(){ const v=$("#v-learn"); if(!v) return; const box=E.fc||{}; const known=Object.values(box).filter(t=>t>Date.now()).length, total=Object.keys(TERMS).length;
+  if(learnMode==="home"){
+   v.innerHTML=`<div class="view-head"><p class="kick">The study desk</p><h2>Learn</h2><p>Frameworks consultants use every day, flashcards that remember what you know, and drills that build case-interview muscle.</p></div>
+    <div class="lgrid"><button data-lm="fw"><b>Framework library</b><span>${FW.length} frameworks with steps, examples and traps</span></button>
+     <button data-lm="fc"><b>Flashcards</b><span>${known}/${total} terms mastered</span><i class="pb"><i style="width:${known/total*100}%"></i></i></button>
+     <button data-lm="drill"><b>Market sizing gym</b><span>${DRILLS.length} guided estimates</span></button>
+     <button data-tab="decode"><b>Decode</b><span>Today's 4-word quiz</span></button>
+     <button data-tab="case"><b>Case challenge</b><span>This week's mini case</span></button>
+     <button data-tab="reports"><b>Reports, decoded</b><span>Technical breakdowns</span></button></div>`;
+  } else if(learnMode==="fw"){
+   v.innerHTML=`<button class="back" data-lm="home">← Learn</button><div class="view-head"><h2>Framework library</h2><p>Tap a framework to open it.</p></div>
+    ${FW.map(f=>`<details class="fw"><summary><b>${esc(f.n)}</b><span>${esc(f.use)}</span></summary>
+     <h4>How to use it</h4><ol>${f.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+     <h4>Example</h4><p>${esc(f.ex)}</p><h4>Common trap</h4><p>${esc(f.trap)}</p>
+     <button class="more" data-fwtag="${esc(f.tag)}">See it in real stories →</button></details>`).join("")}`;
+  } else if(learnMode==="fc"){
+   const deck=fcDeck(); const k=deck[fcIdx%Math.max(1,deck.length)]; const T=k&&TERMS[k];
+   v.innerHTML=`<button class="back" data-lm="home">← Learn</button><div class="view-head"><h2>Flashcards</h2><p>${deck.length} due now · ${known} mastered. Cards you know come back later; cards you miss come back sooner.</p></div>
+    ${T?`<div class="fc" id="fcCard"><p class="kick">${esc(T.cat||"Term")}</p><h3>${esc(T.t)}</h3><button class="btn o" data-fcflip>Show meaning</button>
+      <div class="fcb" hidden><p>${esc(T.m)}</p>${T.ex?`<p class="fcx"><b>Example</b> ${esc(T.ex)}</p>`:""}${T.s?`<p class="fcx"><b>In a sentence</b> “${esc(T.s)}”</p>`:""}
+      <div class="duo2"><button class="btn o" data-fc="again">Again</button><button class="btn d" data-fc="know">I knew it</button></div></div></div>`:`<p class="empty">All caught up. Come back tomorrow.</p>`}`;
+  } else if(learnMode==="drill"){
+   const d=DRILLS[drillIdx%DRILLS.length];
+   v.innerHTML=`<button class="back" data-lm="home">← Learn</button><div class="view-head"><p class="kick">Drill ${drillIdx%DRILLS.length+1} of ${DRILLS.length}</p><h2>${esc(d.q)}</h2><p>Make your own estimate first, then reveal one step at a time.</p></div>
+    <ol class="drill">${d.s.slice(0,drillStep).map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join("")}</ol>
+    ${drillStep<d.s.length?`<button class="btn d" style="width:100%" data-drill="next">Reveal step ${drillStep+1}</button>`:`<div class="box2"><b>Answer</b><p>${esc(d.a)}</p></div><button class="btn d" style="width:100%" data-drill="new">Next drill</button>`}
+    <p class="fine">Numbers are rough, illustrative assumptions. The structure is what interviewers grade.</p>`;
+  }
+  window.scrollTo(0,0); }
+/* listen: read an article aloud with the phone's own voice */
+let speaking=false;
+function listen(){ try{ const ss=window.speechSynthesis; if(!ss) return toast("Listening isn't supported on this browser");
+  if(speaking){ ss.cancel(); speaking=false; document.querySelectorAll("[data-listen]").forEach(b=>b.classList.remove("on")); return; }
+  const txt=[...document.querySelectorAll("#dk h1,#dk .stand,#dk .dk-dek,#dk h2,#dk p,#dk li")].map(e=>e.textContent).join(". ");
+  const u=new SpeechSynthesisUtterance(txt.slice(0,12000)); u.lang="en-IN"; u.rate=1.02; u.onend=()=>{speaking=false;document.querySelectorAll("[data-listen]").forEach(b=>b.classList.remove("on"));};
+  ss.cancel(); ss.speak(u); speaking=true; document.querySelectorAll("[data-listen]").forEach(b=>b.classList.add("on")); }catch(e){ toast("Listening isn't available here"); } }
+const stopListen=()=>{ try{ if(speaking){ speechSynthesis.cancel(); speaking=false; } }catch(e){} };
+
 /* ---------- wiring ---------- */
 const _go=go;
 go=function(tab){ if(tab==="saved") tab="you"; if(!tab||!$("#v-"+tab)) tab="today";
   document.querySelectorAll(".view").forEach(v=>v.classList.remove("on")); $("#v-"+tab).classList.add("on");
   document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));
-  closeDeck(); closeArticle(); closePop(); closeSheet(); closeArt();
+  closeDeck(); closeArticle(); closePop(); closeSheet(); closeArt(); if(tab==="learn") renderLearn();
   if(location.hash!=="#"+tab) history.replaceState(null,"","#"+tab);
   if(tab==="shorts") sizeFeed(); if(tab==="you") renderYou(); if(tab==="today") renderToday(); window.scrollTo(0,0); };
 
@@ -2083,8 +2148,14 @@ const _v=vote; vote=function(id,i){ const had=votes[id]!==undefined; _v(id,i); i
 const _aq=answerQuiz; answerQuiz=function(i){ const st=quizState[TODAY_KEY], s=st.step||0, had=st.answers[s]!==undefined; _aq(i); if(!had&&s<4) addXP(5); };
 
 document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-short],[data-rep],[data-rsec],[data-art],[data-dkclose],[data-cstep],[data-like],[data-ssave],[data-copy],[data-chip],[data-sheet],[data-obt],[data-obnext],[data-obdone],[data-fullread]"); if(!el) return; const d=el.dataset;
-  if(d.short){ openShort(d.short); }
+  const el=e.target.closest("[data-lm],[data-fwtag],[data-fcflip],[data-fc],[data-drill],[data-listen],[data-short],[data-rep],[data-rsec],[data-art],[data-dkclose],[data-cstep],[data-like],[data-ssave],[data-copy],[data-chip],[data-sheet],[data-obt],[data-obnext],[data-obdone],[data-fullread]"); if(!el) return; const d=el.dataset;
+  if(d.lm){ learnMode=d.lm; renderLearn(); }
+  else if(d.fwtag){ exTopic=d.fwtag; exQ=""; renderExplore(); go("explore"); }
+  else if(d.fcflip!==undefined){ const b=$("#fcCard .fcb"); if(b){ b.hidden=false; el.remove(); } }
+  else if(d.fc){ const deck=fcDeck(), k=deck[fcIdx%Math.max(1,deck.length)]; E.fc=E.fc||{}; if(k){ if(d.fc==="know"){ const lvl=(E.fcl=E.fcl||{})[k]=((E.fcl||{})[k]||0)+1; E.fc[k]=Date.now()+[1,3,7,16,35][Math.min(4,lvl-1)]*86400000; addXP(2); } else { E.fc[k]=Date.now()+60000; fcIdx++; } saveE(); } renderLearn(); }
+  else if(d.drill){ if(d.drill==="next") drillStep++; else { drillIdx++; drillStep=0; addXP(5,"drill"); } renderLearn(); }
+  else if(d.listen!==undefined){ listen(); }
+  else if(d.short){ openShort(d.short); }
   else if(d.rep){ openReport(d.rep); }
   else if(d.rsec){ repSector=d.rsec; renderReports(); }
   else if(d.art){ openArt(d.art); }
@@ -2426,6 +2497,38 @@ html,body{background:var(--canvas)}
 .dt .cb{position:absolute;right:8px;top:50%;height:16px;transform:translateY(-50%);background:#0F5B63;opacity:.13;max-width:calc(100% - 8px)}
 .dt .cv2{position:relative}
 .bars2{border-top:1px solid var(--rule);padding-top:12px}
+</style>
+<style>
+/* v10 learn */
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.lgrid button{text-align:left;border-top:1px solid var(--ink);padding:12px 0 16px;position:relative}
+.lgrid b{display:block;font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.15;margin-bottom:4px}
+.lgrid span{font-size:13px;color:var(--ink2)}
+.pb{display:block;height:4px;background:var(--rule);margin-top:8px}.pb i{display:block;height:100%;background:var(--teal)}
+.back{font-size:13px;font-weight:600;color:var(--claret);padding:8px 0}
+.fw{border-top:1px solid var(--rule);padding:12px 0}.fw:last-child{border-bottom:1px solid var(--rule)}
+.fw summary{list-style:none;cursor:pointer}.fw summary::-webkit-details-marker{display:none}
+.fw summary b{display:block;font-family:var(--serif);font-weight:600;font-size:20px}
+.fw summary span{font-size:14px;color:var(--ink2)}
+.fw[open] summary b{color:var(--claret)}
+.fw h4{font-size:12.5px;font-weight:600;color:var(--claret);margin:12px 0 4px}
+.fw ol{padding-left:20px;font-family:var(--serif);font-size:16px;line-height:1.5}
+.fw p{font-family:var(--serif);font-size:16px;line-height:1.5}
+.fw .more{margin-top:10px}
+.fc{border-top:3px solid var(--ink);background:var(--paper);padding:22px 18px;border-left:1px solid var(--rule);border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.fc h3{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;margin:2px 0 16px}
+.fc .btn{width:100%;margin:0}
+.fcb p{font-family:var(--serif);font-size:17px;line-height:1.55;margin-bottom:10px}
+.fcx{font-size:15px!important;color:var(--ink2)}.fcx b{display:block;font-family:var(--sans);font-size:12px;color:var(--claret)}
+.duo2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.drill{list-style:none;counter-reset:d;margin:6px 0 14px}
+.drill li{counter-increment:d;display:grid;grid-template-columns:30px minmax(0,1fr);border-top:1px solid var(--rule);padding:10px 0}
+.drill li::before{content:counter(d);grid-row:span 2;font-family:var(--serif);font-size:22px;color:var(--claret)}
+.drill b{font-size:14px}.drill span{font-family:var(--serif);font-size:16.5px}
+.box2{background:var(--tint);padding:14px 16px;margin-bottom:12px}.box2 b{font-size:12.5px;color:var(--claret)}.box2 p{font-family:var(--serif);font-size:18px}
+.bar-r{display:flex;align-items:center;gap:4px}
+.lis{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--rule);font-size:12.5px;font-weight:600;color:var(--ink)}
+.lis.on{background:var(--ink);color:var(--paper)}
 </style>
 </body>
 </html>
