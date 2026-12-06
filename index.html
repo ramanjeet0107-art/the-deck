@@ -1842,13 +1842,13 @@ function todays(){ const dates=[...new Set(ITEMS.map(x=>x.date))].sort().reverse
 function orderDay(t){ const pref=E.topics||[]; const lead=t.find(x=>x.article);
   const rest=t.filter(x=>x!==lead).sort((a,b)=>(pref.includes(b.tag)?1:0)-(pref.includes(a.tag)?1:0)); return lead?[lead,...rest]:rest; }
 function ordered(){ return editions().flatMap(([d,t])=>orderDay(t).map(it=>({...it,_day:d}))); }
-const fullBtn=it=>`<button class="full" data-short="${esc(it.id)}">2-min analysis ${ic.arrow}</button>`;
+const fullBtn=it=>it.analysis||it.article?`<button class="full" data-short="${esc(it.id)}">2-min analysis ${ic.arrow}</button>`:`<a class="full" href="${esc(it.url||"#")}" target="_blank" rel="noopener">Read full story ${ic.arrow}</a>`;
 function renderShorts(){
   const list=ordered(), n=list.length;
   $("#v-shorts").innerHTML=`<div class="feed" id="feed">${list.map((it,i)=>`
    ${(i===0||list[i-1]._day!==it._day)&&i>0?`<div class="short daybrk"><div class="db"><p class="kick">Earlier edition</p><h3>${esc(dayLabel(it._day))}</h3><p>${list.filter(x=>x._day===it._day).length} shorts · keep swiping</p></div></div>`:""}<div class="short" data-sid="${esc(it.id)}"><article class="sc">
      <div class="sc-art">${pic(it,i)}<span class="sc-n">${esc(dayLabel(it._day))} · ${list.filter(x=>x._day===it._day).indexOf(it)+1}/${list.filter(x=>x._day===it._day).length}</span>${it.image&&it.credit?`<span class="cred">${esc(it.credit)}</span>`:""}<span class="sc-tag">${it.article?"Story of the day":esc(it.tag)}</span>${i===0?`<span class="hint">${ic.up} Swipe up</span>`:""}</div>
-     <div class="sc-b"><h3 data-short="${esc(it.id)}">${esc(it.title)}</h3><p data-short="${esc(it.id)}">${esc(it.body)}</p><div class="why"><b>Why it matters</b>${esc(it.why)}</div>
+     <div class="sc-b"><h3 data-short="${esc(it.id)}">${esc(it.title)}</h3>${it.body&&it.body!==it.title?`<p data-short="${esc(it.id)}">${esc(it.body)}</p>`:""}${it.why?`<div class="why"><b>Why it matters</b>${esc(it.why)}</div>`:""}${it.source?`<p class="srcn">Source: ${esc(it.source)}</p>`:""}
        <div class="sc-act">
          <button class="ab lk ${E.likes[it.id]?"on":""}" data-like="${esc(it.id)}" aria-label="Like">${ic.heart(E.likes[it.id])}</button>
          <button class="ab sv ${isSaved(it.id)?"on":""}" data-ssave="${esc(it.id)}" aria-label="Save">${bm(isSaved(it.id))}</button>
@@ -1934,8 +1934,8 @@ function openShort(id){ const it=ITEMS.find(x=>x.id===id); if(!it) return;
     <h1>${esc(it.title)}</h1>
     <p class="stand">${esc(it.body)}</p>
     ${an.map(s=>`<h2>${esc(s.h)}</h2>${(s.p||[]).map(p=>`<p>${esc(p)}</p>`).join("")}${chartsOf(s)}${(s.list||[]).length?`<ul>${s.list.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`).join("")}
-    <div class="box"><b>Why it matters</b><p>${esc(it.why)}</p></div>
-    ${it.article?`<button class="cta" data-art="${esc(id)}">Read the full analysis →</button>`:src?`<a class="cta" href="${esc(src)}" target="_blank" rel="noopener">Read the full report →</a><p class="tn">Opens the original source</p>`:""}
+    ${it.why?`<div class="box"><b>Why it matters</b><p>${esc(it.why)}</p></div>`:""}
+    ${it.article?`<button class="cta" data-art="${esc(id)}">Read the full analysis →</button>`:src?`<a class="cta" href="${esc(src)}" target="_blank" rel="noopener">Read the full report${it.source?" on "+esc(it.source):""} →</a><p class="tn">Opens the original source</p>`:""}
     <div class="dk-acts"><button class="btn o" data-copy="${esc(id)}">Copy link to share</button></div>
     ${rel.length?`<div class="sech"><h3>More in ${esc(it.tag)}</h3></div>${rel.map(r=>`<button class="rrow" data-short="${esc(r.id)}"><p class="kick">${esc(fmtD(r.date))}</p><h4>${esc(r.title)}</h4></button>`).join("")}`:""}
    </article>`;
@@ -2530,5 +2530,6 @@ html,body{background:var(--canvas)}
 .lis{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--rule);font-size:12.5px;font-weight:600;color:var(--ink)}
 .lis.on{background:var(--ink);color:var(--paper)}
 </style>
+<style>.srcn{font-size:12.5px!important;font-family:var(--sans)!important;color:var(--mute)!important;margin-top:8px}</style>
 </body>
 </html>
