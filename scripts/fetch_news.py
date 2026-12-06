@@ -29,7 +29,9 @@ FEEDS = [
 ]
 
 ANGLE = re.compile(r"\b(acquir\w*|merger|merge[sd]?|stake|deal|buyout|takeover|ipo|listing|price[sd]?|pricing|tariff|hike|cut|launch\w*|enter\w*|entry|expan\w*|market share|revenue|profit|loss|margin|quarter|q[1-4]|results|funding|raise[sd]?|valuation|strategy|restructur\w*|layoff\w*|plant|capacity|capex|investment|invest\w*|regulator|sebi|rbi|cci|policy|exports?|imports?|partnership|joint venture|jv|demerger|spin.?off)\b", re.I)
-NOISE = re.compile(r"\b(sensex|nifty|stocks? to buy|shares? to buy|target price|stock picks?|horoscope|live updates?|share price today|multibagger|dividend date|record date|gold rate|silver rate|petrol price today|weather)\b", re.I)
+NOISE = re.compile(r"\b(price today|rate today|petrol|diesel price|gold price|smuggl\w*|warren buffett|sensex|nifty|stocks? to buy|shares? to buy|target price|stock picks?|horoscope|live updates?|share price today|multibagger|dividend date|record date|gold rate|silver rate|petrol price today|weather)\b", re.I)
+
+TRUSTED = re.compile(r"^(the )?(economic times|et \w+|etauto|etretail|ettelecom|mint|livemint|business standard|businessline|the hindu businessline|the hindu|moneycontrol|moneycontrol\.com|financial express|the financial express|ndtv profit|reuters|bloomberg|cnbc|cnbc-tv18|cnbctv18|inc42|yourstory|entrackr|the ken|fortune india|forbes india|business today|hindustan times|times of india|the times of india|financial times|bbc|business insider|techcrunch|the arc|medianama)( \w+)?$", re.I)
 
 TAGS = [
     ("M&A", r"acquir|merger|merge|stake|buyout|takeover|demerger|spin.?off|joint venture|\bjv\b"),
@@ -94,6 +96,8 @@ def main():
             except Exception:
                 when = NOW
             if NOW - when > datetime.timedelta(hours=40):
+                continue
+            if not TRUSTED.match(src.strip()):
                 continue
             text = f"{title} {desc}"
             if not title or not link or NOISE.search(text) or not ANGLE.search(text):
