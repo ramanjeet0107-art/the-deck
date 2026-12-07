@@ -1,29 +1,537 @@
 [
  {
-  "id": "indian-oil-in-talks-with-foreign-customers-to-sell-green-amm-85657",
-  "date": "2026-12-07",
-  "tag": "Operations",
-  "title": "Indian Oil in talks with foreign customers to sell green ammonia, opproves 500,000 tn/annum plant",
-  "body": "Indian Oil Corporation is set to establish a green ammonia plant at Nagapattinam in Tamil Nadu. The plant, costing ₹10,071 crore, will produce 500,000 tonnes of green ammonia annually. Potential customers for this product are being approached, with Japan and Europe as primary markets. Additionally…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-oil-in-talks-with-foreign-customers-to-sell-green-ammonia-from-tamil-nadu-unit-oks-500000-tn/annum-plant/articleshow/136507149.cms",
-  "auto": true
- },
- {
   "id": "rbi-s-50-bps-hike-bank-of-india-iob-push-repo-linked-lending-a1335",
   "date": "2026-12-07",
   "tag": "Pricing",
-  "title": "RBI's 50 bps hike: Bank of India, IOB push repo-linked lending rates to 8.85% — what it means for borrowers | Details",
-  "body": "Bank of India and Indian Overseas Bank raised their repo-linked lending rates by 50 basis points to 8.85% after the RBI increased its policy rate to 6%. Borrowers with loans tied to these benchmarks may face higher costs when rates reset; the impact depends on…",
-  "why": "",
+  "title": "RBI hikes repo to 6%: banks pass it on within hours",
+  "body": "The RBI raised its repo rate by 50 basis points to 6% on 4 December, its second hike since October. Bank of India and Indian Overseas Bank moved their repo-linked lending rates from 8.35% to 8.85% almost immediately, so floating-rate home, auto and business loans get dearer.",
+  "why": "Every client with floating-rate debt or rate-sensitive demand, from housing to autos, now needs its plan re-run at a higher cost of capital.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/banking/rbis-50-bps-hike-bank-of-india-iob-push-repo-linked-lending-rates-to-8-85-what-it-means-for-borrowers-details-11796576862884.html",
-  "auto": true
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "On 4 December 2026 the RBI's Monetary Policy Committee raised the repo rate by 50 basis points, from 5.50% to 6%. That came only two months after a 25 bps hike in October, which was the first increase in nearly four years.",
+      "Banks moved fast. Bank of India lifted its repo-based lending rate from 8.35% to 8.85% the same day, keeping its 2.85-point markup unchanged. Indian Overseas Bank did the same from 5 December, and Bank of Baroda and Indian Bank also announced increases."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think of this as transmission through an external benchmark. Since loans are now linked to the repo rate, a policy move reaches borrowers within days rather than quarters. For businesses, the useful lens is a cost-of-capital sensitivity: how much do margins, demand and project returns move for every 50 bps?"
+     ],
+     "list": [
+      "Demand side: EMI-financed purchases (homes, cars, two-wheelers) slow first.",
+      "Cost side: firms with floating-rate working-capital loans see interest costs rise immediately.",
+      "Investment side: a higher hurdle rate pushes marginal projects below the line."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Bank of India's lending rate is built from two parts: the repo rate plus a fixed markup. Only the repo part moved."
+     ],
+     "bridge": {
+      "title": "How Bank of India's lending rate moved",
+      "unit": "%",
+      "start": 8.35,
+      "start_label": "Before (3 Dec)",
+      "end_label": "After (4 Dec)",
+      "items": [
+       [
+        "Repo rate hike",
+        0.5
+       ],
+       [
+        "Bank markup change",
+        0
+       ]
+      ],
+      "note": "Source: Bank of India filing, as reported on 4 Dec 2026"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether private banks follow with matching increases.",
+      "Auto and housing demand in the January sales numbers.",
+      "Deposit-rate hikes: Bank of Maharashtra has already raised some FD rates."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "Two hikes in two months signal the RBI is worried about broad-based inflation. Here's how a rate move travels through the economy.",
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The RBI raised the repo rate by 50 basis points to 6% on 4 December 2026. In October it had raised it by 25 bps to 5.50%, the first hike in nearly four years, so policy has tightened by 75 bps in two meetings.",
+      "Analysts quoted in the press pointed to stronger-than-expected growth and sticky inflation. A 50 bps move is large: central banks usually reserve it for situations where they think inflation is spreading across the economy."
+     ]
+    },
+    {
+     "h": "The framework: monetary policy transmission",
+     "p": [
+      "Transmission is the chain from the policy rate to real spending. In India, retail loans are now mostly linked to an external benchmark like the repo rate, so the first link is almost instant: banks reset repo-linked lending rates within a day or two."
+     ],
+     "list": [
+      "Step 1: repo rate rises.",
+      "Step 2: repo-linked lending rates rise by the same amount (markups usually unchanged).",
+      "Step 3: EMIs rise on reset dates; new borrowing slows.",
+      "Step 4: rate-sensitive sectors (housing, autos, consumer durables) see weaker demand; inflation cools with a lag."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Bank of India's lending rate went from 8.35% to 8.85%: the repo component rose from 5.50% to 6.00% and the 2.85-point markup stayed fixed. Illustratively, on a ₹50 lakh, 20-year home loan, a 50 bps increase adds roughly ₹1,600 to the monthly EMI (illustrative calculation)."
+     ]
+    },
+    {
+     "h": "The consultant's take",
+     "p": [
+      "For clients, the question isn't the hike itself but sensitivity. A real-estate developer should stress-test pre-sales at a higher EMI; an automaker should model financing penetration; a mid-sized manufacturer should look at how much of its debt is floating. The companies that win in tightening cycles are those with low leverage and pricing power."
+     ]
+    },
+    {
+     "h": "If this came up in a case interview",
+     "p": [
+      "'Our auto client's sales fell after a rate hike. What should they do?' Structure it as: (1) quantify the demand impact by segment (financed vs cash buyers), (2) check competitor responses, (3) options: subsidised financing with captive NBFCs, lower down-payment schemes, mix shift to cheaper models, and (4) the cost of each versus margin."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Repo rate",
+     "The rate at which the RBI lends short-term money to banks; its main policy tool."
+    ],
+    [
+     "Basis point (bps)",
+     "One-hundredth of a percentage point; 50 bps = 0.5%."
+    ],
+    [
+     "Repo-linked lending rate (RLLR)",
+     "A bank's loan benchmark set as the repo rate plus a fixed markup."
+    ],
+    [
+     "Transmission",
+     "How quickly a change in the policy rate reaches borrowers and depositors."
+    ]
+   ],
+   "sources": [
+    [
+     "Free Press Journal: Bank of India raises repo-linked lending rate to 8.85%",
+     "https://www.freepressjournal.in/business/bank-of-india-raises-repo-linked-lending-rate-by-50-basis-points-to-885-will-your-loan-emi-go-up"
+    ],
+    [
+     "Business Today: Loans get costlier after RBI's 25-bps hike (Oct 2026)",
+     "https://www.businesstoday.in/personal-finance/story/loans-get-costlier-pnb-bob-others-hike-rates-after-rbis-25-bps-repo-rate-hike-560265-2026-10-08"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ioc-plans-india-s-first-green-ammonia-plant-by-an-oil-compan-63938",
+  "date": "2026-12-07",
+  "tag": "Operations",
+  "title": "Indian Oil plans India's first green ammonia plant by an oil company",
+  "body": "Indian Oil Corporation approved ₹16,649 crore of projects on 5 December, led by a ₹10,071 crore green ammonia plant at Nagapattinam, Tamil Nadu, making 500,000 tonnes a year. It is the first such plant by an Indian oil company, and IOC is already talking to buyers in Japan and Europe.",
+  "why": "An oil major moving into green molecules is a portfolio diversification play, and export contracts decide whether it pays back.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/ioc-plans-indias-first-green-ammonia-plant-by-an-oil-company-approves-16649-cr-projects/article71783261.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Indian Oil Corporation's board approved projects worth ₹16,649 crore on 5 December. More than 60% of that is a ₹10,071 crore green ammonia plant at Nagapattinam in Tamil Nadu, designed to make 500,000 tonnes a year, the first such plant by an Indian oil company. IOC is approaching buyers, with Japan and Europe as the main target markets.",
+      "IOC joins a crowded field. Private players such as ACME have taken final investment decisions on large green ammonia projects in Odisha aimed at buyers in India, Japan and the EU."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Apply portfolio strategy, in the spirit of the BCG matrix: refining is IOC's cash cow, while green ammonia is a question mark with high growth potential and uncertain returns. Using today's cash to fund tomorrow's options is the classic play, but only if offtake contracts lock in demand."
+     ],
+     "list": [
+      "Offtake first: long-term export contracts de-risk the investment.",
+      "Cost: renewable power price drives competitiveness.",
+      "Certification: EU buyers need proof the ammonia meets their green standards."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Scale is rising fast. ACME's Odisha project alone targets 760,000 tonnes a year at about $3.6 billion, and India's SECI ran a tender for 724,000 tonnes a year of green ammonia supply to fertiliser plants."
+     ],
+     "bars": {
+      "title": "Selected green ammonia capacities in India",
+      "unit": "thousand tonnes a year",
+      "items": [
+       [
+        "IOC, Nagapattinam",
+        500
+       ],
+       [
+        "ACME, Odisha",
+        760
+       ],
+       [
+        "SECI tender (fertiliser supply)",
+        724
+       ],
+       [
+        "Sembcorp, Gopalpur",
+        720
+       ],
+       [
+        "Welspun, Kendrapada",
+        700
+       ]
+      ],
+      "note": "Sources: BusinessLine, Maritime Gateway, SECI, ICIS"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which foreign buyers sign offtake contracts.",
+      "Project cost per tonne versus private rivals."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "adani-ports-acquires-karanja-terminal-for-682-crore-plans-2-e16b0",
+  "date": "2026-12-07",
+  "tag": "M&A",
+  "title": "Adani Ports buys Karanja Terminal out of insolvency for ₹682 crore",
+  "body": "Adani Ports and SEZ is acquiring Karanja Terminal & Logistics in Raigad, Maharashtra, through the insolvency process, and plans to invest about ₹2,000 crore over the next decade. It is APSEZ's third port bought out of insolvency, after Dighi and Karaikal, and sits close to JNPT, India's busiest container gateway.",
+  "why": "Buying distressed assets through insolvency lets a market leader add capacity cheaply and tighten its grip on a key region.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Adani Ports and Special Economic Zone (APSEZ) is acquiring Karanja Terminal & Logistics for about ₹682 crore and plans around ₹2,000 crore of investment over the next decade. Lenders had approved APSEZ's resolution plan with 100% of votes in April 2026; the terminal's previous parent opposed the outcome.",
+      "Karanja handles vessels up to 4,000 DWT and has a logistics park of about 100 acres. Like Dighi, which APSEZ bought earlier, it sits close to Jawaharlal Nehru Port near Mumbai."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a roll-up strategy using distressed M&A. India's insolvency code lets a strong buyer acquire assets free of most past liabilities, often below replacement cost. The value comes from network synergies: a cluster of nearby terminals can share customers, routing and logistics."
+     ],
+     "list": [
+      "Buy cheap: insolvency pricing is often below the cost of building new.",
+      "Cluster: Dighi, Karanja and JNPT-area operations reinforce each other.",
+      "Upgrade: the ₹2,000 crore plan suggests capacity, not just the existing asset, is the prize."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "APSEZ has a track record here: it bought Karaikal Port out of insolvency in 2023 for ₹1,485 crore, at about 8x EV/EBITDA, and later spent more to upgrade it. Karanja is smaller, but the playbook is the same."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any legal challenge from the former parent.",
+      "How quickly Karanja's volumes scale after investment."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-di-19e73",
+  "date": "2026-12-07",
+  "tag": "Strategy",
+  "title": "Tata Sons readies a 2027 IPO, but its biggest shareholder objects",
+  "body": "Tata Sons has set up a team to prepare an IPO, reportedly targeting June to August 2027, to meet RBI rules for large holding companies. But Tata Trusts, which owns about two-thirds of Tata Sons, opposes treating a listing as the only option, and the dispute is in the Bombay High Court.",
+  "why": "It's a textbook governance case: regulation, shareholder liquidity and control all pull in different directions at India's largest group.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Tata Sons, the holding company of the Tata Group, has formed a team to prepare for a stock-market listing, with reports pointing to a June–August 2027 window. It has to submit a listing roadmap to the RBI by 11 December, after the RBI declined to let it exit the rules that require large core investment companies to list.",
+      "Tata Trusts, which owns roughly two-thirds of Tata Sons, opposes an IPO as the only route and has proposed alternatives; the matter is before the Bombay High Court. The Shapoorji Pallonji group, with about 18% of Tata Sons, strongly backs a listing because it wants liquidity for its stake."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use a stakeholder map. Each party has a different objective: the RBI wants regulatory compliance, SP Group wants to unlock the value of its stake, Tata Trusts wants to protect control and the group's philanthropic structure, and the board must balance all three."
+     ],
+     "list": [
+      "Regulator: compliance deadline drives timing.",
+      "Minority shareholder: needs a liquid market for its shares.",
+      "Controlling shareholder: worries about dilution and outside influence."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Ownership explains the tension: Tata Trusts hold about 66% and SP Group about 18.4%. Any listing would likely be among the largest IPOs India has seen, but no size, valuation or structure has been announced."
+     ],
+     "share": {
+      "title": "Who owns Tata Sons (approx.)",
+      "unit": "%",
+      "items": [
+       [
+        "Tata Trusts",
+        66
+       ],
+       [
+        "SP Group",
+        18.4
+       ],
+       [
+        "Others",
+        15.6
+       ]
+      ],
+      "note": "Source: Finnovate summary of public reports, Sep 2026; 'Others' is the remainder"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The roadmap Tata Sons files with the RBI by 11 December.",
+      "The Bombay High Court's ruling on the dispute."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "spicejet-posts-1-843-crore-fy26-loss-auditors-flag-revival-u-a3a43",
+  "date": "2026-12-07",
+  "tag": "Crisis",
+  "title": "SpiceJet's ₹1,843 crore FY26 loss puts its revival in doubt",
+  "body": "SpiceJet lost ₹1,843 crore in FY26, including ₹705 crore in the March quarter, and its auditors issued a disclaimer of opinion over funding and operational concerns. The airline lost 38 paise for every rupee of revenue, has suspended scheduled flights until 10 December, and says it is raising fresh funds.",
+  "why": "SpiceJet is a live case of how high fixed costs and a weak balance sheet turn a demand dip into a solvency question.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "SpiceJet posted a ₹1,843 crore loss for FY26, with ₹705 crore of it in the January–March quarter. Its auditors issued a disclaimer of opinion, meaning they could not confirm the accounts, citing funding and operational concerns. It has also suspended scheduled flights until 10 December.",
+      "The year started badly: in the June 2025 quarter SpiceJet lost about ₹238 crore and revenue fell around 35%, which it blamed on weak leisure demand, airspace closures and delays in returning grounded planes to service. Chairman Ajay Singh says fresh funding is being raised."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Airlines run on operating leverage: most costs (leases, crew, maintenance) are fixed, so small changes in demand or fleet availability swing profits hard. A going-concern doubt adds a second problem, because suppliers and lessors tighten terms just when the airline needs flexibility."
+     ],
+     "list": [
+      "Fleet availability: grounded aircraft still cost lease money.",
+      "Liquidity: funding must cover dues before growth.",
+      "Trust: auditor warnings can make lessors and suppliers demand cash upfront."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "SpiceJet lost 38 paise for every rupee of revenue in FY26. Even in the weak June 2025 quarter it filled about 86% of its seats, so the problem isn't empty planes but too few flying planes and a heavy cost base."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Size and timing of the new fund-raise.",
+      "How many grounded aircraft return to service."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ceat-bets-on-common-ice-ev-tyres-sees-hurdles-in-tyre-as-a-s-34b23",
+  "date": "2026-12-07",
+  "tag": "Strategy",
+  "title": "CEAT bets on one tyre platform for both petrol and electric cars",
+  "body": "CEAT is designing tyres that work for both conventional and electric vehicles instead of separate EV-only ranges, while flagging hurdles in its tyre-as-a-service model for fleets. The company says EV and petrol tyre needs are converging, as tyres must handle EVs' higher weight and instant torque.",
+  "why": "A common platform cuts complexity and inventory, a classic way to manage a technology shift without betting on its exact speed.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/ceat-bets-on-common-ice-ev-tyres-sees-hurdles-in-tyre-as-a-service/article71783381.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "CEAT is building common tyre platforms that suit both internal-combustion and electric vehicles, rather than separate EV-only products. The company has said EV and conventional tyre requirements are converging, and that EV learnings are being built into its standard range.",
+      "At the same time, CEAT flagged hurdles in tyre-as-a-service, its pay-per-use model where it manages fleets' tyre maintenance for a fee."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is platform strategy under uncertainty. When nobody knows how fast EVs will grow, a shared platform hedges the bet: one product line serves both markets, so R&D, moulds and inventory aren't split."
+     ],
+     "list": [
+      "Fewer SKUs: lower inventory and simpler dealer stocking.",
+      "Hedge: volume holds whether EV adoption is fast or slow.",
+      "Service models: pay-per-use needs reliable data and fleet discipline to be profitable."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Tyres for EVs must carry heavier loads and handle instant torque, and quiet cabins make tyre noise more noticeable, which is why EV-specific features like low rolling resistance are now spreading to all tyres."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether rivals keep separate EV ranges as a premium play.",
+      "Uptake of tyre-as-a-service among truck fleets."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "myntra-expands-supply-chain-infrastructure-with-fdc-in-bhuba-98928",
+  "date": "2026-12-07",
+  "tag": "Operations",
+  "title": "Myntra adds a distribution centre in Bhubaneswar to speed up deliveries",
+  "body": "Myntra has opened a fulfilment and distribution centre in Bhubaneswar, enabling faster delivery within about 200 km and using predictive demand sensing to stock the right items locally. It extends a network built around five large fulfilment centres, as fashion platforms race to cut delivery times.",
+  "why": "In e-commerce, putting stock closer to customers is how companies cut delivery time and shipping cost at the same time.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/myntra-expands-supply-chain-infrastructure-with-fdc-in-bhubaneswar/article71780977.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Myntra, the Flipkart-owned fashion platform, has added a fulfilment and distribution centre in Bhubaneswar, Odisha, strengthening its network in eastern India.",
+      "Myntra runs five main fulfilment centres (Bengaluru, Mumbai, Kolkata, Bilaspur and Binola) plus a large web of last-mile distribution centres, and for the 2026 festive season it planned more than 26,000 temporary hires."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a network-design question: where to hold inventory. A regional centre trades higher fixed cost for shorter delivery distances, faster promised dates and fewer cancelled orders, which matters a lot in fashion where impulse buys drop off if delivery is slow."
+     ],
+     "list": [
+      "Speed: closer stock means next-day or same-day delivery in more pin codes.",
+      "Cost: shorter last-mile trips and fewer returns in transit.",
+      "Coverage: unlocks demand in tier-2 and tier-3 towns nearby."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Myntra's 2026 festive hiring of over 26,000 temporary workers was more than double the 11,000 it hired for the 2025 festive sale, a sign of how much volume the network now handles."
+     ],
+     "bars": {
+      "title": "Myntra festive-season temporary hiring",
+      "unit": "workers",
+      "items": [
+       [
+        "2025",
+        11000
+       ],
+       [
+        "2026",
+        26000
+       ]
+      ],
+      "note": "Source: Economic Times, as reported Sep 2026"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Delivery-time promises in eastern states.",
+      "Whether rivals add regional centres in response."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "india-s-29-big-listed-realty-firms-sell-properties-worth-rs-51e1a",
+  "date": "2026-12-07",
+  "tag": "Strategy",
+  "title": "Listed developers sold ₹98,400 crore of homes in six months",
+  "body": "India's 29 big listed property developers sold homes worth ₹98,400 crore in April–September, up 5% from a year earlier, helped by luxury demand and rising prices. Godrej Properties led with ₹16,659 crore of bookings. The question now is whether December's rate hike slows buyers in the second half.",
+  "why": "Consolidation toward branded developers is a market-share story every real-estate and lending client is watching.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indias-29-big-listed-realty-firms-sell-properties-worth-rs-98400-cr-in-h1-godrej-leads/articleshow/136496998.cms",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The 29 biggest listed property developers in India sold properties worth about ₹98,400 crore in the April–September half, 5% more than a year earlier, driven by luxury homes and rising prices. Godrej Properties led with bookings of ₹16,659 crore.",
+      "These numbers are pre-sales (bookings), not revenue: developers recognise revenue later, as projects are completed."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Look at it as market-share consolidation. After years of stalled projects, buyers trust large listed developers with strong balance sheets, so the big players take share from smaller ones. The flip side is sensitivity to interest rates, since most buyers rely on home loans."
+     ],
+     "list": [
+      "Trust premium: delivery track record wins bookings.",
+      "Capital access: listed firms can fund land and construction more cheaply.",
+      "Rate risk: EMI increases can slow bookings in the second half."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Godrej alone accounts for about 17% of the group's bookings (₹16,659 crore of ₹98,400 crore), while the average across all 29 firms is about ₹3,400 crore, showing how skewed sales are toward the top names."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Second-half bookings after the RBI's December rate hike.",
+      "Launch pipelines of the top five developers."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "corporate-bond-reforms-need-policy-credibility-and-deeper-ma-e2408",
@@ -49,45 +557,6 @@
   "credit": "",
   "source": "NDTV Profit",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTEx0OW9RU1lrMGIyM0RfR051SS1ycVdhN2pQUmZrS2JHS0JiOUFOV1I2WVJqQ3V1ZjJwLWc1TVAxWnZHU2IwS0ZrdGVJTXNzT05Sc0lqUVZwYkVBcS1Wc2g2N01ZN3hSYlR2YlJ6b25CbnRQUEVrVTdpS1FKMGRDOXo2dmpwQ2l6Y1BZb1JFNmJVNlEyZWhIMHE1T1kzdFpqcnBhV0docGtZcnJrNTVPaUNsNTVTNW1icHVfQ0NseG9hc1cxbnZMVmQxRlczZw?oc=5",
-  "auto": true
- },
- {
-  "id": "ceat-bets-on-common-ice-ev-tyres-sees-hurdles-in-tyre-as-a-s-34b23",
-  "date": "2026-12-07",
-  "tag": "Strategy",
-  "title": "CEAT bets on common ICE-EV tyres, sees hurdles in Tyre-as-a-Service",
-  "body": "The strategy could allow CEAT to tap the growing electric vehicle market without maintaining parallel product portfolios",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/ceat-bets-on-common-ice-ev-tyres-sees-hurdles-in-tyre-as-a-service/article71783381.ece",
-  "auto": true
- },
- {
-  "id": "spicejet-s-survival-plans-run-into-auditor-doubts-5ce9d",
-  "date": "2026-12-07",
-  "tag": "Strategy",
-  "title": "SpiceJet's survival plans run into auditor doubts",
-  "body": "The long-delayed earnings reported on Sunday showed India’s oldest low-cost airline lost 38 paise for every rupee of revenue it earned in the financial year 2026 and is struggling to pay employees, small vendors and aircraft owner",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/spicejet-budget-airline-fundraising-earnings-auditor-doubts-11796551747654.html",
-  "auto": true
- },
- {
-  "id": "spicejet-posts-1-843-crore-fy26-loss-auditors-flag-revival-u-a3a43",
-  "date": "2026-12-07",
-  "tag": "Strategy",
-  "title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
-  "body": "Standalone Q4 loss at ₹705 crore; auditors issue disclaimer of opinion amid funding and operational concerns",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece",
   "auto": true
  },
  {
@@ -130,19 +599,6 @@
   "auto": true
  },
  {
-  "id": "tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-di-19e73",
-  "date": "2026-12-07",
-  "tag": "Strategy",
-  "title": "Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing",
-  "body": "Tata Sons has formed a core team to prepare for a potential IPO by August 2027, with valuation discussions underway. However, opposition from Tata Trusts and pending court proceedings could delay the listing.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html",
-  "auto": true
- },
- {
   "id": "nvidia-made-jensen-huang-a-billionaire-but-co-founder-curtis-c3ac8",
   "date": "2026-12-07",
   "tag": "M&A",
@@ -169,32 +625,6 @@
   "auto": true
  },
  {
-  "id": "india-s-29-big-listed-realty-firms-sell-properties-worth-rs-51e1a",
-  "date": "2026-12-07",
-  "tag": "Pricing",
-  "title": "India's 29 big listed realty firms sell properties worth Rs 98,400 cr in H1, Godrej leads",
-  "body": "India's listed real estate companies generated sales worth Rs 98,400 crore in the first half of this fiscal year. This marked a 5 percent annual growth driven by luxury home demand and rising property prices. Godrej Properties led the sales with bookings of Rs 16,659…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indias-29-big-listed-realty-firms-sell-properties-worth-rs-98400-cr-in-h1-godrej-leads/articleshow/136496998.cms",
-  "auto": true
- },
- {
-  "id": "spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-i-452a4",
-  "date": "2026-12-07",
-  "tag": "Strategy",
-  "title": "SpiceJet posts Rs 705 cr March qtr loss; Ajay Singh says co in process of raising funds",
-  "body": "SpiceJet has reported a standalone loss of Rs 704.61 crore for the March quarter of FY26. The airline's revenue from operations also declined sharply compared to the previous year, resulting in a full-year loss. SpiceJet has suspended scheduled flights until December 10 due to ongoing…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-posts-rs-705-cr-march-qtr-loss-ajay-singh-says-co-in-process-of-raising-funds/articleshow/136496975.cms",
-  "auto": true
- },
- {
   "id": "noida-international-airport-eyes-international-operations-ea-c02df",
   "date": "2026-12-07",
   "tag": "Market entry",
@@ -205,32 +635,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/noida-international-airport-eyes-international-operations-early-next-year-vice-chairman-christoph-schnellmann/articleshow/136496168.cms",
-  "auto": true
- },
- {
-  "id": "ioc-plans-india-s-first-green-ammonia-plant-by-an-oil-compan-63938",
-  "date": "2026-12-07",
-  "tag": "Operations",
-  "title": "IOC plans India's first green ammonia plant by an oil company, approves ₹16,649-cr projects",
-  "body": "The project accounts for more than 60% of the investments approved by the board at its December 5 meeting",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/ioc-plans-indias-first-green-ammonia-plant-by-an-oil-company-approves-16649-cr-projects/article71783261.ece",
-  "auto": true
- },
- {
-  "id": "adani-ports-acquires-karanja-terminal-for-682-crore-plans-2-e16b0",
-  "date": "2026-12-07",
-  "tag": "M&A",
-  "title": "Adani Ports acquires Karanja Terminal for ₹682 crore; plans ₹2,000-crore investment over next decade | What we know",
-  "body": "Adani Ports has acquired Karanja Terminal for ₹682.01 crore through the insolvency resolution process. The company plans to invest over ₹2,000 crore in the facility over the next decade, doubling its annual cargo-handling capacity to 10 million metric tonnes.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html",
   "auto": true
  },
  {
@@ -327,7 +731,7 @@
  {
   "id": "rapido-pilots-auto-shuttle-service-as-it-looks-to-deepen-urb-8ac5e",
   "date": "2026-12-07",
-  "tag": "Crisis",
+  "tag": "Market entry",
   "title": "Rapido pilots auto shuttle service as it looks to deepen urban mobility play",
   "body": "This initiative signals Rapido’s broader strategy to capture a larger share of everyday urban mobility",
   "why": "",
@@ -335,19 +739,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/rapido-pilots-auto-shuttle-service-as-it-looks-to-deepen-urban-mobility-play/article71781256.ece",
-  "auto": true
- },
- {
-  "id": "myntra-expands-supply-chain-infrastructure-with-fdc-in-bhuba-98928",
-  "date": "2026-12-07",
-  "tag": "Market entry",
-  "title": "Myntra expands supply chain infrastructure with FDC in Bhubaneswar",
-  "body": "The facility strengthens local fulfilment, enables faster delivery within 200 km, and optimizes inventory with predictive demand sensing",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/myntra-expands-supply-chain-infrastructure-with-fdc-in-bhubaneswar/article71780977.ece",
   "auto": true
  },
  {
