@@ -219,23 +219,8 @@
     {
      "h": "The numbers",
      "p": [
-      "Losses rose even as the business grew: gross order value climbed 16.7% quarter on quarter to ₹9,230 crore in Q2 FY27."
-     ],
-     "bars": {
-      "title": "Instamart adjusted EBITDA loss",
-      "unit": "₹ crore",
-      "items": [
-       [
-        "Q1 FY27",
-        778
-       ],
-       [
-        "Q2 FY27",
-        895
-       ]
-      ],
-      "note": "Source: Inc42"
-     }
+      "Losses rose even as the business grew: adjusted EBITDA loss went from ₹778 crore in Q1 FY27 to ₹895 crore in Q2, while gross order value climbed 16.7% quarter on quarter to ₹9,230 crore."
+     ]
     },
     {
      "h": "What to watch",
