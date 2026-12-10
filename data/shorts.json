@@ -1,5 +1,516 @@
 [
  {
+  "id": "govt-to-sell-up-to-7-stake-in-sail-through-offer-for-sale-at-d0951",
+  "date": "2026-12-10",
+  "tag": "M&A",
+  "title": "Government sells up to 7% of SAIL at ₹148 a share to raise ₹4,279 crore",
+  "body": "The government is selling up to 7% of Steel Authority of India through an offer for sale at a floor price of ₹148 a share, which could raise about ₹4,279 crore. It will remain SAIL's majority owner even if the whole offer is taken up. The floor price is more than double the ₹64 it set in its last SAIL sale, in 2021.",
+  "why": "Disinvestment by stake sales is how the government funds its budget without giving up control of strategic companies.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The Centre is selling up to 7% of SAIL, India's largest state-owned steelmaker, through an offer for sale (OFS) on the stock exchanges at a floor price of ₹148 a share. If fully subscribed, the sale could raise up to ₹4,279 crore, and the government would still hold a majority.",
+      "The timing follows steady operations: SAIL's hot metal output rose 6% to 1.78 million tonnes and crude steel rose 4% to 1.67 million tonnes, according to BusinessLine."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think about it from the seller's side: an OFS lets the government raise cash quickly from existing shares without new money going to the company. The key choices are size, timing and the floor price."
+     ],
+     "list": [
+      "Price: a floor below the market price attracts bids but leaves money on the table.",
+      "Control: selling slices keeps the government above 50%.",
+      "Signal: big sales can weigh on the share price in the short run."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The government has sold SAIL shares several times through OFS, and the floor price shows how far the stock has moved."
+     ],
+     "bars": {
+      "title": "SAIL offer-for-sale floor prices",
+      "unit": "₹ per share",
+      "items": [
+       [
+        "2013",
+        63
+       ],
+       [
+        "2014",
+        83
+       ],
+       [
+        "2021",
+        64
+       ],
+       [
+        "2026",
+        148
+       ]
+      ],
+      "note": "Sources: Business Standard, Deccan Herald, Mint"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Subscription levels from institutions and retail investors.",
+      "Whether more PSU stake sales follow before March."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "The government is trimming its stake in SAIL again. Here's how an offer for sale works, and why the price matters.",
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The Centre is selling up to 7% of Steel Authority of India (SAIL) through an offer for sale at a floor price of ₹148 a share. At that price, a fully taken-up sale would raise about ₹4,279 crore, and the government would stay SAIL's majority owner.",
+      "It is the latest in a long line of SAIL stake sales. In 2013 the government sold 5.82% at a floor of ₹63; in December 2014 it sold 5% at ₹83; and in January 2021 it sold 10% at ₹64, bringing its stake down from 75% to 65%."
+     ]
+    },
+    {
+     "h": "How an offer for sale works",
+     "p": [
+      "An OFS is a fast auction on the stock exchange. The seller announces a floor price, usually a small discount to the market, and institutions and retail investors bid over one or two days. Money goes to the seller, not the company, so it doesn't fund SAIL's growth; it funds the government's budget. That is different from a follow-on public offer (FPO), where new shares are issued and the company keeps the cash."
+     ]
+    },
+    {
+     "h": "The framework: the seller's three levers",
+     "list": [
+      "Size: selling too much at once floods the market and depresses the price.",
+      "Price: the floor decides demand; too high and the issue fails, too low and taxpayers lose value.",
+      "Timing: sell when the stock and the sector are strong. The ₹148 floor is more than double the 2021 price of ₹64."
+     ]
+    },
+    {
+     "h": "Why keep a majority?",
+     "p": [
+      "SAIL is a strategic asset in steel, a core industry for infrastructure and defence. Staying above 50% lets the government keep control of the board and key decisions while still raising money and widening public ownership, which can improve market discipline and valuation over time."
+     ]
+    },
+    {
+     "h": "If this came up in a case interview",
+     "p": [
+      "'The government wants to raise ₹5,000 crore from a PSU stake. Should it sell now, and how?' Structure: (1) fiscal need and deadline; (2) market conditions — sector outlook, stock momentum, investor appetite; (3) instrument — OFS for speed, strategic sale for a premium, FPO if the company needs capital; (4) risks — under-subscription, price drop, political sensitivity."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Offer for sale (OFS)",
+     "A shareholder selling existing shares on the stock exchange; proceeds go to the seller."
+    ],
+    [
+     "Floor price",
+     "The minimum price at which bids are accepted in an OFS."
+    ],
+    [
+     "Disinvestment",
+     "The government selling part of its stake in state-owned companies."
+    ],
+    [
+     "Follow-on public offer (FPO)",
+     "A listed company issuing new shares; the money goes to the company."
+    ]
+   ],
+   "sources": [
+    [
+     "Business Standard: Govt to sell up to 10% in SAIL via OFS (2021)",
+     "https://www.business-standard.com/amp/article/companies/govt-to-sell-up-to-10-in-sail-via-ofs-may-fetch-rs-2-600-crore-121011301184_1.html"
+    ],
+    [
+     "Kotak Neo: SAIL seeks 5% FPO in FY27",
+     "https://www.kotakneo.com/news/stocks/steel-authority-of-india-sail-5-percent-fpo-fy27/"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "india-canada-trade-deal-decoded-why-delhi-seeks-100-bn-inves-e4f34",
+  "date": "2026-12-10",
+  "tag": "Strategy",
+  "title": "India asks Canada for $100 billion in investment pledges in return for market access",
+  "body": "In trade talks with Canada, India is seeking about $100 billion of investment commitments in exchange for opening its market, mirroring its deal with Europe's EFTA bloc. Both countries want to finish a Comprehensive Economic Partnership Agreement this year, and aim to roughly double two-way trade to $70 billion by 2030 after years of tense relations.",
+  "why": "Linking tariff cuts to investment pledges is a new template in Indian trade deals, and it shapes which sectors benefit.",
+  "image": "",
+  "credit": "",
+  "source": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRS1GamJqc3FPckVfbmFfTDhhOTdzeU14eTNiWHpqa29Pa2xrekJ0RXA1WEVINEhxN1BhcXBHcVpwUmhFeFFTUW1DZDVyYTVqMzgtRjNDMF83M3VRUXZrTWdVR291VWdxajJkWkoyQkdicF9pbjhZWktrNF91dVlUemRTeEpoNVk4bVlXNnJCaVhLRWZkMnZkN2J5djlXZVhSNU12UnVnd19FT1R4RFNKekRZTjRJSU1FODRiTmMwTmVfdnpianVzOTdUMXRZQ0lSdXBUQkVsUmE2Smk2cVgyRXBiZThtRE9RVUJ6SC1GR2JwTXZxTTJ4c3gtdHZEbU3SAYQCQVVfeXFMTy0wYy11bGxoMXhrcUpZdUF6V0JNRlhYMGNXVkx2OTY3Ym9LdXhxSUxkbUg2SzZsN3d2VDRvVmxrQ2pWZDhjOTUxb01yeEozM1EzaDRxdkIyYXJJNU1tQVNXbzVkelg3T2w5YnBUakVycTlGblRQQWJzM3M0LVc2bUhwVDF5cy1vOHc2RTB6blo4WWQ3cDNaTEZDNG9LVEliOUZ3amlWdjdoaHpwbExvc2t2SS1ObW5lY1RnY2FlQ2N2TXNfWEJWeEVMY0czRElveXNsRVNmN3I3TE1FOXpHSWlPUFM4dldJQ2xSbEZRVjl2NXlSZS04M0pmaFd5SkNfSXFGLTc?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "India is seeking around $100 billion in investment commitments from Canada in exchange for wider market access under a planned trade deal, Mint reports.",
+      "The two countries reset ties in March 2026 when Prime Minister Carney visited India, signing a $2.6 billion uranium supply deal and launching talks for a Comprehensive Economic Partnership Agreement (CEPA) that both sides want to conclude this year."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a 'market access for investment' bargain, the model India first used in its EFTA deal. India offers lower tariffs; the partner promises capital and jobs."
+     ],
+     "list": [
+      "India's ask: long-term investment, especially from Canada's large pension funds.",
+      "Canada's ask: tariff cuts for goods like pulses, potash, energy and wood.",
+      "Risk: investment pledges are hard to enforce compared with tariff schedules."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Two-way goods and services trade was about $30.4 billion in 2025, including $11 billion in goods. Canadian pension funds already have roughly $100 billion invested in India, according to Prime Minister Modi."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the CEPA is signed by year-end as planned.",
+      "How investment commitments are written and monitored."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "sagarmala-2-0-gets-cabinet-nod-where-will-8-872-crore-go-who-0b225",
+  "date": "2026-12-10",
+  "tag": "Operations",
+  "title": "Cabinet clears Sagarmala 2.0, a 10-year plan to add 160 MTPA of port capacity",
+  "body": "The Union Cabinet has approved Sagarmala 2.0, a 10-year programme with ₹8,872 crore of central funding. It aims to add 160 million tonnes a year of port capacity, build five port-linked industrial clusters and run 18 island development projects. The first Sagarmala programme has more than 800 projects worth several lakh crore under way.",
+  "why": "Port capacity and coastal logistics drive India's export competitiveness, so this shapes opportunities across shipping, logistics and manufacturing.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/infrastructure/sagarmala-2-0-gets-cabinet-nod-where-will-8-872-crore-go-who-benefits-from-the-10-year-plan-5-key-pillars-explained-11796817638012.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The Cabinet approved Sagarmala 2.0, a 10-year push backed by ₹8,872 crore. Its goals include 160 MTPA of new port capacity, five port-linked industrial clusters and 18 island development projects.",
+      "It builds on the first phase. As of April 2026, Sagarmala was implementing 845 projects worth ₹6.06 lakh crore, with 315 projects worth ₹1.57 lakh crore completed."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Ports are only as good as what connects to them. The cluster approach puts factories next to ports, cutting the cost of moving raw materials in and finished goods out."
+     ],
+     "list": [
+      "Capacity: more berths and cargo handling cut ship waiting times.",
+      "Clusters: industry near ports lowers logistics cost.",
+      "Public money as a catalyst: central funds aim to pull in private investment."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Earlier statements put much larger sums on Sagarmala 2.0, including budgetary support of ₹85,482 crore cited in April 2026, so the approved ₹8,872 crore may cover a narrower set of components."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which ports and states get the five industrial clusters.",
+      "Private investment actually drawn in."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "hyundai-to-set-up-r-d-centre-in-telangana-india-s-second-lar-b6f89",
+  "date": "2026-12-10",
+  "tag": "Strategy",
+  "title": "Hyundai builds India's second-largest carmaker R&D centre in Telangana",
+  "body": "Hyundai is setting up a major R&D centre in Telangana that BusinessLine says will be India's second largest by any carmaker, after Maruti Suzuki's. BusinessLine puts the investment at about ₹6,400 crore. Earlier approvals described a ₹8,528 crore centre with a test track on 675 acres at Zaheerabad, expected to create over 4,000 jobs.",
+  "why": "Moving R&D close to manufacturing shows India becoming a design base, not just an assembly base, for global carmakers.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/hyundai-to-set-up-rd-centre-in-telangana-indias-second-largest-by-any-oem-after-maruti-suzuki/article71796433.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Hyundai is investing around ₹6,400 crore in an R&D centre in Telangana, which BusinessLine says will be India's second largest by any carmaker after Maruti Suzuki.",
+      "Telangana had earlier approved a Hyundai Global Innovation R&D Centre at Zaheerabad, across 675 acres, at ₹8,528 crore, with a test track, pilot line and prototyping. Hyundai said it would create 4,276 jobs. Reports differ on the investment figure."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Apply a location-strategy lens. Carmakers put R&D where engineering talent is deep and cheap, and close to their biggest growth markets."
+     ],
+     "list": [
+      "Talent: Hyderabad has a large engineering workforce.",
+      "Speed: local testing shortens time to launch new models.",
+      "Exports: India is Hyundai's biggest export base after South Korea."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The plan has grown in steps: Hyundai first announced about ₹3,000 crore for a vehicle testing facility, which was scaled up to ₹8,528 crore after engagement with the state."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Groundbreaking and opening dates.",
+      "Whether Telangana also wins a Hyundai car plant."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "fmcg-distributors-body-raises-fresh-concerns-about-quick-com-8eec7",
+  "date": "2026-12-10",
+  "tag": "Market entry",
+  "title": "FMCG distributors renew their fight against quick commerce",
+  "body": "The body representing India's FMCG distributors has raised fresh concerns about quick commerce and sought a full review of how platforms like Blinkit, Zepto and Instamart do business. Distributors say deep discounts and direct deals with brands are squeezing them and small kirana stores. They have already filed complaints with the competition regulator.",
+  "why": "Channel conflict between old distribution and new platforms is reshaping how every consumer brand reaches shoppers.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/consumer-products-body-raises-fresh-concerns-about-quick-commerce-business-model/article71794080.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The All India Consumer Products Distributors Federation (AICPDF) has sought a comprehensive review of quick-commerce companies' business practices and expansion strategies.",
+      "It is a long-running fight. The federation, representing over 4 lakh distributors, has complained to the Competition Commission of India about predatory pricing and to Sebi about loss-making quick-commerce IPOs."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is channel conflict. Brands want the fast growth of quick commerce, but they still depend on distributors to reach millions of kirana stores. Selling cheaper on one channel hurts the other."
+     ],
+     "list": [
+      "Pricing: deep discounts online undercut the price kiranas can charge.",
+      "Disintermediation: brands selling directly to platforms bypass distributors.",
+      "Regulation: questions over FDI rules for inventory-led models."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Distributors told the CCI that Blinkit holds about 40–45% of quick commerce, Zepto 25–30% and Instamart 20–25%."
+     ],
+     "bars": {
+      "title": "Quick-commerce market share (approx., midpoint)",
+      "unit": "%",
+      "items": [
+       [
+        "Blinkit",
+        42.5
+       ],
+       [
+        "Zepto",
+        27.5
+       ],
+       [
+        "Instamart",
+        22.5
+       ]
+      ],
+      "note": "Source: AICPDF submission to CCI, via Outlook Business; midpoints of reported ranges"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any CCI findings on predatory pricing.",
+      "Whether brands adopt uniform pricing across channels."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "cement-prices-come-under-pressure-as-demand-slows-bade2",
+  "date": "2026-12-10",
+  "tag": "Pricing",
+  "title": "Cement prices fall as demand slows and rate hikes bite",
+  "body": "Cement makers are cutting prices as demand slows, with the industry body expecting cuts of ₹10–15 per bag in December. Higher lending rates after the RBI's hikes threaten home-loan demand and real-estate projects, which are cement's biggest users. Cement stocks fell nearly 5% in the first three days of December.",
+  "why": "Cement is a bellwether for construction, so its prices tell you where real estate and infrastructure are heading.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/economy/cement-prices-come-under-pressure-as-demand-slows/article71795722.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Cement prices are under pressure as demand slows, BusinessLine reports, with higher lending rates expected to raise home-loan costs and constrain real-estate projects.",
+      "The industry association expects prices to fall by ₹10–15 per 50 kg bag across India in December, and companies in western India cut prices by about ₹10 a bag from 1 December."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Cement is a regional commodity with high fixed costs. When demand dips, producers cut prices to keep plants running, which hurts margins across the industry."
+     ],
+     "list": [
+      "Demand drivers: housing, infrastructure, commercial building.",
+      "Utilisation: idle capacity pushes prices down.",
+      "Costs: fuel and freight decide who survives a price war."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Investors reacted quickly: the NIFTY Cement index lost 4.8% in the first three trading days of December 2026."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Government infrastructure spending before March.",
+      "Whether prices recover in the peak construction season."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "layoffs-bite-again-why-is-spotify-cutting-5-workforce-inside-e15f1",
+  "date": "2026-12-10",
+  "tag": "Crisis",
+  "title": "Spotify cuts 400 jobs, 5% of staff, to reshape for the AI era",
+  "body": "Spotify is cutting about 400 jobs, or 5% of its workforce, as it restructures for AI and fights piracy, with another 250 roles possibly affected in 2027. It is the streaming company's latest cut after a 6% reduction in January 2023 and a 17% cut of about 1,500 jobs in December 2023.",
+  "why": "It shows how tech firms are using AI to rethink their cost base even when the business is growing.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/layoffs-bite-again-why-is-spotify-cutting-5-workforce-inside-streaming-giant-s-push-to-reshape-operations-for-ai-era-11796838655885.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Spotify is cutting 400 jobs, about 5% of its workforce, as it restructures for an AI-driven era and deals with piracy concerns. Further changes could affect 250 more roles in 2027 as it consolidates operations.",
+      "This follows earlier rounds: a 6% cut in January 2023 and a 17% cut, about 1,500 jobs, in December 2023, when CEO Daniel Ek said the company needed to be leaner."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Look at operating leverage: once a platform reaches scale, revenue can grow faster than headcount. AI tools for coding, support and content operations make that gap wider."
+     ],
+     "list": [
+      "Cost base: fewer people per unit of revenue.",
+      "Reinvestment: savings can fund AI features.",
+      "Risk: cutting too deep can slow product development."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Spotify's job cuts as a share of its workforce:"
+     ],
+     "bars": {
+      "title": "Spotify workforce cuts",
+      "unit": "% of staff",
+      "items": [
+       [
+        "Jan 2023",
+        6
+       ],
+       [
+        "Dec 2023",
+        17
+       ],
+       [
+        "Dec 2026",
+        5
+       ]
+      ],
+      "note": "Sources: AP, Bloomberg, Mint"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Margin trends in the next quarterly results.",
+      "Which functions see the 2027 changes."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "51-lakh-indians-can-now-afford-1-crore-home-emis-but-why-do-16522",
+  "date": "2026-12-10",
+  "tag": "Pricing",
+  "title": "51 lakh Indians can afford a ₹1 crore home loan, but prices still block buyers",
+  "body": "The number of Indians who can afford the EMI on a ₹1 crore home loan has risen to 51 lakh in 2026, up 13 lakh from 38 lakh in 2023. But rising property prices and large down payments still keep many out. In Mumbai, buyers need about 69% of household income for EMIs, well above the 50% considered affordable.",
+  "why": "It's a clean example of sizing a market: who can afford the product versus who can actually buy it.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/infrastructure/51-lakh-indians-can-now-afford-1-crore-home-emis-but-why-do-property-prices-remain-a-hurdle-11796819402003.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The number of Indians who can afford EMIs on a ₹1 crore home loan rose to 51 lakh in 2026, from 38 lakh in 2023, Mint reports.",
+      "Yet buying remains hard. Property prices keep rising and down payments are large. Knight Frank found Mumbai the least affordable market, with EMIs taking about 69% of household income in H1 2026."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a funnel in market sizing. The addressable market (people who can afford the EMI) is not the same as the serviceable market (people who also have the down payment and find a suitable home)."
+     ],
+     "list": [
+      "Income: rising salaries widen the top of the funnel.",
+      "Down payment: often 10–20% of the price, a big barrier.",
+      "Rates: December's RBI hike makes EMIs dearer again."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Ticket sizes are rising: SBI's average home loan is now about ₹51 lakh, up from ₹35–40 lakh two years ago, and loans above ₹1 crore are roughly a fifth of disbursals."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Housing sales after the rate hikes.",
+      "Developer pricing and discounts in early 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "trai-chief-no-entry-barriers-for-foreign-satcom-players-76aee",
   "date": "2026-12-10",
   "tag": "Market entry",
@@ -36,19 +547,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/us-to-loan-hawaiian-electric-3-billion-for-grid-upgrades-11796841361086.html",
-  "auto": true
- },
- {
-  "id": "layoffs-bite-again-why-is-spotify-cutting-5-workforce-inside-e15f1",
-  "date": "2026-12-10",
-  "tag": "Crisis",
-  "title": "Layoffs bite again! Why is Spotify cutting 5% workforce? Inside streaming giant’s push to reshape operations for AI era",
-  "body": "Spotify is cutting 400 jobs, or 5% of its workforce, as it restructures amid AI-driven changes and piracy concerns. Further changes could affect 250 roles in 2027, while the company consolidates operations across key global hubs.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/layoffs-bite-again-why-is-spotify-cutting-5-workforce-inside-streaming-giant-s-push-to-reshape-operations-for-ai-era-11796838655885.html",
   "auto": true
  },
  {
@@ -91,19 +589,6 @@
   "auto": true
  },
  {
-  "id": "india-canada-trade-deal-decoded-why-delhi-seeks-100-bn-inves-e4f34",
-  "date": "2026-12-10",
-  "tag": "Strategy",
-  "title": "India-Canada trade deal decoded: Why Delhi seeks $100 bn investment commitments in exchange for greater market access",
-  "body": "India-Canada trade deal decoded: Why Delhi seeks $100 bn investment commitments in exchange for greater market access",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRS1GamJqc3FPckVfbmFfTDhhOTdzeU14eTNiWHpqa29Pa2xrekJ0RXA1WEVINEhxN1BhcXBHcVpwUmhFeFFTUW1DZDVyYTVqMzgtRjNDMF83M3VRUXZrTWdVR291VWdxajJkWkoyQkdicF9pbjhZWktrNF91dVlUemRTeEpoNVk4bVlXNnJCaVhLRWZkMnZkN2J5djlXZVhSNU12UnVnd19FT1R4RFNKekRZTjRJSU1FODRiTmMwTmVfdnpianVzOTdUMXRZQ0lSdXBUQkVsUmE2Smk2cVgyRXBiZThtRE9RVUJ6SC1GR2JwTXZxTTJ4c3gtdHZEbU3SAYQCQVVfeXFMTy0wYy11bGxoMXhrcUpZdUF6V0JNRlhYMGNXVkx2OTY3Ym9LdXhxSUxkbUg2SzZsN3d2VDRvVmxrQ2pWZDhjOTUxb01yeEozM1EzaDRxdkIyYXJJNU1tQVNXbzVkelg3T2w5YnBUakVycTlGblRQQWJzM3M0LVc2bUhwVDF5cy1vOHc2RTB6blo4WWQ3cDNaTEZDNG9LVEliOUZ3amlWdjdoaHpwbExvc2t2SS1ObW5lY1RnY2FlQ2N2TXNfWEJWeEVMY0czRElveXNsRVNmN3I3TE1FOXpHSWlPUFM4dldJQ2xSbEZRVjl2NXlSZS04M0pmaFd5SkNfSXFGLTc?oc=5",
-  "auto": true
- },
- {
   "id": "jewellery-startup-cleora-raises-2-crore-in-pre-seed-funding-f4ae7",
   "date": "2026-12-10",
   "tag": "Strategy",
@@ -114,45 +599,6 @@
   "credit": "",
   "source": "The Times of India",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnE1VEEwZXJrS0QxNDduSlZremRfQml1NzFZNWZVa3NESElLWC1pM181Z09oQnI1UUZUM1ItT2NVVFNQUUtmdjBSS3JLT3lBbFY0QnhIWmtsQTFhcUd4dmpvRzFzaklvSmxmRlpCeHI1TTFGS3JFaVluU0l5SjJDc2tneWNDelJTN21Nb1JCM19sS2tIc1pkVkI5Z1ZjUGJCNzBQSXh3R3F4MGRQRFBiR2xTMks1S3M1S1pONFhsVWxzaFFoMnkyelRPd3dKekXSAdQBQVVfeXFMT3c2Q3M4aXFKRkpNa1QxZ2NfQzdFbTFJaUt5M0JLRW11UzR1TXdCYkppRXp1SEc1Z3A3WVJDRDdYZ2p4SjFtSjZaajFwdFFDajlzclFORU9yb1pCSmZoNnJYMF9LaVhUMzY2aE0xNzdPdGNJZ1NidjlENUhEM00yUURnWU1mYjVNcXl0VTROVmxkbEFnUHI4MUtGMjJTZmFQSjR4QldBakl0bG9XXzUySzh5TVIza3psdTUybFV4amFjS1FfVGw3X1Q3c0dNbUZoYkZkc3k?oc=5",
-  "auto": true
- },
- {
-  "id": "centre-to-sell-up-to-7-stake-in-sail-through-ofs-at-148-shar-7de15",
-  "date": "2026-12-10",
-  "tag": "M&A",
-  "title": "Centre to sell up to 7% stake in SAIL through OFS at ₹148/share; eyes ₹4,279 crore",
-  "body": "Centre to sell up to 7% stake in SAIL through OFS at ₹148/share; eyes ₹4,279 crore",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Fortune India",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY1dtWXdicTdORmxmNHFxX0N0RTRuM0d3c3ZHWkdYNW93VnlpajhDTUU2RnRNMEdNR19qa2YxZlBsdHhkSUlncVRGLVN2dFlQT2VlS2RRTnk3Tk5yLXF0ZFI1eVVyVkxKVDZlOWExUmtBR2FCQWc3TjRyUzVtZ29tZF9OZnRIQkpQa3daWmloZDRUeGpmN3F6ZUpzM3BxeFpDcVExekFUSlVVSFZKeHlrWWZDbk5Mc1BkZE1rN9IBygFBVV95cUxQRjRKYmxLWjFNZEFhdXlBOEdPTkRQYmZpaUZKT05pemtoZ2ZaOG55SWg5WFh3WS1nWlRJSk5rV3dJQklXb3RMNHFySTdqZ1p1WlFpaXRYUmJrTlVHbk9sVmJJMlRKemhIQlVma0phTzBZRXdDdmluR3JkbXNLTlRXRFp6QTlYbnVVUXY2SlZzV2ptbzBsYVA3OGR3cGs3Z241UGtyakRKVC1Edm1uYVRqdVQ2aXh2T3BiczJIa05kYllPQTRwRFJTWURB?oc=5",
-  "auto": true
- },
- {
-  "id": "govt-to-sell-up-to-7-stake-in-sail-through-offer-for-sale-at-d0951",
-  "date": "2026-12-10",
-  "tag": "M&A",
-  "title": "Govt to sell up to 7% stake in SAIL through offer for sale at ₹148 per share",
-  "body": "The sale could fetch up to ₹4,279 crore, with the government retaining a majority stake in the steelmaker even if the full 7% offer is subscribed.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html",
-  "auto": true
- },
- {
-  "id": "cement-prices-come-under-pressure-as-demand-slows-bade2",
-  "date": "2026-12-10",
-  "tag": "Pricing",
-  "title": "Cement prices come under pressure as demand slows",
-  "body": "DOMINO EFFECT. Rise in lending rates will lead to an increase in home loans, further constraining real estate projects",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/economy/cement-prices-come-under-pressure-as-demand-slows/article71795722.ece",
   "auto": true
  },
  {
@@ -169,32 +615,6 @@
   "auto": true
  },
  {
-  "id": "airpro-technology-india-q2-results-b586f",
-  "date": "2026-12-10",
-  "tag": "Strategy",
-  "title": "AIRPRO TECHNOLOGY INDIA Q2 Results",
-  "body": "AIRPRO TECHNOLOGY INDIA Q2 Results",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTXlPY1pPSlhBSmozb0txQzZPUmhqMFRISERyRGczZWNQaXVPNWZvMkg1cFZpY1pTczJualBxV0FObUU0RUR6RF9TWTJTbDlfYUtwaHU5TUh6TExMU3hSOE1HODhSdjF5TEJPamNHMlF2OVRCQWpYT1ZQVnpodFJ5VnBxSG5pRjRsWjlhUm9TdE9jdw?oc=5",
-  "auto": true
- },
- {
-  "id": "centre-to-offload-up-to-7-stake-in-sail-2b0ff",
-  "date": "2026-12-10",
-  "tag": "M&A",
-  "title": "Centre to offload up to 7% stake in SAIL",
-  "body": "Hot metal production rose by 6% to 1.78 MT, while crude steel production increased by 4% to 1.67 MT",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/centre-to-offload-up-to-7-stake-in-sail/article71796711.ece",
-  "auto": true
- },
- {
   "id": "who-is-neha-bansal-lenskart-co-founder-beats-nykaa-s-falguni-04fa5",
   "date": "2026-12-10",
   "tag": "Strategy",
@@ -205,19 +625,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/people/who-is-neha-bansal-lenskart-co-founder-beats-nykaa-s-falguni-nayar-as-company-hits-rs-1-18l-cr-valuation-11796829632494.html",
-  "auto": true
- },
- {
-  "id": "tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shar-1cc71",
-  "date": "2026-12-10",
-  "tag": "Strategy",
-  "title": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
-  "body": "Tata Trusts’ opposition and ongoing legal challenges loom over timing, as the group hires a CFO-led team and engages banks to prepare a potential listing plan",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece",
   "auto": true
  },
  {
@@ -234,19 +641,6 @@
   "auto": true
  },
  {
-  "id": "hyundai-to-set-up-r-d-centre-in-telangana-india-s-second-lar-b6f89",
-  "date": "2026-12-10",
-  "tag": "Strategy",
-  "title": "Hyundai to set up R&D centre in Telangana, India’s second largest by any OEM, after Maruti Suzuki",
-  "body": "The company is investing around ₹6,400 crore in this centre, creating jobs for thousands of youth in the State",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/hyundai-to-set-up-rd-centre-in-telangana-indias-second-largest-by-any-oem-after-maruti-suzuki/article71796433.ece",
-  "auto": true
- },
- {
   "id": "french-syrup-maker-monin-pours-400-crore-into-new-telangana-73848",
   "date": "2026-12-10",
   "tag": "Operations",
@@ -260,19 +654,6 @@
   "auto": true
  },
  {
-  "id": "centre-to-sell-up-to-7-stake-in-sail-sets-ofs-floor-price-at-918af",
-  "date": "2026-12-10",
-  "tag": "M&A",
-  "title": "Centre to sell up to 7% stake in SAIL, sets OFS floor price at Rs 148 per share",
-  "body": "Centre to sell up to 7% stake in SAIL, sets OFS floor price at Rs 148 per share",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Today",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVB0S2tXVUUyRVNmRmM3eVBDMk11RkxheVBlWXoyMTZQN0Q0SnRZWXlyOUIwTnZ6VjFOYXh6bHpHLVczZEZPb19QVVhEcC16UjIxSlpBb1BSamZmZnpxbHlsVGtKVHkxU010aFRENWV3RUVTU21zcF9MNkJ0MVpnZmFsVWhuVllZVHRQdldpd2xEcUprQkowMGhVNG52R3FkX0FxMEx2LXQycmZmQ3lTSjMtVW9MbHV0aWFEWlF4NlotaW5ZemxwWk9XZFBkWkM1WnNyZ9IB2gFBVV95cUxNdzZUWE9fQ3ZHdW0zTjRJeTlTbUNmdzZkZlE2YkNDYlBGYjFJbEFnSXJzejFUSnQzMHB6S1h1di1zRmJBTnBjWG5oS01zNFdRbE5YQ3F3a3JPb3puSmpXSWJ5UjB2WDJjdE9nY0R5TEFJZmsxV3FlTTJreHhKVzFWNF9Jdl9yMERCSFVpZ0plVGZiZWxnQllfM1I1WmU2SkNyOXlyU3RtdUczUm5QZXl2VjNGN2UxcFgtVndJd1lHaHZndzBEM1V4ajB5amlpRlNLajNlSGRzb0tadw?oc=5",
-  "auto": true
- },
- {
   "id": "ashok-leyland-partners-mobilane-to-expand-ev-truck-charging-9b095",
   "date": "2026-12-10",
   "tag": "Market entry",
@@ -283,32 +664,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/ashok-leyland-partners-mobilane-to-expand-ev-truck-charging-network/article71796113.ece",
-  "auto": true
- },
- {
-  "id": "us-fed-meeting-rate-hike-outcome-announcement-speech-when-an-fb03b",
-  "date": "2026-12-10",
-  "tag": "Pricing",
-  "title": "US Fed meeting rate hike outcome announcement speech: When and where to watch LIVE in India; check platform, IST timings",
-  "body": "US Fed meeting rate hike outcome announcement speech: When and where to watch LIVE in India; check platform, IST timings",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUmxORF9uS2dwVWs0NkhCOW1jUEZjU08zNXlHb2NicnBreG9XcUhaSVdQNjNURGtrTjN6dzNXOC0wdmJUS09qZGFBNExoQWtBbUVndzkzV0FjQVl1YmJsTG5zTV9NWF9NbGFjYWRPUEI5QjF1Vk5mMl90MHdkOGtWNHN1LURfdW5GeUxGeV9FY1pUaDFmT1VaU1ZRd1FxSXB6SjlvUFNtVkU3SEd2SnU4UkZmRklfc1RYTWNsZ1FoNEc0Y1h5QU5JeTh5WTdFSE5JcjB1cndTMjc0MWplRFNKWkpLaW1hNWxBOTlydEtlNVFXd2llTU85WjkzdjgtLTd0cEdxWU1sMHljU0tOeHk5QWtpUkYzd9IBmwJBVV95cUxNVEhHRGxCMEMyVzMyWkRZTHhTYV9rMF8tVmNRZHdpMnFhTC1RMFRVOVcwX0ZoNmI3bGhWekxJd25xejhGVlA2d05sb2g2QkJ6Rm84UHBuSV9EbFRVUWpuMTEyb0pVVWstODFVN2F2bFlTNmx1ZkR6ZzRFeFNnaDRKV3J5RXR5Wjc2WUVJSnFWM2xOTlYyRXVzYlZWNUJFNGRBNUxLWmZzUnBQSXZLMjg2OUhPMy1OcnZRYmltUldrT3NndGNKbENZeWgzQjd0UXd0UkctZDRla2ZURHlPbnVzMDl5d3VqUXBQaWNiNF8tNGJvYlFKLUlGS1NrWDBSQ3h6cy1tQkxjdkY0TldWbVlhandjOFVwMmplS3Jv?oc=5",
-  "auto": true
- },
- {
-  "id": "fmcg-distributors-body-raises-fresh-concerns-about-quick-com-8eec7",
-  "date": "2026-12-10",
-  "tag": "Market entry",
-  "title": "FMCG distributors’ body raises fresh concerns about quick commerce business model",
-  "body": "The federation has sought a comprehensive review of the business practices and expansion strategies adopted by quick commerce companies",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/consumer-products-body-raises-fresh-concerns-about-quick-commerce-business-model/article71794080.ece",
   "auto": true
  },
  {
@@ -338,32 +693,6 @@
   "auto": true
  },
  {
-  "id": "51-lakh-indians-can-now-afford-1-crore-home-emis-but-why-do-16522",
-  "date": "2026-12-10",
-  "tag": "Pricing",
-  "title": "51 lakh Indians can now afford ₹1 crore home EMIs, but why do property prices remain a hurdle?",
-  "body": "The number of Indians who can afford EMIs on a ₹1 crore home loan rose by 13 lakh to 51 lakh in 2026, from 38 lakh in 2023. However, rising property prices and down payment hurdles continue to limit homeownership, according to NoBroker's report.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/infrastructure/51-lakh-indians-can-now-afford-1-crore-home-emis-but-why-do-property-prices-remain-a-hurdle-11796819402003.html",
-  "auto": true
- },
- {
-  "id": "sagarmala-2-0-gets-cabinet-nod-where-will-8-872-crore-go-who-0b225",
-  "date": "2026-12-10",
-  "tag": "Operations",
-  "title": "Sagarmala 2.0 gets Cabinet nod: Where will ₹8,872 crore go? Who benefits from the 10-year plan? 5 key pillars explained",
-  "body": "The 10-year push aims to add 160 MTPA of port capacity, build five port-linked industrial clusters, and roll out 18 island development projects.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/infrastructure/sagarmala-2-0-gets-cabinet-nod-where-will-8-872-crore-go-who-benefits-from-the-10-year-plan-5-key-pillars-explained-11796817638012.html",
-  "auto": true
- },
- {
   "id": "india-s-data-centre-infrastructure-companies-raise-1-6-billi-f4991",
   "date": "2026-12-10",
   "tag": "Strategy",
@@ -374,19 +703,6 @@
   "credit": "",
   "source": "Fortune India",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0VDWmpUVzdGU1JzLVNwNzNEOWhNOG16ZldXQlJlQTJrOHlMWEEtSm4ydVpuX3pGa3VyNFdCdS1XNDdsek5XYVBKU2dmMEVQeUZOd0M4LVJ4QUpmOWtySWZyckNLUTVXWjk0SXFrNTRQZm9ua3lGWlVhWklUZXh2dW1RdG9iRFNHSFo5YnVQeFhSQmNqWXNaRlc5d0VMNE92YjhCbldMVW1GWXA5V1AtaTQ2MGQ4NXdsTzROQi1XUGtCTlHSAdABQVVfeXFMTmFwX0o3MXByYlZtT0ZRUUdtendTZy1KRFNFbHViR2JqdzBfM2dnTGltY2tOR1AxU1ZvdTNuT1hwWHFsUFZRRHdaVkhzdVp6UTdwYTcwSXlaclI1ZDdoZndpd1dSZk4wQ3preXJJSVZOY0lXRktkMkwwMFpYZWV2YnFtdzBqZFo5MmZ4ZkxXV0hfcjZlUVhEODNhbWRYbFFLZVJFUTJObU5RWDI3Mm05aWYwZ3dpa3QtREhmWWpoaWZiems5azZtVGJfSDYzWkUtcQ?oc=5",
-  "auto": true
- },
- {
-  "id": "how-us-fed-rate-hike-decision-may-impact-silver-prices-in-in-00071",
-  "date": "2026-12-10",
-  "tag": "Pricing",
-  "title": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
-  "body": "How US Fed rate hike decision may impact silver prices in India: 4 scenarios decoded by experts | Explained",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSDZLWlZCZXZleXlQSnN3V0dYaTAwVlY5b0JLNnlfM3J5U244YktHSHg0cGNDMjJTcDhDbFg1WmFfMUVYaXFneTI3TDVocWV3QjVLSjBOQzRRWWVaTS0tRnoyVFludlJycUhhQ1g3ZjBoNWJXRVg3QVZlLUR6Mlh5bjZ1eHFFUHgyX05sZ1BLbEQwekV1N0ZPLTZndGdjYjd1MTVYUzZnYS1meThSaWtMNXh5dDRiV2ZTOGZOSUdNcUtyb0RLMWVVdlFpUlFBMW5FdUhIdjByeXgxbGFFOVEyWTRpdWJndy01amlIVWxNMUVaT0dudWxDY3QwNUc?oc=5",
   "auto": true
  },
  {
