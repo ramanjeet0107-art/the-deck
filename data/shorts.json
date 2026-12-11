@@ -1,5 +1,517 @@
 [
  {
+  "id": "jsw-closer-to-majority-control-of-mg-motor-india-c5403",
+  "date": "2026-12-11",
+  "tag": "M&A",
+  "title": "JSW overtakes SAIC to become the largest owner of MG Motor India",
+  "body": "JSW Group will raise its stake in JSW MG Motor India to 47.5%, while China's SAIC Motor drops to 38.7% from 49%, subject to government approvals. It makes JSW the biggest shareholder of the carmaker behind the Windsor EV. India's limits on Chinese investment have pushed SAIC to hand over control step by step since 2023.",
+  "why": "It's a live case of how geopolitics and FDI rules can reshape ownership of a foreign company's local business.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/jsw-closer-to-majority-control-of-mg-motor-india/article71800721.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "JSW and China's SAIC Motor jointly announced that JSW's stake in JSW MG Motor India will rise to 47.5%, while SAIC's falls to 38.7% from 49%. The change needs government and regulatory approval.",
+      "The joint venture took shape after India tightened rules in 2020 on investment from countries sharing a land border. SAIC brought in Indian investors in 2023, with JSW taking 35%, and in May 2026 Reuters reported SAIC would sell roughly 10% more to JSW."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think of it as a staged exit-and-entry. SAIC keeps access to India's car market and earns money from its technology, while JSW gradually gains control of a ready-made car business with a brand, plant and dealer network."
+     ],
+     "list": [
+      "Regulation: Chinese FDI curbs limit SAIC's ability to invest more.",
+      "Control: JSW moves closer to steering strategy and product plans.",
+      "Capability: SAIC still supplies platforms and EV technology."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "After the deal, roughly 13.8% stays with Indian financial institutions, dealers and employees (our calculation from the two announced stakes)."
+     ],
+     "share": {
+      "title": "JSW MG Motor India ownership after the deal",
+      "unit": "%",
+      "items": [
+       [
+        "JSW Group",
+        47.5
+       ],
+       [
+        "SAIC Motor",
+        38.7
+       ],
+       [
+        "Others",
+        13.8
+       ]
+      ],
+      "note": "Source: BusinessLine; 'Others' is the remainder"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Government approval of the stake change.",
+      "Whether JSW eventually crosses 50% for outright control."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "India's rules on Chinese investment have turned MG Motor India into a JSW-led company in three years. Here's how a foreign carmaker hands over control without leaving.",
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "JSW Group and SAIC Motor announced that JSW's stake in JSW MG Motor India will rise to 47.5% and SAIC's will fall from 49% to 38.7%, subject to approvals. JSW becomes the single largest shareholder of the carmaker that sells MG cars, including the Windsor EV.",
+      "Under the JSW-led JV, MG retail registrations rose 10.8% year on year to 74,522 cars in January–November 2026, according to VAHAN data."
+     ]
+    },
+    {
+     "h": "How we got here",
+     "p": [
+      "SAIC entered India in 2019 by taking over General Motors' Halol plant in Gujarat. In 2020, India required government approval for investments from neighbouring countries, which left MG's expansion plans stuck. SAIC's answer was to bring in Indian owners: in 2023 JSW agreed to buy 35%, with Indian financial institutions, dealers and employees taking another 16%. Now JSW takes more of SAIC's share."
+     ]
+    },
+    {
+     "h": "The framework: joint venture control",
+     "list": [
+      "Ownership vs control: the largest shareholder usually leads the board, even below 50%.",
+      "Contribution: SAIC brings platforms and EV technology; JSW brings capital, local access and political comfort.",
+      "Exit options: SAIC can keep earning through licensing and parts supply as its stake shrinks.",
+      "Conflict risk: JSW is also building its own car brand, which may compete with MG over time."
+     ]
+    },
+    {
+     "h": "Why JSW wants it",
+     "p": [
+      "JSW is a steel, energy and infrastructure group trying to build an automotive business. Buying into MG gives it an existing plant, a dealer network and EV products immediately, which would take years to build from scratch. Increasing its stake gives it more say over new models and investment."
+     ]
+    },
+    {
+     "h": "If this came up in a case interview",
+     "p": [
+      "'A foreign carmaker faces local investment curbs. Should it sell control to a local partner?' Structure: (1) regulatory constraints and how long they'll last; (2) value of staying — market size, technology fees; (3) partner fit — capital, distribution, conflicts; (4) deal design — staged stake sale, technology licence, exit rights. Recommend a path, and name the biggest risk."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Joint venture (JV)",
+     "A company owned by two or more partners who share control and profits."
+    ],
+    [
+     "Press Note 3",
+     "India's 2020 rule requiring approval for investment from countries sharing a land border."
+    ],
+    [
+     "Stake dilution",
+     "A shareholder's percentage falling because it sells shares or new shares are issued."
+    ],
+    [
+     "Technology licence",
+     "Permission to use another company's technology in return for fees."
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar Professional: SAIC plans to divest another 10% in Indian JV",
+     "https://www.autocarpro.in/news/chinas-saic-plans-to-divest-another-10-percent-stake-in-indian-jv-to-partner-jsw-132837?amp=1"
+    ],
+    [
+     "Autocar Professional: SAIC stake dilution on track for 2026",
+     "https://www.autocarpro.in/news/saic-stake-dilution-in-jsw-mg-motor-india-on-track-for-completion-in-2026-parth-jindal-136366"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-chall-0b839",
+  "date": "2026-12-11",
+  "tag": "Strategy",
+  "title": "DeepSeek targets a $250 billion IPO valuation, triple its last price",
+  "body": "China's DeepSeek is aiming for a valuation of about $250 billion when it lists, nearly three times what investors valued it at in October, Mint reports. The AI lab, known for cheap but powerful models, went from a rumoured $10 billion in April to about $71–74 billion in pre-IPO rounds. It plans to list on Shanghai's STAR Market.",
+  "why": "It's a vivid example of how momentum and scarcity can drive valuations far ahead of revenue.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "DeepSeek is targeting a $250 billion valuation for its IPO, almost three times its October valuation, driven by its premium AI models and growing institutional adoption.",
+      "The rise has been steep. DeepSeek raised about $7.4 billion in June at a valuation above $50 billion in its first outside round, then negotiated a further round at around $71–74 billion, and is preparing to list on Shanghai's STAR Market."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Ask what the valuation must assume. At $250 billion, investors are betting on huge future profits. Reported revenue is near $500 million, so the price implies hundreds of times current sales."
+     ],
+     "list": [
+      "Scarcity: few listed pure-play AI labs exist, especially in China.",
+      "Narrative: low-cost models that rival US leaders.",
+      "Risk: competition, export controls on chips, and thin revenue."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "DeepSeek's valuation markers in 2026:"
+     ],
+     "line": {
+      "title": "DeepSeek valuation markers",
+      "unit": "$ billion",
+      "points": [
+       [
+        "Apr (rumour)",
+        10
+       ],
+       [
+        "Jun (round)",
+        52
+       ],
+       [
+        "Jul (pre-money talks)",
+        71
+       ],
+       [
+        "IPO target",
+        250
+       ]
+      ],
+      "note": "Sources: 36Kr, Forbes via Forex.com, Bloomberg via TechCrunch, Mint"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether regulators approve a STAR Market listing at that size.",
+      "Revenue disclosures in the IPO filing."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "vedanta-to-invest-80-000-crore-in-rajasthan-for-hindustan-zi-70223",
+  "date": "2026-12-11",
+  "tag": "Strategy",
+  "title": "Vedanta commits ₹80,000 crore in Rajasthan to double Hindustan Zinc's output",
+  "body": "Vedanta is investing ₹80,000 crore in Rajasthan to expand Hindustan Zinc, aiming to double its refined metal capacity to 2 million tonnes a year and silver to 1,500 tonnes over three to five years. The company says it would become the world's largest zinc and silver producer, and expects over 2 lakh jobs and 500 MSMEs to benefit.",
+  "why": "Big capacity bets at near-full utilisation show how a market leader tries to lock in scale before rivals.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/vedanta-to-invest-80000-crore-in-rajasthan-for-hindustan-zinc-expansion/article71800014.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Vedanta will invest ₹80,000 crore in Rajasthan for Hindustan Zinc's expansion, BusinessLine reports, above its ₹1 lakh crore commitment from last year. Hindustan Zinc's board approved the plan, called HZL 2.0, in November.",
+      "The plan targets 2 million tonnes a year of refined metal capacity and 1,500 tonnes a year of silver, with new zinc and lead smelters and matching mine and mill expansion. The company also says it will set up a Zinc Industrial Park in Bhilwara."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "When a plant runs near full capacity, growth needs new capacity. Hindustan Zinc ran at about 92% utilisation in FY26, so volume growth depends on building more."
+     ],
+     "list": [
+      "Scale: becoming the world's largest producer can lower unit costs.",
+      "Integration: mines, mills and smelters expanded together.",
+      "Risk: metal prices can fall before new capacity comes online."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The ₹80,000 crore plan is large next to the company's annual cash generation."
+     ],
+     "bars": {
+      "title": "Hindustan Zinc: expansion vs FY26 cash",
+      "unit": "₹ crore",
+      "items": [
+       [
+        "Expansion plan (3–5 yrs)",
+        80000
+       ],
+       [
+        "Operating cash flow FY26",
+        17008
+       ],
+       [
+        "Profit after tax FY26",
+        13832
+       ]
+      ],
+      "note": "Source: DSIJ, Nov 2026"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How the expansion is funded alongside dividends.",
+      "Zinc and silver prices as capacity comes online."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "india-us-launch-energy-security-partnership-ahead-of-modi-s-ae0d5",
+  "date": "2026-12-11",
+  "tag": "Market entry",
+  "title": "India and the US launch an Energy Security Partnership before Modi's visit",
+  "body": "India and the US have formally launched an Energy Security Partnership to deepen energy trade and investment ahead of Prime Minister Modi's US visit. The two sides plan to finalise three agreements, on coal gasification, strategic oil reserves and methane hydrates, covering both traditional fuels and new energy technologies.",
+  "why": "Energy deals shape India's import mix and open opportunities for companies in oil, gas and clean-energy technology.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/energy/india-us-launch-energy-security-partnership-ahead-of-modis-visit/articleshow/136639885.cms",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The US and India formally launched an Energy Security Partnership to expand bilateral energy trade and investment.",
+      "Under it, the two countries plan to finalise three agreements covering coal gasification, strategic petroleum reserves and methane hydrates, Mint reports."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Look at it through supply diversification. India imports most of its oil and gas, so more suppliers and stored reserves reduce the risk of price shocks and disruptions."
+     ],
+     "list": [
+      "Oil reserves: stockpiles cushion supply shocks.",
+      "Coal gasification: turns domestic coal into cleaner fuels and chemicals.",
+      "Methane hydrates: a long-term, still-experimental gas source."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The partnership has three named agreement areas so far; financial values have not been disclosed."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Signed agreements during Modi's US visit.",
+      "US LNG and crude purchase commitments by Indian companies."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "spicejet-extends-flight-suspension-by-a-week-investor-search-1ae72",
+  "date": "2026-12-11",
+  "tag": "Crisis",
+  "title": "SpiceJet extends its flight suspension to 17 December as funding eludes it",
+  "body": "SpiceJet has extended its suspension of scheduled passenger flights by another week, to 17 December, after failing to secure funding or give the aviation regulator a workable revival plan. The airline reported a ₹1,843 crore loss for FY26, and its auditors had already questioned its ability to keep operating.",
+  "why": "When an airline stops flying, it loses slots, staff and customer trust fast, which makes every week of delay harder to recover from.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/spicejet-extends-flight-suspension-by-a-week-investor-search-remains-elusive-11796910358402.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "SpiceJet extended its suspension of scheduled flights by a week to 17 December, having been unable to secure new funding or present a viable revival plan to the aviation regulator.",
+      "The airline had already suspended flights until 10 December. It posted a ₹1,843 crore loss in FY26, and its auditors issued a disclaimer of opinion citing funding and operational concerns."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use a turnaround lens: stabilise cash, fix operations, then grow. SpiceJet is stuck at step one; without fresh money, it can't restart flights, and without flights, it earns no cash."
+     ],
+     "list": [
+      "Liquidity: investors want a plan before they fund.",
+      "Assets at risk: airport slots and leased planes can be lost.",
+      "People: pilots and crew may leave for rivals."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "SpiceJet lost 38 paise for every rupee of revenue in FY26, a sign of how deep the funding gap is."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether an investor commits before 17 December.",
+      "Regulator action on SpiceJet's slots and licence."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "average-smartphone-price-goes-up-even-as-retailers-report-de-d6ea2",
+  "date": "2026-12-11",
+  "tag": "Pricing",
+  "title": "Smartphone prices rise even as post-Diwali sales slow",
+  "body": "A survey of retailers finds 67% saw higher average smartphone selling prices, while 54% reported a slowdown in sales after Diwali. Rising device costs are pushing prices up, and buyers are delaying upgrades. It points to a market where value grows through premium phones even as the number of units sold stalls.",
+  "why": "Rising prices with falling volumes is a classic premiumisation pattern that changes how brands and retailers plan.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/info-tech/average-smartphone-price-goes-up-even-as-retailers-report-decline-in-post-diwali-sales/article71799091.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "According to a retailer survey reported by BusinessLine, 67% of retailers saw higher average selling prices for smartphones.",
+      "At the same time, 54% reported a post-Diwali sales slowdown, citing rising device costs and consumers delaying upgrades."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Separate value from volume. Market value equals units times average price; if price rises while units fall, revenue can hold up even as fewer people buy."
+     ],
+     "list": [
+      "Premiumisation: buyers who do purchase are choosing costlier phones.",
+      "Upgrade cycles: longer cycles shrink annual volumes.",
+      "Retail impact: fewer footfalls mean higher costs per sale."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Two in three retailers report higher selling prices, but more than half see weaker demand after the festive season."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether brands offer financing or discounts to revive volumes.",
+      "Component cost trends, especially memory chips."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "max-fashion-looks-beyond-low-prices-to-stay-ahead-in-value-r-8b0a6",
+  "date": "2026-12-11",
+  "tag": "Pricing",
+  "title": "Max Fashion bets on freshness and faster delivery, not just low prices",
+  "body": "Landmark Group's Max Fashion is moving beyond cheap prices to stay ahead in value retail, betting on fresher merchandise, bigger stores and faster deliveries to bring shoppers back. The push comes as competition intensifies from Reliance's Yousta, Tata's Zudio and online fashion platforms in the value segment.",
+  "why": "When everyone competes on price, retailers need another reason for customers to return, which is the core of differentiation strategy.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/max-fashion-looks-beyond-low-prices-to-stay-ahead-in-value-retail-11796872269947.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Max Fashion, owned by Landmark Group, is betting on fresher merchandise, larger stores and faster deliveries to drive repeat visits, Mint reports.",
+      "The value-fashion segment has become crowded, with several large retail groups and online platforms chasing price-sensitive shoppers."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use Porter's generic strategies. In value retail, cost leadership is the entry ticket, but when rivals match prices, retailers add differentiation on top."
+     ],
+     "list": [
+      "Freshness: frequent new styles give shoppers a reason to visit.",
+      "Format: larger stores allow wider ranges.",
+      "Speed: faster online delivery links stores and digital."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Max is pursuing growth through store size and assortment rather than only through price cuts."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Same-store sales growth versus rivals.",
+      "Inventory turnover as it refreshes collections faster."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "bira-eyes-a-quiet-revival-minus-the-froth-ca13b",
+  "date": "2026-12-11",
+  "tag": "Strategy",
+  "title": "Bira's new owner plans a slow, staged revival of the beer brand",
+  "body": "The investor behind Bira 91 is trying to revive the craft beer brand in stages, starting with a local production and distribution partnership, while settling old dues and seeking fresh capital. Bira was once one of India's fastest-growing beer startups but ran into heavy losses, unpaid bills and disputes with staff and investors.",
+  "why": "It's a textbook turnaround: shrink to a profitable core, rebuild trust, then grow again.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/bira-beer-revival-plan-b9-beverages-anicut-capital-11796890249611.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The investor in Bira is looking to revive the beer brand in stages, starting with a local production and distribution partnership, Mint reports.",
+      "At the same time, it is working to settle old dues and attract fresh capital."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Turnarounds follow three steps: stabilise, fix, grow. A local partnership lowers fixed costs while the brand rebuilds supply and relationships."
+     ],
+     "list": [
+      "Stabilise: clear dues to suppliers and staff.",
+      "Fix: asset-light production through partners.",
+      "Grow: expand only once unit economics work."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The revival is being planned in phases, beginning in a single market with a partner rather than a national relaunch."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which market sees the relaunch first.",
+      "Whether new investors join the round."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "rbi-tightens-oversight-for-nbfc-merger-acquisitions-ae02f",
   "date": "2026-12-11",
   "tag": "M&A",
@@ -10,19 +522,6 @@
   "credit": "",
   "source": "The Times of India",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1ladXh3dFJKN1dxVld3Y1VKRlVzMWZhUlhwTVg1Z3luZXc0ZVM0SEFHY3l5RGdRMHBFZWpYRDY2cklyUUtqa0k2VmZDZ2FqSG5penRjVGhGa3JBX1lQcFI4N2ktaFBvZU81bmhOYnVyY0dETXV4T1h3a0ZmeTNGUU11UjF2RkF0ODVJcG5ocFc5ckRXN2Q0ZDB0aHBnUzY1TTN0NGl2ZUJ1VlpSZS1IYnJ4ZjBnOUlGWWVkYkZHdGt0cTlFQzFSYU11N19FeUVTcm5r0gHYAUFVX3lxTE9KN0VKbXhqOVRiTS1mQXV5X0dBb0Rhb25RdnVpbG5IakladjhMTVZsbHZESlpUSTQ5ZExwNFc0alVGSVQ4Y0UtU1d4Um52dHpoaXR3cURWVGtKczJCQ1RQYXkxdmxTRGJIVDZxN0NmZFZWMTVSWXdTbHZUa2lEdGhnUzNXbzIxYmMtX3hScUhjNjFPdzZjejNicnpVODhJMEx0dldYRG82QUtxUjh4X3ZTTWhpLWVNMGFvM1dHSUNydEFlMkJ2aWY1THhHNVJZTGVlWFFWX3h4Mw?oc=5",
-  "auto": true
- },
- {
-  "id": "india-us-launch-energy-security-partnership-ahead-of-modi-s-ae0d5",
-  "date": "2026-12-11",
-  "tag": "Market entry",
-  "title": "India, US launch Energy Security Partnership ahead of Modi's visit",
-  "body": "The United States and India formally launched the Energy Security Partnership to enhance bilateral energy ties. This initiative aims to expand trade and investment while promoting cooperation on critical minerals. Energy Secretary Chris Wright and Petroleum Minister Hardeep Puri emphasized the significance of this partnership…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/energy/india-us-launch-energy-security-partnership-ahead-of-modis-visit/articleshow/136639885.cms",
   "auto": true
  },
  {
@@ -39,45 +538,6 @@
   "auto": true
  },
  {
-  "id": "max-fashion-looks-beyond-low-prices-to-stay-ahead-in-value-r-8b0a6",
-  "date": "2026-12-11",
-  "tag": "Pricing",
-  "title": "Max Fashion looks beyond low prices to stay ahead in value retail",
-  "body": "The Landmark Group-owned retailer is betting on fresher merchandise, larger stores and faster deliveries to drive repeat visits and sustain growth amid intensifying competition.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/max-fashion-looks-beyond-low-prices-to-stay-ahead-in-value-retail-11796872269947.html",
-  "auto": true
- },
- {
-  "id": "bira-eyes-a-quiet-revival-minus-the-froth-ca13b",
-  "date": "2026-12-11",
-  "tag": "Strategy",
-  "title": "Bira eyes a quiet revival, minus the froth",
-  "body": "The investor is looking to revive the beer brand in stages, starting with a local production and distribution partnership, even as it works to settle old dues and attract fresh capital.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/bira-beer-revival-plan-b9-beverages-anicut-capital-11796890249611.html",
-  "auto": true
- },
- {
-  "id": "at-47-5-jsw-now-largest-stakeholder-in-mg-india-jv-d7f0b",
-  "date": "2026-12-11",
-  "tag": "M&A",
-  "title": "At 47.5%, JSW now largest stakeholder in MG India JV",
-  "body": "At 47.5%, JSW now largest stakeholder in MG India JV",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Financial Express",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUdVeXZGS1ROX0YtLV95aDNEb1ZCSEZ0WVFORmpEbnBWci1BdV92MVRRcXhoRjFFUTBvc254elZxc0dYeUZoV1U2d3JfUkEzQmpZUzJ5WmxmUEVVRk5SZ1F5OHBTa1k1eEpWVW1Jc3QyZmh2LWk1Y3RYYnpZOUY2VUx6Tnk1WGZSMmFScDZYcFRMSW1CYWJoWl9GTjRpc2p0UFRmMGlsR19pZ9IBsAFBVV95cUxQd3lhQlB5bmx3bnpLejNNWm5BRlR6Y3VjT0JrN0NfSUNkSzM5MVNMMWRBS01jZC1RcmEtbVdycWFBa0J5bGZJNkhDMGstLUViOG9mbFFyY2dPdlo1M3QxMzNFb0hFWk5vVEFPTWY3eGpuSks2QUV0YVlSdDRzY0VPWkVIb05vM25MczBmdzhLTDkzUExVUGstbWtDdWU5QmZmTDFQV3ZYX3JwNkQ3aXVCRQ?oc=5",
-  "auto": true
- },
- {
   "id": "ride-hailing-app-indrive-mulls-us-share-sale-amid-expansion-bda0c",
   "date": "2026-12-11",
   "tag": "Market entry",
@@ -88,32 +548,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/ridehailing-app-indrive-mulls-us-share-sale-amid-expansion-11796928783781.html",
-  "auto": true
- },
- {
-  "id": "india-us-to-finalise-three-energy-agreements-on-coal-gasific-f6a3e",
-  "date": "2026-12-11",
-  "tag": "Market entry",
-  "title": "India, US to finalise three energy agreements on coal gasification, strategic oil reserves and methane hydrates",
-  "body": "The initiatives are part of the newly launched India-US Energy Security Partnership (ESP), which aims to strengthen bilateral collaboration across conventional energy sources, emerging technologies and critical mineral supply chains",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/india-us-to-finalise-three-energy-agreements-on-coal-gasification-strategic-oil-reserves-and-methane-hydrates-11796927225798.html",
-  "auto": true
- },
- {
-  "id": "deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-chall-0b839",
-  "date": "2026-12-11",
-  "tag": "Strategy",
-  "title": "DeepSeek eyes $250 billion IPO valuation: How China’s AI challenger is turning investor interest into valuation gains",
-  "body": "DeepSeek is targeting a $250 billion IPO valuation, nearly three times its October valuation, driven by premium AI models and growing institutional adoption. The Chinese start-up aims to file for a Shanghai listing by February 2027.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/deepseek-eyes-250-billion-ipo-valuation-how-china-s-ai-challenger-is-turning-investor-interest-into-valuation-gains-11796924630288.html",
   "auto": true
  },
  {
@@ -130,19 +564,6 @@
   "auto": true
  },
  {
-  "id": "who-is-aarti-gill-meet-oziva-entrepreneur-who-built-1-700-cr-9d7fb",
-  "date": "2026-12-11",
-  "tag": "M&A",
-  "title": "Who is Aarti Gill? Meet OZiva entrepreneur who built ₹1,700 cr business and became a Shark on Shark Tank India",
-  "body": "Aarti Gill, co-founder of OZiva, is joining Shark Tank India Season 6 as a new judge. From struggling to get a bank loan to building a wellness brand acquired by HUL, here is how she built her business.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/people/who-is-aarti-gill-meet-oziva-entrepreneur-who-built-1-700-cr-business-and-became-a-shark-on-shark-tank-india-11796922751801.html",
-  "auto": true
- },
- {
   "id": "super-micro-whistleblower-case-was-an-employee-fired-after-r-d5a93",
   "date": "2026-12-11",
   "tag": "Strategy",
@@ -153,45 +574,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/super-micro-whistleblower-case-was-an-employee-fired-after-raising-concerns-about-a-china-deal-involving-nvidia-chips-11796916140512.html",
-  "auto": true
- },
- {
-  "id": "tata-sons-sends-rbi-its-listing-plan-admits-pathway-hazy-4af1c",
-  "date": "2026-12-11",
-  "tag": "Strategy",
-  "title": "Tata Sons sends RBI its listing plan, admits pathway hazy",
-  "body": "Tata Sons has sent the RBI a roadmap to list, with an indicative 180-day timeline after shareholder approval. But court cases and quasi-judicial orders currently prevent it from calling a shareholder meeting, while Tata Trusts challenge the board’s use of casting votes.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/tata-sons-ipo-roadmap-rbi-listing-mandate-tata-trusts-bombay-high-court-dispute-11796915818663.html",
-  "auto": true
- },
- {
-  "id": "jsw-group-becomes-largest-shareholder-in-jsw-mg-motor-india-53e62",
-  "date": "2026-12-11",
-  "tag": "M&A",
-  "title": "JSW Group becomes largest shareholder in JSW MG Motor India with 47.5% stake",
-  "body": "JSW Group becomes largest shareholder in JSW MG Motor India with 47.5% stake",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Fortune India",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUppamRERXhZVEpvRWdqSmdMbnRwUmJsU2dtY1VMT2otVnRrMEFkcGJ0ZVUxdUFYRDQwODJwT1V6S2g3dzNXcTNMU0J2OUEwYTZxaFVibm9VR2FvSlVQVTlDa29HN3NDcHNWQjZNYjljcDV6Rm5nVXVhSEtXaEJMcTVod0ZkdWxFamRhMkptZ3hyZEduclJ5cDJMbkpfY0VSRS04UVBYZ1JVSElNOU5ndDRXM3R2d9IBwwFBVV95cUxQRnZjTlIyN3NmVi1WOGF4cFJCTkFjdnNFbUxHTFlCYzkxWGpaZE5WaHRoRnByMk9XZmpCbENseXBPZ05zZnhqanQ2NTZkWmVxdjFnSzdDbGVpNW1EdGt5Uy1WNkVjdnhEZFM0NVp3bjhKVEVDSTVaSnpLdHJiWjhKaHd2eTJmOWtyaGVwSGxFRXVQNzVtR2lzRFZzbUxMOFMyb09FNngyUFdXWDJ0cWlkVjZsNnhKWjhTblV5akpOcUdsQms?oc=5",
-  "auto": true
- },
- {
-  "id": "spicejet-extends-flight-suspension-by-a-week-investor-search-1ae72",
-  "date": "2026-12-11",
-  "tag": "Strategy",
-  "title": "SpiceJet extends flight suspension by a week, investor search remains elusive",
-  "body": "SpiceJet has extended its suspension of scheduled passenger flights by another week to 17 December after failing to secure funding or present a viable revival plan to the aviation regulator. .",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/spicejet-extends-flight-suspension-by-a-week-investor-search-remains-elusive-11796910358402.html",
   "auto": true
  },
  {
@@ -221,32 +603,6 @@
   "auto": true
  },
  {
-  "id": "jsw-to-raise-stake-in-mg-motor-india-to-47-5-3737e",
-  "date": "2026-12-11",
-  "tag": "M&A",
-  "title": "JSW to raise stake in MG Motor India to 47.5%",
-  "body": "JSW to raise stake in MG Motor India to 47.5%",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Hindu",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGgxN2FoMy1zS2NHQU43anVyNms4UWp6bjdTUUxHQjJqRnJBdU1sbDE0NnRRbmI0UFR4YlJEeXkwQy1CYWM1b3BfRm5EV0JKU2FfWVkzMzZjT2tKSGRTQXZMVmdWQjUxMDVQLW5nWmdpRy1YbDFvaGkzZVVta3B4Rno4bFZfa2N6bUNzM3FUcklaXzdISU5XcWowM1BuQdIBpAFBVV95cUxOcE02OXVHTE43SkhpR3I4VHAwVXYyMElFQ1YyX0Q2YTdkcms3ODE1ZmoxdEY5VkV6WWhaZW9DNFpzS29DRHFSbVIzSEJBY1VOLU00bGpoalZHcTRwRWxhZGFBcFhzVlYxYThRc2RfY0Q2NENoWVExUDF2V3p0WmZlMVQ2YUdlRWp0WXR4My1wbjhYTC13bGNmUkdYZzZid1RMVGNQRA?oc=5",
-  "auto": true
- },
- {
-  "id": "jsw-closer-to-majority-control-of-mg-motor-india-c5403",
-  "date": "2026-12-11",
-  "tag": "M&A",
-  "title": "JSW closer to majority control of MG Motor India",
-  "body": "The ownership restructuring, announced jointly by JSW and China’s SAIC Motor on Thursday, will reduce SAIC’s stake to 38.7% from 49%, subject to government and regulatory approvals",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/jsw-closer-to-majority-control-of-mg-motor-india/article71800721.ece",
-  "auto": true
- },
- {
   "id": "how-standard-chartered-and-ficci-plan-to-make-it-easier-for-051e2",
   "date": "2026-12-11",
   "tag": "Market entry",
@@ -273,19 +629,6 @@
   "auto": true
  },
  {
-  "id": "jsw-to-raise-stake-in-mg-motor-india-to-47-5-overtake-china-aeff5",
-  "date": "2026-12-11",
-  "tag": "M&A",
-  "title": "JSW to raise stake in MG Motor India to 47.5%, overtake China's SAIC Motor",
-  "body": "JSW to raise stake in MG Motor India to 47.5%, overtake China's SAIC Motor",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQlpGMWsydmZicS1yT19UaGstVWdRZHR5dXludGtYcVB6WlNvRkxtdXp4RG1NZ0oxQWEyTUs5SjRHQTRfZHcza0E0ajJTX2E0WndNRjdTcEJOU191MnFFQXQzTXFXLWllODlIVFBJQVlYSk1PLUdPWkF4TDJjeVFTNXN1X3UzUVlwRkx1Z0lXcUZjb1NadjhqRGJNU3ltV3BXWFJ0bVVFWmxDNGpiTmFTR0ZiLTVCMG51ZHhNQ2M1NHpUVldIWDBCaDZiREtOTFhETnJSb1dNY9IB3AFBVV95cUxNX1RSZkU0NUpZRFEwREtFV3huUk1GUnBaMFEwLTNKUHJTeDN5eXVHZzVFM3B1UVhDSkxlbHRPT1dBV3VSVHMzdzlkYm10LV82SkdZTnNiakVYSWxreWJlNTlaeU9wRzd3VGQ3OV96ZlZnMVc0eEhmY2d3Tmk4WnRQeGNVUTFHa1lNMEhuQ1JUTV9jcndycDBHdnJqQ0hwVWZxZnVYNEFjMTUzTW5rd0RTMG5scXRUOFVCeWVZbE9CWDN6cnFOVzJMVzlPd2dGU1RTNUdrbG1xUjR1b2lq?oc=5",
-  "auto": true
- },
- {
   "id": "milky-mist-to-invest-925-crore-towards-capacity-expansions-i-0fb69",
   "date": "2026-12-11",
   "tag": "Market entry",
@@ -309,32 +652,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/after-audi-layoff-move-ford-and-mercedes-benz-face-bumpy-ride-as-high-costs-china-competition-take-a-toll-11796909255378.html",
-  "auto": true
- },
- {
-  "id": "average-smartphone-price-goes-up-even-as-retailers-report-de-d6ea2",
-  "date": "2026-12-11",
-  "tag": "Pricing",
-  "title": "Average smartphone price goes up even as retailers report decline in post-Diwali sales",
-  "body": "While 67% of retailers reported higher average selling prices, 54% flagged a post-Diwali sales slowdown amid rising device costs and delayed upgrades.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/info-tech/average-smartphone-price-goes-up-even-as-retailers-report-decline-in-post-diwali-sales/article71799091.ece",
-  "auto": true
- },
- {
-  "id": "vedanta-to-invest-80-000-crore-in-rajasthan-for-hindustan-zi-70223",
-  "date": "2026-12-11",
-  "tag": "Market entry",
-  "title": "Vedanta to invest ₹80,000 crore in Rajasthan for Hindustan Zinc expansion",
-  "body": "The investment exceeds Vedanta’s ₹1 lakh crore commitment from last year and is expected to create lakhs of jobs and boost thousands of MSMEs in Rajasthan",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/vedanta-to-invest-80000-crore-in-rajasthan-for-hindustan-zinc-expansion/article71800014.ece",
   "auto": true
  },
  {
