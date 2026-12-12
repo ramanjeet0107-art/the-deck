@@ -1,42 +1,492 @@
 [
  {
+  "id": "sun-pharma-completes-11-75-b-acquisition-of-organon-catapult-9524f",
+  "date": "2026-12-12",
+  "tag": "M&A",
+  "title": "Sun Pharma completes its $11.75 billion Organon buyout, India's biggest overseas pharma deal",
+  "body": "Sun Pharma has completed its all-cash acquisition of US drugmaker Organon at $14 a share, valuing it at $11.75 billion including debt. The deal roughly doubles Sun's size, puts it in the global top 25 drugmakers and makes it a top-three player in women's health. Sun is targeting about $350 million in cost savings within two to four years.",
+  "why": "It's the largest overseas buy by an Indian drugmaker, a clear test of whether Indian firms can run big global integrations.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/sun-pharma-completes-1175-b-acquisition-of-organon-catapults-combined-entity-into-top-25-global-pharma-league/article71805143.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Sun Pharma has completed its acquisition of Organon, paying $14 a share in cash for all outstanding shares. The deal, agreed in April at an enterprise value of $11.75 billion, was a 24% premium to Organon's share price before the announcement.",
+      "Organon, spun out of Merck in 2021, brings women's health, biosimilars and established brands. It reported revenue of $6.2 billion and adjusted EBITDA of $1.9 billion in 2025."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a scale acquisition. Sun buys a business as big as itself, with sales in markets where it was weak, and aims to cut overlapping costs."
+     ],
+     "list": [
+      "Reach: presence in 150 countries, with 18 markets above $100 million each.",
+      "Synergies: about $350 million of savings targeted in two to four years.",
+      "Risk: Organon's debt of about $8.6 billion, and its older drugs facing generic erosion."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Sun and Organon each had roughly $6.2 billion of sales in 2025, so the combined company is about twice Sun's previous size."
+     ],
+     "bars": {
+      "title": "Revenue, 2025 ($ billion)",
+      "unit": "$ billion",
+      "items": [
+       [
+        "Sun Pharma",
+        6.2
+       ],
+       [
+        "Organon",
+        6.2
+       ],
+       [
+        "Combined (approx.)",
+        12.4
+       ]
+      ],
+      "note": "Sources: Fierce Pharma, Outlook Business"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How fast Sun pays down the acquired debt.",
+      "Progress on the $350 million synergy target."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "Sun Pharma has closed India's biggest overseas pharma acquisition. Here's what it bought, why, and what could go wrong.",
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Sun Pharma has completed its acquisition of US-listed Organon in an all-cash deal at $14 a share, valuing Organon at $11.75 billion including debt. The deal was announced in April 2026 at a 24% premium to Organon's last closing price, and Sun's shares rose about 7% on the day.",
+      "With it, Sun moves into the top 25 drugmakers globally and, by its own goal, into the top three in women's health."
+     ]
+    },
+    {
+     "h": "What Sun is buying",
+     "p": [
+      "Organon was spun out of Merck in 2021 with a mix of women's health products, biosimilars and established brands. Its sales have been flat at $6.2–6.4 billion a year since the spin-off. It also brings over $800 million of annual sales in China, a market Sun barely served, and a combined sales force of about 24,000 people."
+     ]
+    },
+    {
+     "h": "The framework: is the price worth it?",
+     "list": [
+      "Standalone value: steady cash from established brands, even if slowly declining.",
+      "Synergies: Sun targets about $350 million in savings within two to four years.",
+      "Growth options: biosimilars, women's health and China access.",
+      "Risks: Organon carried about $8.6 billion of debt, roughly 4x EBITDA, and older drugs face generic competition."
+     ]
+    },
+    {
+     "h": "Why Indian pharma is going global",
+     "p": [
+      "Indian drugmakers have long relied on generics, where prices keep falling. Buying established brands and specialty products abroad gives them pricing power and higher margins. Sun has done this before on a smaller scale; Organon is a bet that it can run a global company twice its size."
+     ]
+    },
+    {
+     "h": "If this came up in a case interview",
+     "p": [
+      "'An Indian generics company wants to buy a US branded-drug firm its own size. Should it?' Structure: (1) strategic fit — products, markets, capabilities; (2) value — standalone cash flows plus synergies versus the price; (3) financing — debt load and repayment plan; (4) integration — people, systems, regulators. End with a go/no-go and the top risk."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Enterprise value (EV)",
+     "Equity value plus net debt; what it costs to buy the whole business."
+    ],
+    [
+     "Synergies",
+     "Cost savings or extra revenue from combining two companies."
+    ],
+    [
+     "Biosimilar",
+     "A near-copy of a biologic drug, approved after the original's patent expires."
+    ],
+    [
+     "Net debt-to-EBITDA",
+     "How many years of operating profit it would take to repay debt."
+    ]
+   ],
+   "sources": [
+    [
+     "Fierce Pharma: Sun Pharma strikes $11.75B buyout of Organon",
+     "https://www.fiercepharma.com/pharma/sun-pharma-strikes-biopharmas-largest-deal-26-1175b-buyout-organon"
+    ],
+    [
+     "Organon 8-K: Sun Pharma signs definitive agreement",
+     "https://www.sec.gov/Archives/edgar/data/0001821825/000119312526178718/d38652dex991.htm"
+    ]
+   ]
+  }
+ },
+ {
   "id": "n-chandrasekaran-shapoor-mistry-discuss-buyback-of-sp-group-bb25e",
   "date": "2026-12-12",
   "tag": "M&A",
-  "title": "N Chandrasekaran, Shapoor Mistry discuss buyback of SP Group’s 18.37% stake in Tata Sons: Report",
-  "body": "The discussion centred on what exactly the SP Group was demanding so that three-way discussions involving SP Group, Tata Sons and Tata Trusts Chairman Noel Tata could be initiated, sources said.",
-  "why": "",
+  "title": "Tata Sons and SP Group discuss buying back the Mistrys' 18.37% stake",
+  "body": "Tata Sons chairman N Chandrasekaran and SP Group chairman Shapoor Mistry have discussed a buyback of the SP Group's 18.37% stake in Tata Sons, a report says. The debt-laden SP Group has asked for ₹25,000 crore through a buyback to repay loans secured against its shares, and wants three-way talks with Tata Trusts chairman Noel Tata.",
+  "why": "How a minority shareholder exits a private holding company shapes control, valuation and the planned Tata Sons IPO.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/n-chandrasekaran-shapoor-mistry-discuss-buyback-of-sp-group-s-18-37-stake-in-tata-sons-report-11797039153452.html",
-  "auto": true
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "N Chandrasekaran and Shapoor Mistry discussed what the SP Group is demanding, so that three-way talks with Tata Trusts chairman Noel Tata can begin, Mint reports.",
+      "In a letter dated 23 November, Mistry asked Tata Sons to buy back shares worth ₹25,000 crore to repay debt secured against the group's stake, and rejected a capital-reduction route proposed by Tata Trusts."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a minority-exit problem in an unlisted company. Without a stock market, the seller needs the company or approved buyers to pay, and the price must be negotiated."
+     ],
+     "list": [
+      "Liquidity: SP Group needs cash quickly to repay lenders.",
+      "Control: Tata Trusts want to keep Tata Sons private and avoid outside owners.",
+      "Route: buyback, capital reduction, share swap or IPO each has different tax and approval hurdles."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Valuation has long divided the two sides: in 2020 SP Group valued its stake at about ₹1.75 lakh crore, while Tata Sons put it at ₹70,000–80,000 crore. The current ask of ₹25,000 crore covers only part of the stake."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether three-way talks with Noel Tata begin.",
+      "How any buyback affects the planned Tata Sons listing."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "sat-order-gives-jane-street-fresh-ammunition-to-challenge-se-8d498",
   "date": "2026-12-12",
   "tag": "Strategy",
-  "title": "SAT order gives Jane Street fresh ammunition to challenge Sebi’s manipulation case",
-  "body": "The SAT, in an order dated 9 December, directed Sebi to provide Jane Street with missing trade and order log data, along with details of counterparties’ trades, with their names, broker details and permanent account numbers masked.",
-  "why": "",
+  "title": "Tribunal orders Sebi to share trade data with Jane Street in its manipulation case",
+  "body": "The Securities Appellate Tribunal has told Sebi to give Jane Street missing trade and order logs, plus details of counterparties' trades, to help it defend itself against market manipulation charges. It rejected other demands, such as internal surveillance alerts. Sebi had impounded ₹4,843 crore from Jane Street in July 2025 over suspected index manipulation in options.",
+  "why": "It sets a precedent on how much evidence regulators must share, which matters to every firm facing enforcement action.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html",
-  "auto": true
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In an order on 9 December, the Securities Appellate Tribunal (SAT) directed Sebi to give four Jane Street entities missing trade and order log data, along with counterparty order details.",
+      "The tribunal turned down other requests, including internal deliberations, complaint records and surveillance alerts. The dispute stems from Sebi's July 2025 interim order impounding ₹4,843 crore over suspected index manipulation in options trading."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think of it as due process versus regulatory reach. A firm accused of wrongdoing needs the evidence used against it; regulators want to protect investigations and other parties' data."
+     ],
+     "list": [
+      "Evidence: trade logs with prices, quantities and timestamps are central.",
+      "Limits: SAT held Jane Street is entitled only to documents Sebi relied on.",
+      "Precedent: the ruling may shape future cases against global trading firms."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Jane Street argues an earlier Sebi surveillance assessment from December 2024 found no reason for further investigation. The order does not decide the merits of Sebi's case."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether either side appeals to the Supreme Court.",
+      "Sebi's final order in the manipulation case."
+     ]
+    }
+   ]
+  }
  },
  {
-  "id": "airpro-technology-india-q4-results-0fab6",
+  "id": "scotch-price-cuts-raise-heat-for-indian-whisky-makers-8176e",
   "date": "2026-12-12",
-  "tag": "Strategy",
-  "title": "AIRPRO TECHNOLOGY INDIA Q4 Results",
-  "body": "AIRPRO TECHNOLOGY INDIA Q4 Results",
-  "why": "",
+  "tag": "Pricing",
+  "title": "Cheaper Scotch is squeezing Indian premium whisky makers",
+  "body": "Scotch prices are falling in India after the India-UK trade deal halved import duty from 150% to 75% in July. Diageo and Pernod Ricard cut some prices by 10–15% in several states, and some imported bottles now undercut premium Indian brands. The duty is due to fall to 40% over ten years, adding more pressure.",
+  "why": "Trade deals can reshape competition overnight, and premium domestic brands are the first to feel imported rivals.",
   "image": "",
   "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlVBUmtNMnQwRDdRUzhFVXgzZGlhWXpWU0hZd29SeXV1OGZ3UGJndDB4VUNFVUpVZW1oTTBodlRNNVFuRVZaek5qVFpDUzI2bDZPTVQxeTRub1QtUnF5WklQS19ReVZ1OVptbWNDRWJRX0RfLVJ3RUFTR1RnZ1M3VWJ2QXNZcEd4anRCeDNsZ0pTdw?oc=5",
-  "auto": true
+  "source": "The Financial Express",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUXFFNHk5UGxYY3EzUGJRY05wcVFqdmZpVWNabmUtajNLWDZCYW1ycDFGSGlMN2l4YTVNUFV3VWI5QWJPUkZGYy1nOUllbVBQd0lrMkN6d0U3N05qeEVVeWlpcVY4WXdva2p2ckVXTk9ORFFDN0lIRExLLTh3RWJyLTVXYXdidmhsOFNZOWJoX1pSS19wX1FBSlhZcElXR3pPZVlRRC1EODVCdk1TS3fSAbQBQVVfeXFMT2o2VFotdWxYZWgxeG9ZUGxjQWp2cU9TblNtVHU4d2tLLVZ2WFJ2b2lKOTRFZDUtV1kzdDd3RnJIdFZILXVVQ3FwRXpXdzJ1YnFDT3BFTUpfX0NlRDB2aUx4SENCZVNsNS1yeFItVDlkOVYzbG83WDFRV0Fnc2ZLY0dMZXlia3hYV2tJMTNYZEN1ajBROHBhVEk4SUt3RmtFUlFaVmhvWUdPUDU3ZjNLX1RVbEtB?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Indian whisky makers face new pressure as cheaper Scotch reaches shelves at prices that can undercut local premium brands, after India cut its import duty on Scotch from 150% to 75%.",
+      "The duty cut took effect on 15 July 2026 under the India-UK trade deal. Diageo and Pernod Ricard lowered prices on some labels by 10–15% in four states."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a change in competitive positioning. Indian premium whiskies sat in a price gap below imported Scotch; as Scotch gets cheaper, that gap narrows."
+     ],
+     "list": [
+      "Trade-up: some drinkers may move from Indian to imported brands.",
+      "Response: Indian makers may spend more on branding and shelf visibility.",
+      "Scale: Scotch is under 1% of Indian whisky by volume, so the hit is mainly at the premium end."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The duty falls in steps under the trade deal."
+     ],
+     "line": {
+      "title": "India's import duty on Scotch whisky",
+      "unit": "%",
+      "points": [
+       [
+        "Before July 2026",
+        150
+       ],
+       [
+        "From 15 July 2026",
+        75
+       ],
+       [
+        "After 10 years",
+        40
+       ]
+      ],
+      "note": "Source: The Drinks Business, Business Standard"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Further price cuts by global brands.",
+      "Sales of Indian single malts and premium blends."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "oil-prices-fall-nearly-6-on-hopes-of-iran-war-de-escalation-b35ee",
+  "date": "2026-12-12",
+  "tag": "Pricing",
+  "title": "Oil drops nearly 6% on hopes of de-escalation in the Iran war",
+  "body": "Brent and WTI crude fell more than 5% after political shifts in Washington and Israel raised hopes of easing tensions and restoring supply through the Strait of Hormuz. For India, which imports most of its oil, lower prices ease pressure on inflation, the rupee and fuel retailers' margins.",
+  "why": "Oil is India's biggest import, so price swings ripple through inflation, interest rates and company costs.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/energy/oil-prices-plunge-nearly-6-amid-hopes-of-ease-in-west-asia-tensions-brent-below-85bbl-11796995243816.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Brent and WTI crude prices fell more than 5% after political shifts in Washington and Israel raised hopes of easing tensions in the Iran war, Mint reports.",
+      "Markets hope supplies through the Strait of Hormuz, a key route for Gulf oil, can be restored."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use a cost pass-through lens. For importers like India, crude is a major input cost for refiners, airlines, paint, chemicals and logistics companies."
+     ],
+     "list": [
+      "Macro: cheaper oil eases inflation and the import bill.",
+      "Companies: airlines and paint makers gain on input costs.",
+      "Policy: lower inflation could ease pressure for further RBI hikes."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The fall of over 5% in a single session shows how much of the price was a risk premium tied to the conflict."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether shipping through Hormuz actually resumes.",
+      "Retail fuel price decisions by Indian oil marketing companies."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "jindal-s-2-000-mw-solar-park-in-rajasthan-ready-awaits-trans-25c1c",
+  "date": "2026-12-12",
+  "tag": "Operations",
+  "title": "Jindal's 2,000 MW Rajasthan solar park is ready but can't connect to the grid",
+  "body": "The Jindal group says its 2,000 MW solar park in Rajasthan is ready, but it is waiting for transmission connectivity before it can begin operations. The delay highlights a growing problem in India's renewable energy push: power plants are being built faster than the transmission lines needed to carry their electricity to consumers.",
+  "why": "Transmission bottlenecks are becoming the biggest constraint on India's renewable targets.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/jindals-2000-mw-solar-park-in-rajasthan-ready-awaits-transmission-connectivity-to-begin-operations/article71805099.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Jindal's 2,000 MW solar park in Rajasthan is ready but awaits transmission connectivity before it can start operating, BusinessLine reports.",
+      "The group highlighted its investments in Rajasthan and the operational readiness of the project."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a classic bottleneck problem. A system's output is limited by its slowest link; here generation capacity is ready, but transmission is not."
+     ],
+     "list": [
+      "Stranded capital: a finished plant earns nothing until it connects.",
+      "Coordination: generation and transmission are built by different players.",
+      "Location: Rajasthan's sunny land is far from big demand centres."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "At 2,000 MW, the park is one of the larger single solar projects in the country."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "When transmission lines in western Rajasthan are commissioned.",
+      "Whether other developers report similar delays."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "no-amount-is-too-small-jay-kotak-assures-alerts-for-every-ru-f0687",
+  "date": "2026-12-12",
+  "tag": "Strategy",
+  "title": "Kotak keeps alerts for every rupee as banks drop SMS for small payments",
+  "body": "As banks prepare to stop sending SMS alerts for transactions up to ₹500, Kotak Mahindra Bank says its customers will keep getting real-time in-app alerts for every transaction, whatever the amount. Executive Jay Kotak framed it as a trust and security promise, turning a cost-cutting change across the industry into a point of difference.",
+  "why": "Small service choices can become differentiators when competitors cut costs in the same way.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/banking/no-amount-is-too-small-kotak-assures-alerts-for-every-rupee-as-banks-cut-sms-alerts-for-transactions-up-to-500-11796996223473.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Banks are preparing to scale back SMS alerts for transactions up to ₹500. Kotak Mahindra Bank says customers will continue to get real-time in-app alerts for every transaction, Mint reports.",
+      "Jay Kotak framed the decision around customer assurance, saying no amount is too small to report."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "SMS alerts cost banks money per message, while app notifications are almost free. Moving to in-app alerts cuts costs but keeps the safety benefit for app users."
+     ],
+     "list": [
+      "Cost: SMS charges add up across billions of UPI payments.",
+      "Trust: alerts help customers spot fraud quickly.",
+      "Differentiation: keeping full alerts signals care at low cost."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The industry change covers transactions up to ₹500, which make up a large share of everyday UPI payments."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether other banks follow Kotak's approach.",
+      "Fraud complaints after SMS alerts are reduced."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "octopus-energy-acquires-majority-stake-in-flock-energy-to-ex-23afe",
+  "date": "2026-12-12",
+  "tag": "M&A",
+  "title": "Octopus Energy buys a majority stake in Flock Energy to grow in India",
+  "body": "UK-based Octopus Energy has acquired a majority stake in Flock Energy to expand its presence in India, Entrackr reports. Octopus is one of Britain's biggest energy suppliers and has been building a clean-energy business abroad. The deal gives it a local platform in India's fast-growing renewable energy market.",
+  "why": "Foreign energy companies are increasingly buying local platforms to enter India's renewables market quickly.",
+  "image": "",
+  "credit": "",
+  "source": "Entrackr",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOG1FMmlIN0stcjZGYk9RNEhJMWV4a0FMcVplNzczbVFSMF9qYkZJMXEtVTN5X182SGZ4MVc0R2NVNVdtekRtUTJsamNSWjJKeThIMXhwMjdrYUdqWTVpSWczRHRKZG1QcWpUZVljMXVCMU9OeGlEaDJQTy1BYTF1WklMM0Z6ckVZUkxNSVVzN0lIN1F4SXZJT3RXdHByUVhKOFZQREswOU1tVTFxREdpN3VxOExmTGM3TVHSAboBQVVfeXFMTjhtRTJpSDdLLXI2RmJPUTRISTFleGtBTHFaZTc3M21RUjBfamJGSTFxLVUzeV9fNkhmeDFXNEdjVTVXbXpEbVEybGpjUloySnk4SDF4cDI3a2FHalk1aUlnM0R0SmRtUHFqVGVZYzF1QjFPTnhpRGgyUE8tQWExdVpJTDNGenJFWVJMTUlVczdJSDdReEl2SU90V3RwclFYSjhWUERLMDlNbVUxcURHaTd1cThMZkxjN01R?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Octopus Energy has acquired a majority stake in Flock Energy to expand its presence in India, Entrackr reports.",
+      "Financial terms were not disclosed in the report."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use the entry-mode framework: build, partner or buy. Buying a local company gives speed, local knowledge and an existing team, at the cost of paying a premium."
+     ],
+     "list": [
+      "Speed: an existing platform avoids years of setup.",
+      "Local know-how: permits, land and customers are easier with locals.",
+      "Control: a majority stake lets Octopus steer strategy."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Deal value and stake size beyond 'majority' were not disclosed."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which projects Flock takes on with Octopus's backing.",
+      "More foreign utilities entering India through acquisitions."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "vedanta-iron-and-steel-to-merge-three-subsidiaries-e755a",
@@ -117,58 +567,6 @@
   "auto": true
  },
  {
-  "id": "sun-pharma-completes-11-75-b-acquisition-of-organon-catapult-9524f",
-  "date": "2026-12-12",
-  "tag": "M&A",
-  "title": "Sun Pharma completes $11.75 b acquisition of Organon, catapults combined entity into top 25 global pharma league",
-  "body": "Following the merger agreement announced on earlier this year, Sun Pharma acquired all outstanding shares of Organon for $14.00 per share in an all-cash transaction",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/sun-pharma-completes-1175-b-acquisition-of-organon-catapults-combined-entity-into-top-25-global-pharma-league/article71805143.ece",
-  "auto": true
- },
- {
-  "id": "jindal-s-2-000-mw-solar-park-in-rajasthan-ready-awaits-trans-25c1c",
-  "date": "2026-12-12",
-  "tag": "Strategy",
-  "title": "Jindal's 2,000 MW solar park in Rajasthan ready, awaits transmission connectivity to begin operations",
-  "body": "Jindal highlighted the group's investments in Rajasthan and the operational readiness of the solar power project",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/jindals-2000-mw-solar-park-in-rajasthan-ready-awaits-transmission-connectivity-to-begin-operations/article71805099.ece",
-  "auto": true
- },
- {
-  "id": "sun-pharma-completes-organon-acquisition-in-india-s-biggest-5f3fc",
-  "date": "2026-12-12",
-  "tag": "Strategy",
-  "title": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
-  "body": "Sun Pharma completes Organon acquisition in India's biggest overseas pharma deal; targets $350 million in cost synergies",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Fortune India",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMC1fN1g4d0dLM2FNSUZUeFJOX2dmbGF3WkdQMmluNmJjM2piWFNhaUsyUmZpOGx3LUkzejU4eGozNV9QdUplMlRJZDRrWnlSaDdkVjdUekY3LUFYalR3MUx1eklUaXBIbGxPdEx5eGN2WThmc0Fsc2xZUmNJWVpfYUlRelFSSkQxeFhHcnQ3aXVxQ1AwR0psS0F5dEhUQ05SQjVNZlc3Z3h4TThxcmlzY0piV05vUnNvaTlxaUo1MzNNaXE4NEVsandHZ2VDNlBBMmNfTTFRQUR5bVh4bmtjQnlGQlRCTVhoYmx3c09EWTFzaXNOSDNIZkE1TdIBiAJBVV95cUxQN25EVENhRmNqUjVmdTZ6ZG1DUEdvbjlQOHdPN3ZJTTdxMW1rLXdqTzRBYzhMOXNQTklDTkVsRzVMNlpaNnVfcjN4OEJRbHpNNGRPZFNfU1B1M1JhZkQzZk5GbDQ0eG1mRGY5Q040VENwQi1pTXg5NG5TTjM1d3VsUUd4c1AzWHB1eUFXV2JvNUxzR1JwSTlWdnR0Sk13TFpkX0VjdlVqRnVHRkx0SXJGeEpyUUlBb1pXWjlaZWNvTm4tV21tdUhmNkFzUmRuUFp6T296b2o3blhrTk9RcklEZ29HRGJWRVA0SDdlVU9zQ1VMM2tUaFRRczYwVjMtb3JVMkE2eUVMUmo?oc=5",
-  "auto": true
- },
- {
-  "id": "scotch-price-cuts-raise-heat-for-indian-whisky-makers-8176e",
-  "date": "2026-12-12",
-  "tag": "Pricing",
-  "title": "Scotch price cuts raise heat for Indian whisky makers",
-  "body": "Scotch price cuts raise heat for Indian whisky makers",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Financial Express",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUXFFNHk5UGxYY3EzUGJRY05wcVFqdmZpVWNabmUtajNLWDZCYW1ycDFGSGlMN2l4YTVNUFV3VWI5QWJPUkZGYy1nOUllbVBQd0lrMkN6d0U3N05qeEVVeWlpcVY4WXdva2p2ckVXTk9ORFFDN0lIRExLLTh3RWJyLTVXYXdidmhsOFNZOWJoX1pSS19wX1FBSlhZcElXR3pPZVlRRC1EODVCdk1TS3fSAbQBQVVfeXFMT2o2VFotdWxYZWgxeG9ZUGxjQWp2cU9TblNtVHU4d2tLLVZ2WFJ2b2lKOTRFZDUtV1kzdDd3RnJIdFZILXVVQ3FwRXpXdzJ1YnFDT3BFTUpfX0NlRDB2aUx4SENCZVNsNS1yeFItVDlkOVYzbG83WDFRV0Fnc2ZLY0dMZXlia3hYV2tJMTNYZEN1ajBROHBhVEk4SUt3RmtFUlFaVmhvWUdPUDU3ZjNLX1RVbEtB?oc=5",
-  "auto": true
- },
- {
   "id": "bluspring-eyes-power-metals-boom-to-expand-industrial-servic-c349b",
   "date": "2026-12-12",
   "tag": "Market entry",
@@ -208,19 +606,6 @@
   "auto": true
  },
  {
-  "id": "no-amount-is-too-small-jay-kotak-assures-alerts-for-every-ru-f0687",
-  "date": "2026-12-12",
-  "tag": "Strategy",
-  "title": "‘No amount is too small’: Jay Kotak assures alerts for every rupee as banks cut SMS for transactions up to ₹500",
-  "body": "Jay Kotak says Kotak Mahindra Bank customers will continue to receive real-time in-app alerts for every transaction, regardless of amount, even as other banks prepare to scale back SMS notifications for small transactions from January 2027.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/banking/no-amount-is-too-small-kotak-assures-alerts-for-every-rupee-as-banks-cut-sms-alerts-for-transactions-up-to-500-11796996223473.html",
-  "auto": true
- },
- {
   "id": "cremica-lines-up-300-crore-capex-ahead-of-fy28-ipo-5be21",
   "date": "2026-12-12",
   "tag": "Operations",
@@ -247,32 +632,6 @@
   "auto": true
  },
  {
-  "id": "oil-prices-fall-nearly-6-on-hopes-of-iran-war-de-escalation-b35ee",
-  "date": "2026-12-12",
-  "tag": "Pricing",
-  "title": "Oil prices fall nearly 6% on hopes of Iran war de-escalation",
-  "body": "Brent and WTI fell more than 5% after political shifts in Washington and Israel raised hopes of easing tensions and restoring supplies through the Strait of Hormuz, offering some relief to oil-importing countries such as India.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/energy/oil-prices-plunge-nearly-6-amid-hopes-of-ease-in-west-asia-tensions-brent-below-85bbl-11796995243816.html",
-  "auto": true
- },
- {
-  "id": "octopus-energy-acquires-majority-stake-in-flock-energy-to-ex-23afe",
-  "date": "2026-12-12",
-  "tag": "M&A",
-  "title": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
-  "body": "Octopus Energy acquires majority stake in Flock Energy to expand India presence",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Entrackr",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOG1FMmlIN0stcjZGYk9RNEhJMWV4a0FMcVplNzczbVFSMF9qYkZJMXEtVTN5X182SGZ4MVc0R2NVNVdtekRtUTJsamNSWjJKeThIMXhwMjdrYUdqWTVpSWczRHRKZG1QcWpUZVljMXVCMU9OeGlEaDJQTy1BYTF1WklMM0Z6ckVZUkxNSVVzN0lIN1F4SXZJT3RXdHByUVhKOFZQREswOU1tVTFxREdpN3VxOExmTGM3TVHSAboBQVVfeXFMTjhtRTJpSDdLLXI2RmJPUTRISTFleGtBTHFaZTc3M21RUjBfamJGSTFxLVUzeV9fNkhmeDFXNEdjVTVXbXpEbVEybGpjUloySnk4SDF4cDI3a2FHalk1aUlnM0R0SmRtUHFqVGVZYzF1QjFPTnhpRGgyUE8tQWExdVpJTDNGenJFWVJMTUlVczdJSDdReEl2SU90V3RwclFYSjhWUERLMDlNbVUxcURHaTd1cThMZkxjN01R?oc=5",
-  "auto": true
- },
- {
   "id": "spicejet-says-suspension-of-stock-trading-will-drive-away-in-13a22",
   "date": "2026-12-12",
   "tag": "Strategy",
@@ -283,32 +642,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/spicejet-says-suspension-of-stock-trading-will-drive-away-investors-seeks-time-till-december-31-to-file-results/article71804267.ece",
-  "auto": true
- },
- {
-  "id": "m-m-share-price-m-m-stock-price-mahindra-and-mahindra-ltd-st-c6664",
-  "date": "2026-12-12",
-  "tag": "Pricing",
-  "title": "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers.",
-  "body": "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzdYYlhmYjEyQXpjVXBUcUQ5WXd5aXhrbkxRRjg5ZHpfZzRyR0RXSzR3QjB3NzA2V25ENnFEcDFObWw4QXVzclN3dGxKdUp1ZFY5QmZScWl5Rl9fODJ1V0o1RnFMMGRwcHdjLWdMQ1lsdEJIeEVFWU5FdkRPd1dKMEtsX090T1hHT2dKa2N3?oc=5",
-  "auto": true
- },
- {
-  "id": "lic-raises-stake-in-tata-power-to-7-after-buying-additional-aef96",
-  "date": "2026-12-12",
-  "tag": "M&A",
-  "title": "LIC raises stake in Tata Power to 7% after buying additional 2% over one year",
-  "body": "LIC raises stake in Tata Power to 7% after buying additional 2% over one year",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTNiMHl1STU5cnhSdlYtOE1PUjN4YkZDcUVBdGpGaHNUaUU2WjB6dmY5RnpUQ0VUT0JBUG5qNEZOakZVSHpFdTNsOGVQM0dDeExHOU50MGpYNkVSV18wa0FJdFU2dXBXM2g1cm1VMi1tWHNCVjV5eHB6RUkzSjVTN0Q0Q0dESlgxLTd6V3E0dDZnZG1XdUphUU1lVzJCY1N0Szk2T2NZcC1GN1M5YzBhQVU3QTJTbjdtZFJhcDgwdDh0WHZmamfSAcsBQVVfeXFMT21tSVAyMk1KQkV6VWljcFIyaU1ULTRZTjU5ZDhNRE1UQjFrYnZnNllIa1Q4UXgwbjhnSUl6XzkxdWFLbE1RSFRUNW41T2VmMjNydVBpTUk3QnFvOUxMcGVZSm42TTczaVBuU1RyRkpOTXZFbEFBNTJoMUttcVZYTUZMZWpHYlNqQXkxRkFfTnNGS19JTGVuanVrTGJST1dqTE5IdksxUkNBbmpTbk03VUNCWGluZVZEbjh3UkktOU5WenoxTGY4VTlkM3M?oc=5",
   "auto": true
  },
  {
@@ -335,45 +668,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/renewables/indias-kinetic-engineering-eyes-nepal-entry-for-its-electric-two-wheelers/articleshow/136652409.cms",
-  "auto": true
- },
- {
-  "id": "lic-buys-2-stake-in-tata-power-over-a-year-raises-holding-to-c7bc1",
-  "date": "2026-12-12",
-  "tag": "M&A",
-  "title": "LIC buys 2% stake in Tata Power over a year, raises holding to 7.02%",
-  "body": "LIC buys 2% stake in Tata Power over a year, raises holding to 7.02%",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdlBxU2pqLVBNMHBRaWtxbC05S1N6eTJjcnd3OHJaZ3VBWllQcnBtYXJhWDh3YjZQQjhpbTA4T2RmbVFYRnctbl9BZDNnRHJVZVpwUjNudGNvdDV5UGxxR05CM3lqRG45OG51cVR1NzZndTdYM2VpZ2NBdWNxV0o5UFV2VGdCUWx3ay1hMXZ4eFBXTl9zbHNhQUp6d3hPNGh1blRLdXE3RE1FTC04ejVjZHN4MDVxQ0oyUmxwS3lBQWstTHVJbkd6aWkwcTQ2NlXSAdQBQVVfeXFMUDNlX2RBMng3X0x5dERnNTZ6dDM4aTdtcWNXQndaYkhOY0JUd3RZMDdKR3ItRjQ2NzczckREMzBCaFFaOTJ6OC1aaDRtRlFVVFpObEdRZWFfdGJiZGphbXlEcEdlLWpkR0gtMlZQd0xyVHpRX0N0NmJYa3otSEZ2dFhiWXZ3dHRDaE90NHRjbGM3UHNxSmZCOURwNm9VR2RfeDRNOF90ZEo1SkdSZ216S2xXNGZFRmZUV3d2eHljMWF5N3ZZSHZGYUhxcS13dndzZDNFMlo?oc=5",
-  "auto": true
- },
- {
-  "id": "tempsens-instruments-india-ltd-share-price-live-today-77c59",
-  "date": "2026-12-12",
-  "tag": "Pricing",
-  "title": "Tempsens Instruments (India) Ltd. Share Price Live Today",
-  "body": "Tempsens Instruments (India) Ltd. Share Price Live Today",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2NNLWRnRHkzY0RlYXpuM0IxYzlkTEZuQmR6dW85eGFZOFRfU0R2UWZtY3psa0c5NmNxTGpMWnBFOVRPOHU4d0NnTGgwSWVyLWRER3gwWTZMU1l2dGI5cjJBSWhQTW1TQUJjeFRPSVBTQ0U1dVk4UEJuQ05VYXhwY0V1WHprQmNqaWItTlk3MlFkc1E?oc=5",
-  "auto": true
- },
- {
-  "id": "manipal-health-enterprises-ltd-share-price-live-today-f9768",
-  "date": "2026-12-12",
-  "tag": "Pricing",
-  "title": "Manipal Health Enterprises Ltd. Share Price Live Today",
-  "body": "Manipal Health Enterprises Ltd. Share Price Live Today",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHozdERRQ1BMeGIxUUFzQktzRGlURHlGMFNEQlN5aFFSUXVSM1BoZlRVOElsRG9WcEZjMmhoNDhaZm9jTnVDRWp6NUROTzVkQnpvWTFNQ0twZlItR1VtRlozRkl1OHctMUZWTXlOLXVianVhZHp5Y0R0c0tTQjRQblBJbEhsTzNsNzVRSm9wYmlfQnc?oc=5",
   "auto": true
  },
  {
