@@ -67,7 +67,7 @@ def slug(title):
 def main():
     path = "data/shorts.json"
     items = json.load(open(path, encoding="utf-8"))
-    seen = {re.sub(r"\W+", "", x["title"].lower())[:60] for x in items}
+    seen = {re.sub(r"\W+", "", t.lower())[:60] for x in items for t in (x["title"], x.get("orig", "")) if t}
     budget = MAX_NEW - sum(1 for x in items if x.get("date") == TODAY)
     if budget <= 0:
         print("Today's edition is already full.")
