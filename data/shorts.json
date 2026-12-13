@@ -1,5 +1,475 @@
 [
  {
+  "id": "gold-loan-approvals-to-become-more-difficult-drop-in-gold-pr-ef57e",
+  "date": "2026-12-13",
+  "tag": "Crisis",
+  "title": "Gold's 30% slide turns India's ₹23 lakh crore gold-loan boom into a stress test",
+  "body": "Gold loans more than doubled in two years to ₹23.3 lakh crore, but gold prices have fallen about 30% from January's peak. Early defaults on small loans are rising, lenders are issuing margin calls and auction notices, and new loans are getting smaller. The RBI says the risk isn't systemic but has warned some NBFCs grew too aggressively.",
+  "why": "It's a textbook case of collateral risk: a 'safe' secured loan becomes risky when the collateral's price falls.",
+  "image": "",
+  "credit": "",
+  "source": "Livemint",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQWZuMk9xdjRzZURaN3RwTUxobTYxZ05ZS09zOENhTXFUU24zektKcVlLbF96RzNXNjk3Ylpnclc3V2EwQ3hUQUxMMWxBdUZEcWRiOW95OW9FZk84dVRfSk5mSWxfcGxmVGJ5M3ljY1g4TldOaHZMbENzMDJrLWJpcW9obE50bUhLbUVfQi1nbVBqX0pOSkt5ZDhzOWxxQmlpZk9vQldZeWs5WUI5VW1zSnQxZWdaaWxJenRLcXhpVHlGVXpxa1VGZXl1ZXZTWE9HbGZTME5FQnU5cGhibUdmY2ZpbE05dTFfUWtiT05wZjnSAfYBQVVfeXFMTUdianpURUdDYk1tbkJLQl9kdW1EejQxbWp1NTViWFZhM2tnZUlIdDdFMmE4YlBQRkNUZTNSd2gxdndtTWt3RFZ6SlMwNWFKMGtLX2lqOTlGb2c3SmRGa0ZDbDg2TEpPQnRwa3loXzJ3eTBEZFZtbWxxeU5oUFc5SFF1d3h3bjNHUDVDN2YwelE0OWNDQUlxdWV5S3ZoRkJyNkV1cmRkcmhJVzM2dGRlZ2JnMWhPM2NIaS15LS1aUk5xY09lbGYyRmF1X1NndURGNXZQQW5Odm9RdjdWTHZMZ1ktS3ZUM0hnVnNSb2RXZFh6eUVqLUFR?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Gold loan approvals are likely to get tougher as falling gold prices and rising defaults weigh on lenders, Mint reports. Gold has dropped about 30% from roughly ₹1.80 lakh per 10 grams in January 2026 to around ₹1.26 lakh.",
+      "Lenders are cutting the size of new loans to build bigger buffers, and some, including Bajaj Finance and Fedbank Financial Services, have issued auction notices for pledged jewellery. Lenders have asked the RBI for relief."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "The key metric is loan-to-value (LTV): the loan as a share of the gold's value. When gold falls, LTV rises even though the borrower hasn't borrowed more, and lenders must ask for more collateral or repayment."
+     ],
+     "list": [
+      "Rules: Indian regulations cap LTV at 75–85% depending on loan size.",
+      "Bullet loans are most exposed, as the balance doesn't fall during the loan.",
+      "Growth risk: the RBI says some lenders diluted underwriting while chasing growth."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Early delinquency on small gold loans (up to ₹1 lakh) jumped from 1.2% in June to 1.9% in September 2026, the sharpest rise of any size bucket, according to CRIF."
+     ],
+     "line": {
+      "title": "Early delinquency, gold loans up to ₹1 lakh",
+      "unit": "%",
+      "points": [
+       [
+        "Sep 2025",
+        1.7
+       ],
+       [
+        "Jun 2026",
+        1.2
+       ],
+       [
+        "Sep 2026",
+        1.9
+       ]
+      ],
+      "note": "Source: CRIF Gold Loans Report, Nov 2026, via Business Today"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the RBI grants lenders a relief window.",
+      "Gold-loan NBFC results for the December quarter."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "Gold loans were India's fastest-growing 'safe' credit. A 30% fall in gold has exposed how quickly collateral can turn into risk.",
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "India's gold loan portfolio more than doubled in two years, from ₹10.7 lakh crore in September 2024 to ₹23.3 lakh crore in September 2026. It grew because gold prices surged more than 60% in 2025 and peaked near ₹1.80 lakh per 10 grams in January 2026.",
+      "Then prices fell about 30%. Now lenders are tightening approvals, sending margin calls and, in some cases, scheduling auctions of pledged jewellery in December and January."
+     ]
+    },
+    {
+     "h": "How a gold loan works",
+     "p": [
+      "A borrower pledges jewellery and gets a loan worth a share of its value, the loan-to-value (LTV) ratio. Rules cap LTV at 75–85%. If the gold's value falls, LTV rises. Lenders then ask for more gold or cash. If the borrower can't pay, the lender sells the gold. For example, ₹2 lakh of gold backing a ₹1.70 lakh loan is worth only ₹1.40 lakh after a 30% fall, below the loan amount."
+     ]
+    },
+    {
+     "h": "The framework: collateral risk",
+     "list": [
+      "Price risk: the collateral's value can fall fast.",
+      "Concentration: one asset backs the whole book, so every loan is hit at once.",
+      "Product design: bullet-repayment loans carry more risk than monthly EMI loans.",
+      "Behaviour: borrowers may walk away when the loan exceeds the gold's value."
+     ]
+    },
+    {
+     "h": "Who is most exposed",
+     "p": [
+      "Public sector banks hold about 55% of outstanding gold loans, but gold-focused NBFCs have grown their share to about 17% from under 8% two years ago. The RBI has said there's no systemic risk, but its Deputy Governor said some lenders grew aggressively and diluted underwriting. Small borrowers look most stressed: early delinquency on loans up to ₹1 lakh rose fastest."
+     ]
+    },
+    {
+     "h": "If this came up in a case interview",
+     "p": [
+      "'A gold-loan NBFC's collateral has fallen 30%. What should it do?' Structure: (1) size exposure — loans by LTV band and repayment type; (2) protect — margin calls, smaller new loans, tighter LTV; (3) recover — auctions only as a last resort to protect reputation; (4) strategy — diversify the book and hedge. Weigh speed of recovery against customer trust."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Loan-to-value (LTV)",
+     "The loan amount as a share of the collateral's market value."
+    ],
+    [
+     "Margin call",
+     "A lender's demand for more collateral or repayment when LTV rises too high."
+    ],
+    [
+     "Bullet repayment",
+     "A loan repaid in one lump sum at the end, rather than in instalments."
+    ],
+    [
+     "Early delinquency",
+     "Loans that have just started missing payments, an early warning of defaults."
+    ]
+   ],
+   "sources": [
+    [
+     "Business Today: Gold loans up to ₹1 lakh face sharpest repayment stress",
+     "https://www.businesstoday.in/personal-finance/story/gold-loans-up-to-rs-1-lakh-face-sharpest-repayment-stress-as-falling-prices-add-to-borrowers-woes-572411-2026-12-10"
+    ],
+    [
+     "5paisa: Gold loses its shine — are banks and NBFCs heading for trouble?",
+     "https://www.5paisa.com/blog/gold-loses-its-shine-are-banks-and-nbfcs-heading-trouble"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "openai-eyes-h1-2027-ipo-after-anthropic-debut-can-public-mar-ad79b",
+  "date": "2026-12-13",
+  "tag": "Strategy",
+  "title": "OpenAI targets a 2027 IPO, but must justify a $1.25 trillion private valuation",
+  "body": "OpenAI is aiming to go public in the first half of 2027, encouraged by recent AI listings, Mint reports. It may need to beat its $1.25 trillion private valuation, which raises hard questions about revenue, profits and huge infrastructure costs. CEO Sam Altman had reportedly held out for at least a $1 trillion listing price.",
+  "why": "The biggest IPO ever attempted would set the benchmark for how public markets value AI companies.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/openai-eyes-h1-2027-ipo-after-anthropic-debut-can-public-markets-justify-its-1-25-trillion-valuation-11797044026277.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings, according to Mint. It may need to exceed its $1.25 trillion private valuation.",
+      "OpenAI filed confidentially for an IPO in June 2026, initially eyeing a listing as early as late 2026, but reports in late June said it was leaning toward 2027, with Sam Altman holding out for a $1 trillion valuation."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think about valuation multiples. A trillion-dollar price implies decades of fast growth and high profits, so the IPO depends on whether investors believe that path."
+     ],
+     "list": [
+      "Benchmarks: earlier AI listings set the comparables.",
+      "Costs: massive spending on data centres and chips.",
+      "Timing: market volatility can make or break a mega-IPO."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "At projected 2025 revenue of $13 billion, a $1 trillion valuation implied a revenue multiple of roughly 77 times."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "A public S-1 filing with full financials.",
+      "How earlier AI listings trade in the meantime."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "china-warns-us-automakers-including-gm-over-proposed-car-ban-cbc57",
+  "date": "2026-12-13",
+  "tag": "Crisis",
+  "title": "China warns US carmakers after the House votes to ban Chinese cars for 15 years",
+  "body": "The US House has passed a bill banning the import, sale or manufacture of Chinese cars for 15 years, until at least 2042, and China has warned US automakers including GM. The bill, backed by groups representing Ford, GM and Stellantis, still faces an uncertain path in the Senate. It also limits carmakers with large Chinese shareholdings.",
+  "why": "Trade barriers like this redraw global auto supply chains and decide where Chinese carmakers push exports instead, including India.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/news/world/china-warns-us-automakers-including-gm-over-proposed-car-ban/article71807629.ece",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The US House on 9 December passed legislation that would ban the import, sale or manufacture of Chinese cars for 15 years, shutting out companies like BYD and Geely from the world's second-largest car market.",
+      "The bill passed unanimously by voice vote but faces an uncertain future in the Senate. China condemned it as protectionist and warned US automakers, including GM, BusinessLine reports."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is non-tariff protection. Instead of making imports dearer with tariffs, it bans them outright, citing national security."
+     ],
+     "list": [
+      "Winners: US-based carmakers shielded from cheaper Chinese EVs.",
+      "Losers: US buyers facing fewer affordable options.",
+      "Spillover: Chinese makers will push harder into other markets."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Companies with more than 20% Chinese ownership face restrictions, falling to 15% from 2030; firms operating in the US for at least five years are exempt until the 2030 model year."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Senate action, where opposition could slow fast-track approval.",
+      "Any Chinese retaliation against GM's China business."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "mercedes-benz-bmw-audi-and-porsche-may-come-at-a-lower-price-85fbc",
+  "date": "2026-12-13",
+  "tag": "Pricing",
+  "title": "European luxury cars could get cheaper in India under the EU trade deal",
+  "body": "Mercedes-Benz, BMW, Audi and Porsche cars may become cheaper in India as the India-EU trade deal cuts import duties on European cars from as high as 110% in phases, eventually to 10% for a quota of up to 250,000 vehicles a year. Electric vehicles get duty cuts only from the sixth year.",
+  "why": "Tariff cuts tied to quotas reshape how foreign brands choose between importing cars and making them locally.",
+  "image": "",
+  "credit": "",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPXzczNVlOY0tDZGw0SFc2RWhGUWZxM1dLTzFGRVFRQXl3aUxWa2pzaFVFRk5EUXVMdkFIR2R4VVNHZlkxd3B1ZkRKT0RGOUtWZTdzd0xzdThHdmpzWkpZUjlPY1N4c3J3YTJlUUpmVDdhS1I3OUpvOW81OVN5Wm94alhYYjBmbWJTWnUwckRrU09rTVVHN1VZbDdyNjVoVkVzVHkxTU52a1k5WEN4OS1DQzN1RGk4VXJxZ0s3UlFNQlk1Zjhsb1p1QzN2OEVlSW5WT084TU05SFFOd2xJYkhTdnlsTUlvN0dmV0xVMWNyV3FRbnA3TlFaRkRNbjd6YVVRb1Vsc2RRbUtlOUFqX0Ryb1p4bXZSVEo5MTBiZWxJb2IxeGlpM21TY2dMQlhBekNoMTNYZy1vNU5DZE1uaktMT0hTcndNaTdDTkNHdGZ1MzgwY1Y5d0FKRkRnd2VRN19mZVJ3VFQ3MXbSAegCQVVfeXFMT183MzVZTmNLQ2RsNEhXNkVoRlFmcTNXS08xRkVRUUF5d2lMVmtqc2hVRUZORFF1THZBSEdkeFVTR2ZZMXdwdWZESk9ERjlLVmU3c3dMc3U4R3Zqc1pKWVI5T2NTeHNyd2EyZVFKZlQ3YUtSNzlKbzlvNTlTeVpveGpYWGIwZm1iU1p1MHJEa1NPa01VRzdVWWw3cjY1aFZFc1R5MU1OdmtZOVhDeDktQ0MzdURpOFVycWdLN1JRTUJZNWY4bG9adUMzdjhFZUluVk9POE1NOUhRTndsSWJIU3Z5bE1JbzdHZldMVTFjcldxUW5wN05RWkZETW43emFVUW9VbHNkUW1LZTlBal9Ecm9aeG12UlRKOTEwYmVsSW9iMXhpaTNtU2NnTEJYQXpDaDEzWGctbzVOQ2RNbmpLTE9IU3J3TWk3Q05DR3RmdTM4MGNWOXdBSkZEZ3dlUTdfZmVSd1RUNzF2?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "European luxury brands such as Mercedes-Benz, BMW, Audi and Porsche may come at lower prices under the India-EU deal, the Economic Times reports.",
+      "The deal, concluded in January 2026, gradually cuts duty on motor vehicles from the EU from 110% to 10%, subject to a quota of 250,000 vehicles a year."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Look at the make-or-import decision. Luxury brands assemble many models locally to avoid high duties; lower duties make importing fully built cars more attractive for niche models."
+     ],
+     "list": [
+      "Portfolio: brands can bring more models without building local lines.",
+      "Quotas: caps by price band limit how much the market opens.",
+      "Currency: a weaker rupee can offset part of the duty saving."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Fully imported cars are only about 5% of BMW's India sales today, which shows how much luxury brands rely on local assembly."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "When the deal takes effect and the first price cuts.",
+      "Whether brands shift models from local assembly to imports."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "vedanta-aims-to-become-india-s-largest-critical-materials-ma-10422",
+  "date": "2026-12-13",
+  "tag": "Strategy",
+  "title": "Vedanta wants to become India's largest critical-materials maker within two years",
+  "body": "Anil Agarwal says Vedanta aims to become India's largest manufacturer of critical materials within one to two years. Its Rajasthan plans include ₹80,000 crore to double Hindustan Zinc's metal output. Critical materials, such as zinc, silver and other minerals used in batteries and electronics, are a government priority to reduce import dependence.",
+  "why": "Critical minerals are becoming a strategic industry, and early scale can decide who wins government support and long-term contracts.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-aims-to-become-indias-largest-critical-materials-manufacturer-in-12-years-announces-rajasthan-investments/articleshow/136681766.cms",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Vedanta aims to become India's largest critical-materials manufacturer within two years, chairman Anil Agarwal said.",
+      "The plan includes ₹80,000 crore to double Hindustan Zinc's metal production in Rajasthan, approved in November."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a positioning play. Countries want secure supply of minerals needed for electronics, clean energy and defence, so producers that scale early can capture policy support."
+     ],
+     "list": [
+      "Policy tailwinds: government push to cut imports.",
+      "Scale: being largest can lower costs and win contracts.",
+      "Risk: commodity price swings and project delays."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Hindustan Zinc's expansion targets 2 million tonnes a year of refined metal and 1,500 tonnes of silver."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which new minerals Vedanta adds beyond zinc and silver.",
+      "Funding plans given Vedanta's group debt."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "dockers-makes-india-debut-with-e-commerce-launch-thomas-scot-e7013",
+  "date": "2026-12-13",
+  "tag": "Market entry",
+  "title": "Dockers enters India online first, with Thomas Scott leading store expansion",
+  "body": "American casual-wear brand Dockers has launched in India through e-commerce, with Indian apparel firm Thomas Scott driving its retail expansion. Starting online lets the brand test demand before committing to stores. It joins a long line of global fashion brands entering India through local partners.",
+  "why": "Online-first, partner-led entry is the low-risk playbook for global brands testing India.",
+  "image": "",
+  "credit": "",
+  "source": "ET Retail",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZXhuOWhaU3JCbFNmQVAxczFjUHVPMnR2RFhGR3BlMnJpV1Z5VU82Q3hRQkEtR1ltNHhqZEh0NGhuU0NTWHg0Wl9jOVMtUWxFVFozM19XdDRCSzhMRlJjNGtTSGNJTGV3SFI0X1RUUDNOazA1VUZnVjhHZGJtN29zQXpjYTN6ZVRGaE5GWmVKRU1KNTNqb0Jid1MxRkJOQnVvVmdQRHlKaW9RUnVpdVpvcUJ3ZGdKcy10bThJNmRvNlVXNnprME13ODNLQUFWQ3NfT0k3N01uWF9rbFdMSnp0MnNjeXYzeDMyeG9MbDl1bVhKTEYt0gH6AUFVX3lxTE9sbHpMS0xMellLZWpfZ1dXdjVTNU1HeVFWUGM5WmplaWZNWkd4dVBlS29yUWJzcGRla2J2TGhlREdsTE5TdC1WYXJqZzhfTF9sUnpTUkxFZV96UDAxOW1zLUQtYXlQY3VLRnZwVjR6ZkJ1NDFDWVBNZ0lLVWdmUUV1ZGJrZGRhQ0tXSmprUnZhZnJTcU9idjhpaExqTjhfWE9RaGlYd01Ddm9XNERXV3RXS1VGYkczT2pmZ0Nrdno5Nl91cVRVM0FEYzExNDNmN1lLSTQyRGdmWGF1ZEdTd2xsMXJ5eDcxaHk4VlhTYUtac3dVRE9fYWZyNWc?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Dockers has made its India debut with an e-commerce launch, ET Retail reports.",
+      "Thomas Scott will drive the brand's retail expansion in India."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use the market entry framework: test, then scale. E-commerce gives data on which products and cities work before investing in stores."
+     ],
+     "list": [
+      "Low cost: no rent or store staff at first.",
+      "Data: online sales show where to open stores.",
+      "Partner: a local firm brings sourcing and retail know-how."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Financial terms of the partnership were not disclosed in the report."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "First store openings and cities chosen.",
+      "Pricing against Levi's and other casual-wear brands."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-ci-7641c",
+  "date": "2026-12-13",
+  "tag": "Market entry",
+  "title": "Lulu opens its 25th India store, its eighth in Bengaluru",
+  "body": "Lulu Group India has opened its eighth Bengaluru store, Lulu Neeladri in Electronic City, taking its total to 25 outlets nationwide. The 85,000 sq ft store adds to the Abu Dhabi-based retailer's push into India's big cities, where it competes with Reliance, DMart and quick-commerce apps for grocery and household spending.",
+  "why": "Large-format retail is betting that experience and range can still win against fast delivery apps.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-city-check-list-of-stores-in-city-nationwide-tally-11797063858091.html",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Lulu Group India opened Lulu Neeladri in Electronic City, its eighth Bengaluru store, Mint reports.",
+      "The opening takes its total outlets in India to 25. The new store covers 85,000 sq ft."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Cluster strategy: opening several stores in one city spreads marketing, warehousing and management costs across more sales."
+     ],
+     "list": [
+      "Density: more stores per city lowers supply-chain cost.",
+      "Format: large stores offer range that apps can't match.",
+      "Competition: quick commerce is taking top-up grocery trips."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Bengaluru now accounts for eight of Lulu's 25 Indian outlets, nearly a third of its network."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Footfall and sales per square foot at new stores.",
+      "Expansion into new cities."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "india-canada-trade-deal-to-boost-access-to-critical-minerals-67124",
+  "date": "2026-12-13",
+  "tag": "Strategy",
+  "title": "India-Canada deal could unlock critical minerals and energy, says CRF",
+  "body": "The proposed India-Canada trade deal could boost India's access to critical minerals and energy resources, according to the think tank CRF. Canada is a major producer of potash, uranium and minerals used in batteries, while India is seeking about $100 billion of Canadian investment in exchange for market access under the planned agreement.",
+  "why": "Securing critical minerals through trade deals is now as important as tariff cuts for India's manufacturing ambitions.",
+  "image": "",
+  "credit": "",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb0dJeF9tUXhQT2ZYSFVaOWdZMXJkbnNReUVQZVFHNEt2MFF5QnBRZGNWZTNPSzZ5eGtLSUNGdWl4WnE4LTFNWmw4c0J3MVVUMGNMeWpNZmxpU1dmeUg1dUpQWlcwdXI1OWZsMzk4OE9QT1BnVlpIX2w3QUJtZENRQlljQmRjUEMyWWxVbkxPQ0NpNHM0aDZIeDhnU1BaTW40dGJieWlnVURnelNlSm5meTZzbnM3UTJ4UVY2VE9FTWwxazFjVmI1bWRoRmNYWV9mSHFaSmhVdDFjTzdKX2N3dnA0c3llYlMzV1YwTzNXX1N1Mk9Y0gH6AUFVX3lxTE5sQ1czZFdYN0VyUkFhMXdMUURFRW1uZXk0ZkdMazZ0YlJJaDlZbG91aVlLN2haMU42RWJLazF1THRTZUxDQXp3OG5POGRYR2U4VFp2NVIzbGJLNWxaM1p0NVl0WjZoWG1HdVcwMlpRdHRNczFMS2FHcmhrZXRoS0VtTFZsV2xFRUZyQTRKdm93d2FCdXl0Rjl1cWYtaVdpeWV1ajJ5c0NfVHBmS2w1T1VzSkRRWi1Ubk9Hckx5Z1cxWWEzUHFrdmlRUmpHbWJ6T2hoSFowQWZuaVVzV0tZM1FiODNqcVJoUEMyVjZYU04xY0ExSG5meXd3akE?oc=5",
+  "auto": true,
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "A trade deal between India and Canada could boost India's access to critical minerals and energy resources, the Economic Times reports, citing CRF.",
+      "Both countries are negotiating a Comprehensive Economic Partnership Agreement, which they hope to conclude this year."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Supply security: India needs minerals for batteries, electronics and clean energy but has limited domestic reserves, so trade partners matter."
+     ],
+     "list": [
+      "Inputs: secure supply for EV and battery makers.",
+      "Energy: uranium and LNG for power.",
+      "Investment: Canadian capital in Indian projects."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "In March 2026, the two countries signed a $2.6 billion uranium supply deal as part of resetting ties."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the CEPA is signed by year-end.",
+      "Specific mineral supply agreements."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "too-late-to-balance-things-anthropic-s-first-investor-warns-a51f6",
   "date": "2026-12-13",
   "tag": "Strategy",
@@ -26,19 +496,6 @@
   "auto": true
  },
  {
-  "id": "m-m-share-price-m-m-stock-price-mahindra-and-mahindra-ltd-st-c6664",
-  "date": "2026-12-13",
-  "tag": "Pricing",
-  "title": "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers.",
-  "body": "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzdYYlhmYjEyQXpjVXBUcUQ5WXd5aXhrbkxRRjg5ZHpfZzRyR0RXSzR3QjB3NzA2V25ENnFEcDFObWw4QXVzclN3dGxKdUp1ZFY5QmZScWl5Rl9fODJ1V0o1RnFMMGRwcHdjLWdMQ1lsdEJIeEVFWU5FdkRPd1dKMEtsX090T1hHT2dKa2N3?oc=5",
-  "auto": true
- },
- {
   "id": "did-alice-huang-continue-to-control-megaspeed-linked-chinese-d89b3",
   "date": "2026-12-13",
   "tag": "Strategy",
@@ -49,32 +506,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/people/did-alice-huang-continue-to-control-megaspeed-linked-chinese-firm-after-exit-new-claims-surface-amid-investigation-11797099348956.html",
-  "auto": true
- },
- {
-  "id": "sanya-malhotra-opens-up-about-long-term-investment-with-bree-84548",
-  "date": "2026-12-13",
-  "tag": "Market entry",
-  "title": "Sanya Malhotra opens up about long-term investment with Bree Matcha alongside acting career: ‘Films get over in 50 days’",
-  "body": "Sanya Malhotra co-founded Bree Matcha with Dr Kunal Shah, and Siddharth Shah, in partnership with Essenzaa Nutrition last year. The brand has B2C and B2B business model.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/people/sanya-malhotra-opens-up-about-long-term-investment-with-bree-matcha-alongside-acting-career-films-get-over-in-50-days-11797087617860.html",
-  "auto": true
- },
- {
-  "id": "cmr-green-technologies-share-price-down-20-in-six-months-cho-de833",
-  "date": "2026-12-13",
-  "tag": "Pricing",
-  "title": "CMR Green Technologies share price down 20% in six months - Choice sees 39% upside potential - Check target, rationale",
-  "body": "CMR Green Technologies share price down 20% in six months - Choice sees 39% upside potential - Check target, rationale",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOLWFMR1JsR0gxVjBfZ0FmRF96STJyUklzUDZtUWNLdWhud2toSTNaNC1rR1JfZEFzT2thX3h3VUJRMEI0OGVQWVZKeV9Ocmlad1h1ZlVCSVhuSTRDU3dhWUpGREpvdmdYQU56YWZBRzEyaTZzcDI0Q0J1eUlnMzI3M2xLRElIVkQzT2o3WHBEUEhpUV9LRWk3aERyekc0UkE1bFp5VkprdHBBMjFMUjJsY1lYMnN1WkdsbTRyVTQ3Q0dXakE2WXVXU3pMT2dqQXRWckpYQ19nM3M0WU9sN3R0ckl1d0xvaElta3hKTkw0Qk9JTnNnaGdGUTc3SGlvUWlHUUo1MlBaLWF1RmdMd1HSAZMCQVVfeXFMTkxKZWk4RWtkNmJERTFFc2xUQVFJTVBWWE1NU2I1SFBjeVJlVXptZWRZeW51VVo3dUNkYjczZHFDWGpMMGdMNTBHNmhzNy1MQkpobUdOUXVRTmxkSlRjc0hQbXBZNlBFWGxLbVdlN2lkZGhCVEY5aE1xZjVtWUR4d2p3dGhZcTBHXzJXOFVJLXlvekw2V20zRkJfUXJxRVB6UHJ5a3FraGY0THYzMm4xNTRWeklralFXZ3ZscDh0a2NKZGdsa2FEVkE2eXZaYXdIeDF6TDZXdzRma0tabGIzUk1WS0VJdHBNOF9XTklDWDNhRzVUTUltU3VIRDBsYkhBeTRwTnFuazd1Rm5kRzBlYWxnakk?oc=5",
   "auto": true
  },
  {
@@ -91,71 +522,6 @@
   "auto": true
  },
  {
-  "id": "india-canada-trade-deal-to-boost-access-to-critical-minerals-67124",
-  "date": "2026-12-13",
-  "tag": "Strategy",
-  "title": "India, Canada trade deal to boost access to critical minerals, energy resources: CRF",
-  "body": "India, Canada trade deal to boost access to critical minerals, energy resources: CRF",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb0dJeF9tUXhQT2ZYSFVaOWdZMXJkbnNReUVQZVFHNEt2MFF5QnBRZGNWZTNPSzZ5eGtLSUNGdWl4WnE4LTFNWmw4c0J3MVVUMGNMeWpNZmxpU1dmeUg1dUpQWlcwdXI1OWZsMzk4OE9QT1BnVlpIX2w3QUJtZENRQlljQmRjUEMyWWxVbkxPQ0NpNHM0aDZIeDhnU1BaTW40dGJieWlnVURnelNlSm5meTZzbnM3UTJ4UVY2VE9FTWwxazFjVmI1bWRoRmNYWV9mSHFaSmhVdDFjTzdKX2N3dnA0c3llYlMzV1YwTzNXX1N1Mk9Y0gH6AUFVX3lxTE5sQ1czZFdYN0VyUkFhMXdMUURFRW1uZXk0ZkdMazZ0YlJJaDlZbG91aVlLN2haMU42RWJLazF1THRTZUxDQXp3OG5POGRYR2U4VFp2NVIzbGJLNWxaM1p0NVl0WjZoWG1HdVcwMlpRdHRNczFMS2FHcmhrZXRoS0VtTFZsV2xFRUZyQTRKdm93d2FCdXl0Rjl1cWYtaVdpeWV1ajJ5c0NfVHBmS2w1T1VzSkRRWi1Ubk9Hckx5Z1cxWWEzUHFrdmlRUmpHbWJ6T2hoSFowQWZuaVVzV0tZM1FiODNqcVJoUEMyVjZYU04xY0ExSG5meXd3akE?oc=5",
-  "auto": true
- },
- {
-  "id": "vedanta-aims-to-become-india-s-largest-critical-materials-ma-10422",
-  "date": "2026-12-13",
-  "tag": "Market entry",
-  "title": "Vedanta aims to become India's largest critical materials maker in 1-2 years: Anil Agarwal",
-  "body": "Vedanta aims to make India its largest critical materials manufacturer within two years, Agarwal said. Rajasthan investment includes Rs 80,000 crore to double Hindustan Zinc's production capacity within five years. Hindustan Zinc explores potash and invests Rs 4,000 crore in reprocessing waste to recover metals.…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedanta-aims-to-become-indias-largest-critical-materials-manufacturer-in-12-years-announces-rajasthan-investments/articleshow/136681766.cms",
-  "auto": true
- },
- {
-  "id": "who-is-himanshu-rajpurohit-the-nexera-health-founder-rejecte-bffc3",
-  "date": "2026-12-13",
-  "tag": "Strategy",
-  "title": "Who is Himanshu Rajpurohit? The Nexera.Health founder rejected on Shark Tank India, now on Forbes 30 Under 30",
-  "body": "Himanshu Rajpurohit, 21, founder of healthcare startup Nexera.Health, has made Forbes 30 Under 30 2027 after being rejected on Shark Tank India at 19. Founded in 2024, his AI-powered startup has raised $15 million and aims to help businesses reduce healthcare costs by up to…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/people/who-is-himanshu-rajpurohit-the-nexera-health-founder-rejected-on-shark-tank-india-now-on-forbes-30-under-30-11797075423611.html",
-  "auto": true
- },
- {
-  "id": "china-warns-us-automakers-including-gm-over-proposed-car-ban-cbc57",
-  "date": "2026-12-13",
-  "tag": "Crisis",
-  "title": "China warns US automakers including GM over proposed car ban",
-  "body": "The US House passed legislation earlier this week that would ban the import, sale or manufacture of Chinese cars for 15 years",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/news/world/china-warns-us-automakers-including-gm-over-proposed-car-ban/article71807629.ece",
-  "auto": true
- },
- {
-  "id": "indian-unicorn-tracker-funding-investors-revenue-and-more-57fcc",
-  "date": "2026-12-13",
-  "tag": "Strategy",
-  "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
-  "body": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Inc42",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlucWtaMDZGQkxrME5jMVZuY0E2UDYtc2F5Y3pYc2RKcjVXdm4zSVYwN1VaRFhGS2dVUjJiakNscEtOOGZqTmJEbWlRM3dTTnhYM09HY2Jub2pRZnA0OHgwNmw0MFlJQnphSEJLNTZHV05vMkVJbFMzWTJkSFlvR1dJM2xLT0lIc3JFQm9n?oc=5",
-  "auto": true
- },
- {
   "id": "jsw-group-raises-stake-in-mg-motor-india-to-47-5-dilutes-chi-16bee",
   "date": "2026-12-13",
   "tag": "M&A",
@@ -166,45 +532,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/jsw-group-raises-stake-in-mg-motor-india-to-47-5-dilutes-chinese-partner-saic-s-holding-11797072782115.html",
-  "auto": true
- },
- {
-  "id": "gold-loan-approvals-to-become-more-difficult-drop-in-gold-pr-ef57e",
-  "date": "2026-12-13",
-  "tag": "Pricing",
-  "title": "Gold loan approvals to become more difficult? Drop in gold prices, increases in defaults will weigh on lenders",
-  "body": "Gold loan approvals to become more difficult? Drop in gold prices, increases in defaults will weigh on lenders",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQWZuMk9xdjRzZURaN3RwTUxobTYxZ05ZS09zOENhTXFUU24zektKcVlLbF96RzNXNjk3Ylpnclc3V2EwQ3hUQUxMMWxBdUZEcWRiOW95OW9FZk84dVRfSk5mSWxfcGxmVGJ5M3ljY1g4TldOaHZMbENzMDJrLWJpcW9obE50bUhLbUVfQi1nbVBqX0pOSkt5ZDhzOWxxQmlpZk9vQldZeWs5WUI5VW1zSnQxZWdaaWxJenRLcXhpVHlGVXpxa1VGZXl1ZXZTWE9HbGZTME5FQnU5cGhibUdmY2ZpbE05dTFfUWtiT05wZjnSAfYBQVVfeXFMTUdianpURUdDYk1tbkJLQl9kdW1EejQxbWp1NTViWFZhM2tnZUlIdDdFMmE4YlBQRkNUZTNSd2gxdndtTWt3RFZ6SlMwNWFKMGtLX2lqOTlGb2c3SmRGa0ZDbDg2TEpPQnRwa3loXzJ3eTBEZFZtbWxxeU5oUFc5SFF1d3h3bjNHUDVDN2YwelE0OWNDQUlxdWV5S3ZoRkJyNkV1cmRkcmhJVzM2dGRlZ2JnMWhPM2NIaS15LS1aUk5xY09lbGYyRmF1X1NndURGNXZQQW5Odm9RdjdWTHZMZ1ktS3ZUM0hnVnNSb2RXZFh6eUVqLUFR?oc=5",
-  "auto": true
- },
- {
-  "id": "dockers-makes-india-debut-with-e-commerce-launch-thomas-scot-e7013",
-  "date": "2026-12-13",
-  "tag": "Market entry",
-  "title": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion",
-  "body": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "ET Retail",
-  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZXhuOWhaU3JCbFNmQVAxczFjUHVPMnR2RFhGR3BlMnJpV1Z5VU82Q3hRQkEtR1ltNHhqZEh0NGhuU0NTWHg0Wl9jOVMtUWxFVFozM19XdDRCSzhMRlJjNGtTSGNJTGV3SFI0X1RUUDNOazA1VUZnVjhHZGJtN29zQXpjYTN6ZVRGaE5GWmVKRU1KNTNqb0Jid1MxRkJOQnVvVmdQRHlKaW9RUnVpdVpvcUJ3ZGdKcy10bThJNmRvNlVXNnprME13ODNLQUFWQ3NfT0k3N01uWF9rbFdMSnp0MnNjeXYzeDMyeG9MbDl1bVhKTEYt0gH6AUFVX3lxTE9sbHpMS0xMellLZWpfZ1dXdjVTNU1HeVFWUGM5WmplaWZNWkd4dVBlS29yUWJzcGRla2J2TGhlREdsTE5TdC1WYXJqZzhfTF9sUnpTUkxFZV96UDAxOW1zLUQtYXlQY3VLRnZwVjR6ZkJ1NDFDWVBNZ0lLVWdmUUV1ZGJrZGRhQ0tXSmprUnZhZnJTcU9idjhpaExqTjhfWE9RaGlYd01Ddm9XNERXV3RXS1VGYkczT2pmZ0Nrdno5Nl91cVRVM0FEYzExNDNmN1lLSTQyRGdmWGF1ZEdTd2xsMXJ5eDcxaHk4VlhTYUtac3dVRE9fYWZyNWc?oc=5",
-  "auto": true
- },
- {
-  "id": "lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-ci-7641c",
-  "date": "2026-12-13",
-  "tag": "Market entry",
-  "title": "Lulu Group India opens 8th Bengaluru outlet in Electronic City: Check list of stores in city, nationwide tally",
-  "body": "Lulu Group India has opened its eighth Bengaluru store, Lulu Neeladri, in Electronic City, taking its total outlets across India to 25. The 85,000 sq. ft. outlet is expected to create 1,500 jobs, while the group plans further expansion in Bengaluru and other parts of…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-city-check-list-of-stores-in-city-nationwide-tally-11797063858091.html",
   "auto": true
  },
  {
@@ -231,19 +558,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/elon-musk-s-spacex-planning-to-construct-a-64-foot-tall-wall-around-data-center-in-mississippi-here-s-why-11797046760180.html",
-  "auto": true
- },
- {
-  "id": "openai-eyes-h1-2027-ipo-after-anthropic-debut-can-public-mar-ad79b",
-  "date": "2026-12-13",
-  "tag": "Market entry",
-  "title": "OpenAI eyes H1 2027 IPO after Anthropic debut: Can public markets justify its $1.25 trillion valuation?",
-  "body": "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings. It may need to surpass its $1.25 trillion private valuation, but questions about revenue growth, its consumer-focused business model could complicate its pitch.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/openai-eyes-h1-2027-ipo-after-anthropic-debut-can-public-markets-justify-its-1-25-trillion-valuation-11797044026277.html",
   "auto": true
  },
  {
@@ -335,58 +649,6 @@
   "credit": "",
   "source": "CNBC TV18",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTNiMHl1STU5cnhSdlYtOE1PUjN4YkZDcUVBdGpGaHNUaUU2WjB6dmY5RnpUQ0VUT0JBUG5qNEZOakZVSHpFdTNsOGVQM0dDeExHOU50MGpYNkVSV18wa0FJdFU2dXBXM2g1cm1VMi1tWHNCVjV5eHB6RUkzSjVTN0Q0Q0dESlgxLTd6V3E0dDZnZG1XdUphUU1lVzJCY1N0Szk2T2NZcC1GN1M5YzBhQVU3QTJTbjdtZFJhcDgwdDh0WHZmamfSAcsBQVVfeXFMT21tSVAyMk1KQkV6VWljcFIyaU1ULTRZTjU5ZDhNRE1UQjFrYnZnNllIa1Q4UXgwbjhnSUl6XzkxdWFLbE1RSFRUNW41T2VmMjNydVBpTUk3QnFvOUxMcGVZSm42TTczaVBuU1RyRkpOTXZFbEFBNTJoMUttcVZYTUZMZWpHYlNqQXkxRkFfTnNGS19JTGVuanVrTGJST1dqTE5IdksxUkNBbmpTbk03VUNCWGluZVZEbjh3UkktOU5WenoxTGY4VTlkM3M?oc=5",
-  "auto": true
- },
- {
-  "id": "mercedes-benz-bmw-audi-and-porsche-may-come-at-a-lower-price-85fbc",
-  "date": "2026-12-13",
-  "tag": "Pricing",
-  "title": "Mercedes-Benz, BMW, Audi, and Porsche may come at a lower price with India-EU deal",
-  "body": "Mercedes-Benz, BMW, Audi, and Porsche may come at a lower price with India-EU deal",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPXzczNVlOY0tDZGw0SFc2RWhGUWZxM1dLTzFGRVFRQXl3aUxWa2pzaFVFRk5EUXVMdkFIR2R4VVNHZlkxd3B1ZkRKT0RGOUtWZTdzd0xzdThHdmpzWkpZUjlPY1N4c3J3YTJlUUpmVDdhS1I3OUpvOW81OVN5Wm94alhYYjBmbWJTWnUwckRrU09rTVVHN1VZbDdyNjVoVkVzVHkxTU52a1k5WEN4OS1DQzN1RGk4VXJxZ0s3UlFNQlk1Zjhsb1p1QzN2OEVlSW5WT084TU05SFFOd2xJYkhTdnlsTUlvN0dmV0xVMWNyV3FRbnA3TlFaRkRNbjd6YVVRb1Vsc2RRbUtlOUFqX0Ryb1p4bXZSVEo5MTBiZWxJb2IxeGlpM21TY2dMQlhBekNoMTNYZy1vNU5DZE1uaktMT0hTcndNaTdDTkNHdGZ1MzgwY1Y5d0FKRkRnd2VRN19mZVJ3VFQ3MXbSAegCQVVfeXFMT183MzVZTmNLQ2RsNEhXNkVoRlFmcTNXS08xRkVRUUF5d2lMVmtqc2hVRUZORFF1THZBSEdkeFVTR2ZZMXdwdWZESk9ERjlLVmU3c3dMc3U4R3Zqc1pKWVI5T2NTeHNyd2EyZVFKZlQ3YUtSNzlKbzlvNTlTeVpveGpYWGIwZm1iU1p1MHJEa1NPa01VRzdVWWw3cjY1aFZFc1R5MU1OdmtZOVhDeDktQ0MzdURpOFVycWdLN1JRTUJZNWY4bG9adUMzdjhFZUluVk9POE1NOUhRTndsSWJIU3Z5bE1JbzdHZldMVTFjcldxUW5wN05RWkZETW43emFVUW9VbHNkUW1LZTlBal9Ecm9aeG12UlRKOTEwYmVsSW9iMXhpaTNtU2NnTEJYQXpDaDEzWGctbzVOQ2RNbmpLTE9IU3J3TWk3Q05DR3RmdTM4MGNWOXdBSkZEZ3dlUTdfZmVSd1RUNzF2?oc=5",
-  "auto": true
- },
- {
-  "id": "eaaa-india-alternatives-ltd-share-price-live-today-1659c",
-  "date": "2026-12-13",
-  "tag": "Pricing",
-  "title": "EAAA India Alternatives Ltd. Share Price Live Today",
-  "body": "EAAA India Alternatives Ltd. Share Price Live Today",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzFQaEVfU21DZzB0eWZ3Qm9USVNqY2h6NXF4X3NaOHNTdkhNSlFuVkRreDU1QWlmNzY2VHFpN2pVc1RhZmctaHdyUjJrMUVSNWltRTV4RzFzVHEtNjBEVkVKNUNoYVZHaHRDcVkybnRrd0ppY0hIMGp2bmN4MzdPWkFYVFJPSUtEdnhYbV9pUQ?oc=5",
-  "auto": true
- },
- {
-  "id": "lic-buys-2-stake-in-tata-power-over-a-year-raises-holding-to-c7bc1",
-  "date": "2026-12-13",
-  "tag": "M&A",
-  "title": "LIC buys 2% stake in Tata Power over a year, raises holding to 7.02%",
-  "body": "LIC buys 2% stake in Tata Power over a year, raises holding to 7.02%",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdlBxU2pqLVBNMHBRaWtxbC05S1N6eTJjcnd3OHJaZ3VBWllQcnBtYXJhWDh3YjZQQjhpbTA4T2RmbVFYRnctbl9BZDNnRHJVZVpwUjNudGNvdDV5UGxxR05CM3lqRG45OG51cVR1NzZndTdYM2VpZ2NBdWNxV0o5UFV2VGdCUWx3ay1hMXZ4eFBXTl9zbHNhQUp6d3hPNGh1blRLdXE3RE1FTC04ejVjZHN4MDVxQ0oyUmxwS3lBQWstTHVJbkd6aWkwcTQ2NlXSAdQBQVVfeXFMUDNlX2RBMng3X0x5dERnNTZ6dDM4aTdtcWNXQndaYkhOY0JUd3RZMDdKR3ItRjQ2NzczckREMzBCaFFaOTJ6OC1aaDRtRlFVVFpObEdRZWFfdGJiZGphbXlEcEdlLWpkR0gtMlZQd0xyVHpRX0N0NmJYa3otSEZ2dFhiWXZ3dHRDaE90NHRjbGM3UHNxSmZCOURwNm9VR2RfeDRNOF90ZEo1SkdSZ216S2xXNGZFRmZUV3d2eHljMWF5N3ZZSHZGYUhxcS13dndzZDNFMlo?oc=5",
-  "auto": true
- },
- {
-  "id": "manipal-health-enterprises-ltd-share-price-live-today-f9768",
-  "date": "2026-12-13",
-  "tag": "Pricing",
-  "title": "Manipal Health Enterprises Ltd. Share Price Live Today",
-  "body": "Manipal Health Enterprises Ltd. Share Price Live Today",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHozdERRQ1BMeGIxUUFzQktzRGlURHlGMFNEQlN5aFFSUXVSM1BoZlRVOElsRG9WcEZjMmhoNDhaZm9jTnVDRWp6NUROTzVkQnpvWTFNQ0twZlItR1VtRlozRkl1OHctMUZWTXlOLXVianVhZHp5Y0R0c0tTQjRQblBJbEhsTzNsNzVRSm9wYmlfQnc?oc=5",
   "auto": true
  },
  {
