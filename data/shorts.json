@@ -1,5 +1,483 @@
 [
  {
+  "id": "adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-ai-de429",
+  "date": "2026-12-18",
+  "tag": "Market entry",
+  "title": "Adani explores an airline venture with IndiGo co-founder Rakesh Gangwal",
+  "body": "The Adani Group is in exploratory talks with IndiGo co-founder Rakesh Gangwal about a planned airline venture, the Economic Times reports. It's a sharp turn: a year ago Jeet Adani said the group had no interest in thin-margin airlines, and in July Adani Enterprises called airline reports baseless. In November, its CFO confirmed the group had sought government approval to invest in airlines.",
+  "why": "An airport operator entering airlines raises classic questions of vertical integration, conflicts of interest and competition in a duopoly.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/articleshow/136823606.cms",
+  "auto": true,
+  "orig": "Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The Adani Group is exploring a partnership with Rakesh Gangwal, who co-founded IndiGo, for its planned airline venture, the Economic Times reports; talks are described as exploratory.",
+      "On 27 November, Adani's group CFO said the conglomerate had asked the government for permission to invest in airline ventures, through companies, funds or entrepreneurs planning to enter the sector."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is vertical integration in aviation. Adani already operates eight airports; owning or backing an airline would extend it into the next step of the value chain."
+     ],
+     "list": [
+      "Market gap: India's skies are dominated by IndiGo and Air India.",
+      "Know-how: Gangwal helped build India's largest low-cost airline.",
+      "Conflict: airport rules cap operators at 10% of any scheduled airline."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The 10% cap comes from the 2006 privatisation agreements for Delhi and Mumbai airports; Adani Airport Holdings sought an exemption in June 2026. Adani's CFO has argued India needs 30,000 daily flights."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the government relaxes the airport-airline ownership cap.",
+      "Gangwal's role and the size of any investment."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "Twelve months ago, Adani said it didn't want to run an airline. Now it's talking to IndiGo's co-founder. Here's what changed and what it would mean.",
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The Adani Group is in early talks with Rakesh Gangwal, the co-founder of IndiGo, about a possible airline venture. The talks are exploratory, and no deal has been announced.",
+      "It follows a confirmation on 27 November by group CFO Jugeshinder 'Robbie' Singh that Adani had approached the government to invest in airlines. He said the group wanted flexibility to back companies, funds or entrepreneurs rather than necessarily run a carrier itself."
+     ]
+    },
+    {
+     "h": "A year of mixed signals",
+     "p": [
+      "In December 2025, Jeet Adani, a director at Adani Airports, told Reuters the group wasn't interested in airlines because margins are thin and it lacked the mindset to run one. In July 2026, Reuters reported the group was considering launching an airline; Adani Enterprises called those reports baseless the next day. Meanwhile, in June, Adani Airport Holdings had asked authorities to relax rules limiting airport operators' stakes in airlines."
+     ]
+    },
+    {
+     "h": "The framework: should an airport owner run an airline?",
+     "list": [
+      "Synergies: slots, terminals, retail and data across both businesses.",
+      "Conflict of interest: rival airlines may fear unfair treatment at Adani airports.",
+      "Economics: airlines have notoriously thin margins and high fixed costs.",
+      "Timing: demand is rising and the market is concentrated, which policymakers want to change."
+     ]
+    },
+    {
+     "h": "Why the market may want a third player",
+     "p": [
+      "India's domestic aviation is largely a duopoly of IndiGo and Air India. In December 2025, IndiGo cancelled thousands of flights due to a pilot shortage, prompting government action on fares. Reports say the government has privately nudged business groups to consider starting airlines. A well-funded new entrant could increase competition, but past airline failures show how hard the business is."
+     ]
+    },
+    {
+     "h": "If this came up in a case interview",
+     "p": [
+      "'An airport operator wants to enter the airline business. Should it?' Structure: (1) market — demand growth, competition, pricing; (2) capabilities — what it brings, what it lacks (partner with experienced operators); (3) economics — capital needs, break-even timeline; (4) regulatory and reputational risks — ownership caps, neutrality concerns. Recommend an entry mode: minority stake, JV or own launch."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Vertical integration",
+     "Owning more steps of a value chain, such as airports and airlines."
+    ],
+    [
+     "Duopoly",
+     "A market dominated by two firms."
+    ],
+    [
+     "Slot",
+     "Permission to use an airport runway at a specific time."
+    ],
+    [
+     "Cross-ownership cap",
+     "A limit on how much one company can own of a related business."
+    ]
+   ],
+   "sources": [
+    [
+     "Skift: Adani says it wants to invest in Indian airlines after mixed signals",
+     "https://skift.com/2026/11/30/adani-says-it-wants-to-invest-in-indian-airlines-after-months-of-mixed-signals/"
+    ],
+    [
+     "The Wire: Adani denies airline plans even as it seeks rule relaxation",
+     "https://m.thewire.in/article/business/adani-denies-airline-plans-as-it-seeks-relaxation-of-airport-airline-ownership-rules/amp?utm=relatedarticles"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "accenture-q1-revenue-rises-4-to-19-4-billion-17cd0",
+  "date": "2026-12-18",
+  "tag": "Strategy",
+  "title": "Accenture's revenue rises 4% to $19.4 billion as consulting demand holds",
+  "body": "Accenture, the world's largest consulting and IT services firm, reported first-quarter revenue of $19.4 billion, up 4%, landing within its guidance of $18.95–19.60 billion. Investors watch Accenture as a barometer for corporate tech spending, and for whether AI is shrinking or growing the market for consultants and Indian IT firms.",
+  "why": "Accenture's results set the tone for Indian IT and for consulting demand worldwide.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/info-tech/accenture-q1-revenue-rises-4-to-194-billion/article71827685.ece",
+  "auto": true,
+  "orig": "Accenture Q1 revenue rises 4% to $19.4 billion",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Accenture's first-quarter revenue rose 4% to $19.4 billion, BusinessLine reports.",
+      "In September, it had guided first-quarter revenue of $18.95–19.60 billion and full-year growth of 3–6% in local currency."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Read Accenture as a leading indicator. Its bookings and revenue show whether clients are committing to big transformation projects or cutting back."
+     ],
+     "list": [
+      "Bookings: signal future revenue.",
+      "AI: generative AI deals are growing but may lower prices on traditional work.",
+      "Read-across: TCS, Infosys and others compete for the same budgets."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Quarterly revenue has edged up over the past year."
+     ],
+     "line": {
+      "title": "Accenture quarterly revenue",
+      "unit": "$ billion",
+      "points": [
+       [
+        "Q1 FY26",
+        18.7
+       ],
+       [
+        "Q4 FY26",
+        18.7
+       ],
+       [
+        "Q1 FY27",
+        19.4
+       ]
+      ],
+      "note": "Sources: Verdict/Yahoo Finance, RTTNews, BusinessLine"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "New bookings and AI-related bookings in the release.",
+      "Whether full-year guidance changes."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "tiktok-fined-2-billion-as-eu-targets-features-that-keep-user-7749c",
+  "date": "2026-12-18",
+  "tag": "Crisis",
+  "title": "EU fines TikTok $2 billion over design that keeps users scrolling",
+  "body": "The European Commission has fined TikTok about $2 billion, saying it failed to assess the serious risks its design posed to users. In February, the EU had preliminarily found that features such as infinite scroll, autoplay and personalised feeds made the app addictive. It is the first time the EU has acted against a platform for its design itself.",
+  "why": "Regulating product design, not just content, could change how every social app is built and monetised.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
+  "auto": true,
+  "orig": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The EU's executive arm fined TikTok $2 billion, saying its investigation found TikTok neglected to assess the serious risks its design posed, the Economic Times reports.",
+      "In February 2026, the Commission preliminarily found TikTok in breach of the Digital Services Act for addictive design, including features that constantly reward users with new content."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Engagement-driven business models face a new kind of regulatory risk: the product's core features themselves."
+     ],
+     "list": [
+      "Design: infinite scroll and autoplay are under scrutiny.",
+      "Cost: fines can reach 6% of global turnover under the DSA.",
+      "Strategy: platforms may need to trade some engagement for compliance."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "TikTok has more than 200 million active users in the EU, one of the fastest-growing networks ever."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Design changes TikTok must make in Europe.",
+      "Similar cases against Meta and YouTube."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "paytm-back-in-talks-to-acquire-cashfree-at-a-reduced-price-r-e31e2",
+  "date": "2026-12-18",
+  "tag": "M&A",
+  "title": "Paytm revives talks to buy payments firm Cashfree at a lower price",
+  "body": "Paytm is back in talks to acquire Cashfree Payments at a reduced price, with Razorpay also in the fray, the Economic Times reports. Separately, Mint says Cashfree is discussing a stake sale with Paytm and investors at about a $250 million valuation. Cashfree has previously denied acquisition reports, and no deal has been announced.",
+  "why": "Consolidation is reshaping India's payment gateway market as funding tightens and margins thin.",
+  "image": "",
+  "credit": "",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSkZRblNZZnE3QjVqZnJtWXFwRjEwcUtnRzVBQ1o5ZHRkZjQzTmxFWHc3UWljNDZrdl92Uk5oMk55ZkVacHdSaWJNRFlZUlJuRGtrd3BoTThLZDlnZzhWSkZremx5TmRQS3gwQUxNMU9lNWZ1d3RhdEZPM0YybWZqZFBrdkZvd0VmMWl4QmRlNnQzYXZHSUY3b1VTa19TYjNLV09lQ1ZydnZGdlBPUmhPRVQwZTRja1ptb0F4MjJEcFVfdm9VeHVYN1dYUnFxbF9FTExtMFhMSkdrZl8xeFg0VlA1dnQ4RUnSAewBQVVfeXFMUDVfWUlfZkNVQ3FYR1B1cE5sRmZLalFRazFKSXp1UC16WFF1Tm1mVEs1Ml9sNzBXUUctOGF1NktvbWlPcWNZRGlhV0d1WDI4TDk0Y1BOaDNHVXpoZ01YTTdZdHdvV3FlVlFxSWJxb1BZWnRXdExGNmN4c2dtRVpHeTk3NXhyUzQ5OXBpTkNMLXJ6U3lobTZPTkVPVEVGR0tnZlc3eEJfSFNPWXpWcjhrOWZqOFJPLWlBTko5Y0VzOVJRMl81elVCZnlFZ2hUWS1VY0NoTUJyT3IxNXlHRGxCMUdsX3dwOHNiQTNVei0?oc=5",
+  "auto": true,
+  "orig": "Paytm back in talks to acquire Cashfree at a reduced price; Razorpay also in the fray: Sources",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Paytm has resumed talks to acquire Cashfree at a reduced price, with Razorpay also interested, the Economic Times reports.",
+      "Mint reports the deal could value Cashfree at about $250 million and close in a few months."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Payments is a scale business with thin margins. Buying a rival adds merchants and volume without the cost of acquiring each one."
+     ],
+     "list": [
+      "Scale: more merchants on one platform lowers cost per transaction.",
+      "Licences: payment aggregator approvals have value.",
+      "Price: lower valuations favour buyers."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The reported valuation is about $250 million."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether Paytm or Razorpay wins.",
+      "Regulatory approval for any deal."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapp-0259d",
+  "date": "2026-12-18",
+  "tag": "Strategy",
+  "title": "Up to $211 billion of Nvidia's sales next year depends on cash-strapped 'neoclouds'",
+  "body": "Up to $211 billion of Nvidia's potential sales next year depends on 11 'neocloud' partners, the specialised AI data-centre operators that rent GPUs, Mint reports. Many face funding shortages and delayed projects. Separately, Bloomberg reports Nvidia has proposed revenue-sharing terms to cloud providers, a sign it may share risk to keep demand flowing.",
+  "why": "Customer concentration and financing risk can hit even the most dominant supplier.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html",
+  "auto": true,
+  "orig": "Up to $211bn of Nvidia’s sales next year rides on cash-strapped neoclouds. How far will it go to save them?",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Up to $211 billion in potential Nvidia sales next year depends on 11 major neocloud partners, Mint reports, but funding shortages, delayed data centres and tighter lending are risks.",
+      "Bloomberg reports Nvidia has proposed revenue-sharing terms and other details of a new business model to cloud providers."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is customer concentration and vendor financing. When a supplier's buyers depend on borrowed money, the supplier's growth depends on credit markets."
+     ],
+     "list": [
+      "Concentration: a few buyers drive large sales.",
+      "Vendor support: revenue sharing shifts risk to the supplier.",
+      "Cycle risk: tighter credit can delay orders."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The $211 billion figure covers potential sales tied to 11 neocloud partners."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Neocloud funding rounds and debt deals.",
+      "Details of Nvidia's revenue-sharing model."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "tata-cars-to-get-dearer-by-up-to-35-000-its-fifth-price-hike-6c0fc",
+  "date": "2026-12-18",
+  "tag": "Pricing",
+  "title": "Tata Motors raises car prices by up to ₹35,000, its fifth hike this year",
+  "body": "Tata Motors Passenger Vehicles will raise prices by up to ₹35,000, its fifth increase this financial year, following Maruti's fifth hike earlier this week. At an illustrative 0.5% increase, a ₹10 lakh car would cost ₹5,000 more. Carmakers say steel, precious metals and other input costs keep rising.",
+  "why": "Industry-wide price moves show cost pressure, and how firms follow each other to avoid losing share.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/tata-cars-to-get-dearer-by-up-to-35000-its-fifth-price-hike/article71827245.ece",
+  "auto": true,
+  "orig": "Tata cars to get dearer by up to ₹35,000, its fifth price hike",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Tata Motors will raise vehicle prices by up to ₹35,000, its fifth hike, BusinessLine reports.",
+      "The move comes days after Maruti announced its fifth price hike of the year, up to ₹30,000 from January."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Price leadership: when the market leader raises prices, rivals often follow, reducing the risk of losing customers."
+     ],
+     "list": [
+      "Cost pass-through: rising inputs pushed to buyers.",
+      "Timing: January hikes are common in autos.",
+      "Demand risk: repeated hikes can push buyers to wait."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "An illustrative 0.5% increase adds ₹5,000 to a ₹10 lakh car."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "January car sales after the hikes.",
+      "Whether others like Hyundai and Mahindra follow."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "deeptech-companies-raised-3-1-billion-in-2026-up-38-from-2-3-b69d4",
+  "date": "2026-12-18",
+  "tag": "Strategy",
+  "title": "Indian deeptech funding jumps 38% to $3.1 billion in 2026",
+  "body": "Indian deeptech startups raised $3.1 billion in 2026, up 38% from $2.3 billion in 2025, according to a report cited by BusinessLine. The year also saw 14 acquisitions and five public listings. Deeptech covers areas like AI, semiconductors, space and robotics, where products take longer and more capital to build.",
+  "why": "Rising deeptech funding signals investors betting on India for hard technology, not just consumer apps.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/deeptech-companies-raised-31-billion-in-2026-up-38-from-23-billion-in-2025-report/article71827546.ece",
+  "auto": true,
+  "orig": "Deeptech companies raised $3.1 billion in 2026, up 38% from $2.3 billion in 2025: Report",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Deeptech companies raised $3.1 billion in 2026, up 38% from $2.3 billion in 2025, a report says.",
+      "The year saw 14 acquisitions and five public listings."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Deeptech needs patient capital: long R&D cycles, high upfront costs, but strong defensibility once products work."
+     ],
+     "list": [
+      "Capital: larger rounds needed before revenue.",
+      "Exits: acquisitions and IPOs prove returns.",
+      "Policy: government missions support chips, space and AI."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Funding rose from $2.3 billion to $3.1 billion year on year."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "More deeptech IPOs in 2027.",
+      "Debt funding for capital-heavy projects, which lags."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "zostel-s-unfinished-oyo-deal-returns-to-court-a-day-before-p-1e395",
+  "date": "2026-12-18",
+  "tag": "Crisis",
+  "title": "Zostel's old claim on OYO returns to court a day before PRISM's ₹3,350 crore IPO listing",
+  "body": "OYO has challenged Zostel's claim to a 7% equity stake in the Delhi High Court, arguing a 2015 term sheet between them was not binding. The hearing comes a day before PRISM, OYO's parent, lists after a ₹3,350 crore IPO. Unresolved legal claims are a common risk factor investors weigh when a company goes public.",
+  "why": "Old deal disputes can resurface at IPO time and affect a company's ownership and valuation.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html",
+  "auto": true,
+  "orig": "Zostel’s unfinished OYO deal returns to court a day before PRISM’s ₹3,350 crore IPO listing",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "OYO has challenged Zostel's claim to a 7% stake before the Delhi High Court, arguing the 2015 term sheet was not binding, Mint reports.",
+      "The hearing comes ahead of the listing of PRISM, OYO's parent, after a ₹3,350 crore IPO."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Term sheets usually set out deal terms but are often non-binding. Disputes over whether a deal was agreed can linger for years."
+     ],
+     "list": [
+      "Legal risk: claims on equity can dilute existing shareholders.",
+      "Disclosure: IPO documents must list major litigation.",
+      "Lesson: close deals formally or document termination."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Zostel claims 7% of OYO's equity; the IPO raised ₹3,350 crore."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The court's ruling on the claim.",
+      "PRISM's listing-day performance."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "hdfc-amc-joins-institutional-rush-to-tap-india-s-private-cre-f1974",
   "date": "2026-12-18",
   "tag": "Market entry",
@@ -23,19 +501,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/new-proposal-bring-biologics-vaccines-patients-11-months-sooner-manufacturers-launch-inventory-regulatory-formalities-11797499044298.html",
-  "auto": true
- },
- {
-  "id": "kwality-wall-s-to-buy-64-stake-in-go-zero-for-rs-430-crore-2ca7b",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Kwality Wall’s to buy 64% stake in Go Zero for Rs 430 crore",
-  "body": "Kwality Wall’s to buy 64% stake in Go Zero for Rs 430 crore",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWRHN005UTRvVGpKSnUwSkRZdHkxa1NYNlIyUVY4Y29TMEZyOVhzbDhSRnk5UWNwV2p2RHE5T09mcU1CYXc4YnphdWE0ZlBaNlZXTHFoaXpXSUlCakM3eGxhSnR3NmZGd0oySUNFb1c1N245RTNPUG9STFdNZm8yQVdtd2pKbnJ3YVc5THVUeHltZ2taME1CMHIyQjZoNjdzYmsySVBWblpOem5TdUdTUi01RENPRUVPd045QldFZnZXRmE4azNEWVBPeDlza3FnSEpGekJObnRwMUHSAeABQVVfeXFMT2V2S3g1NFo4U1lHenFCRDA3Tkg2REh3bHVxUEZKTUNDUXFHZ2tKNjN4bVNhaHppLVZTUkJWd2F1VXMwcUdyVDdiYkk3NVhwWnZwcHJlR0pjejVuUWNkTXh1QU1MZUJRU2NrLUJlWWN6RTF5T082SVo2YkJtMjlLN0RIZk4zaTNYXzRPR3YxODdzVkpsOEtlOURudGFhZzh1bjFucmFzZWMzMEJSdUJjbnlBd1pDU3BEZUozOHNUUWd6TDdmNTJfcnZhdk1uMDg1VVpzbWxDNHFLT3hnLVhkUlo?oc=5",
   "auto": true
  },
  {
@@ -91,97 +556,6 @@
   "auto": true
  },
  {
-  "id": "paytm-back-in-talks-to-acquire-cashfree-at-a-reduced-price-r-e31e2",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Paytm back in talks to acquire Cashfree at a reduced price; Razorpay also in the fray: Sources",
-  "body": "Paytm back in talks to acquire Cashfree at a reduced price; Razorpay also in the fray: Sources",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSkZRblNZZnE3QjVqZnJtWXFwRjEwcUtnRzVBQ1o5ZHRkZjQzTmxFWHc3UWljNDZrdl92Uk5oMk55ZkVacHdSaWJNRFlZUlJuRGtrd3BoTThLZDlnZzhWSkZremx5TmRQS3gwQUxNMU9lNWZ1d3RhdEZPM0YybWZqZFBrdkZvd0VmMWl4QmRlNnQzYXZHSUY3b1VTa19TYjNLV09lQ1ZydnZGdlBPUmhPRVQwZTRja1ptb0F4MjJEcFVfdm9VeHVYN1dYUnFxbF9FTExtMFhMSkdrZl8xeFg0VlA1dnQ4RUnSAewBQVVfeXFMUDVfWUlfZkNVQ3FYR1B1cE5sRmZLalFRazFKSXp1UC16WFF1Tm1mVEs1Ml9sNzBXUUctOGF1NktvbWlPcWNZRGlhV0d1WDI4TDk0Y1BOaDNHVXpoZ01YTTdZdHdvV3FlVlFxSWJxb1BZWnRXdExGNmN4c2dtRVpHeTk3NXhyUzQ5OXBpTkNMLXJ6U3lobTZPTkVPVEVGR0tnZlc3eEJfSFNPWXpWcjhrOWZqOFJPLWlBTko5Y0VzOVJRMl81elVCZnlFZ2hUWS1VY0NoTUJyT3IxNXlHRGxCMUdsX3dwOHNiQTNVei0?oc=5",
-  "auto": true
- },
- {
-  "id": "tata-cars-to-get-dearer-by-up-to-35-000-its-fifth-price-hike-6c0fc",
-  "date": "2026-12-18",
-  "tag": "Pricing",
-  "title": "Tata cars to get dearer by up to ₹35,000, its fifth price hike",
-  "body": "At an illustrative 0.5 per cent increase, a vehicle priced at ₹10 lakh would become dearer by ₹5,000",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/tata-cars-to-get-dearer-by-up-to-35000-its-fifth-price-hike/article71827245.ece",
-  "auto": true
- },
- {
-  "id": "accenture-q1-revenue-rises-4-to-19-4-billion-17cd0",
-  "date": "2026-12-18",
-  "tag": "Strategy",
-  "title": "Accenture Q1 revenue rises 4% to $19.4 billion",
-  "body": "Accenture Q1 revenue rises 4% to $19.4 billion",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/info-tech/accenture-q1-revenue-rises-4-to-194-billion/article71827685.ece",
-  "auto": true
- },
- {
-  "id": "zostel-s-unfinished-oyo-deal-returns-to-court-a-day-before-p-1e395",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Zostel’s unfinished OYO deal returns to court a day before PRISM’s ₹3,350 crore IPO listing",
-  "body": "OYO has challenged Zostel's claim to a 7% equity stake before the Delhi High Court, arguing that the 2015 term sheet was not binding. The hearing comes ahead of its ₹3,350 crore IPO listing.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/zostels-unfinished-oyo-deal-returns-to-court-a-day-before-prism-s-rs-3-350-crore-ipo-listing-11797521532212.html",
-  "auto": true
- },
- {
-  "id": "rising-flash-prices-to-drive-corporate-storage-budgets-in-20-dd940",
-  "date": "2026-12-18",
-  "tag": "Pricing",
-  "title": "Rising flash prices to drive corporate storage budgets in 2027",
-  "body": "A joint study has shown that 87% of organisations expect an annual data growth of 10–30%, with efficiency emerging as a key purchase consideration for at least 66% organisations",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/info-tech/rising-flash-prices-to-drive-corporate-storage-budgets-in-2027/article71827603.ece",
-  "auto": true
- },
- {
-  "id": "tiktok-fined-2-billion-as-eu-targets-features-that-keep-user-7749c",
-  "date": "2026-12-18",
-  "tag": "Crisis",
-  "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
-  "body": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/tech/technology/tiktok-fined-2-billion-as-eu-targets-features-that-keep-users-scrolling/articleshow/136827251.cms",
-  "auto": true
- },
- {
-  "id": "deeptech-companies-raised-3-1-billion-in-2026-up-38-from-2-3-b69d4",
-  "date": "2026-12-18",
-  "tag": "Strategy",
-  "title": "Deeptech companies raised $3.1 billion in 2026, up 38% from $2.3 billion in 2025: Report",
-  "body": "The year also saw 14 acquisitions and five public listings, underscoring India’s growing prominence in global deeptech investment and innovation",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/deeptech-companies-raised-31-billion-in-2026-up-38-from-23-billion-in-2025-report/article71827546.ece",
-  "auto": true
- },
- {
   "id": "govt-scraps-export-levy-on-atf-cuts-diesel-duty-to-rs-0-50-l-4ad64",
   "date": "2026-12-18",
   "tag": "Pricing",
@@ -192,32 +566,6 @@
   "credit": "",
   "source": "NDTV Profit",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU29vMjUyX0g4N28wSUNwZ1dxakR3M2VOUDUtUlh5UDl4ZEpub21MRmwxZUJwVVE3bEczbFJiaVhqMmx3MTFlZkgwT1d6UzNQQ1VlRVhfYW1OZjc0VGwwemtBVkZvSXRXemNYcllnM0tNZmM1REk2cU9wdVk4ZlhpZkVMaDdzTmUweHBBNWN3UGdZYVpvNWdIOVJ6aWJBSFpBTTJyWWx4OXZDNnJmNEM5aGtKZEJ1Y0dqeWhPbXdTOFBkMGMxNXVnc3ZUNWY1dV96VXVLStIB3AFBVV95cUxPSUltM0hXSWxBMDZ4aDBYQkUyNVZVa2pVcGhRNktPT1FCU0Q1ZmI0SVNmZER4QmpqYnlqVTFrN0UydGNMd0Z2dVJ1Vk5JREx6eUhPTXlsdnRwRk9pcEQtS1QwcjBuNFlkUlpmU0JENkhSeU1Nc0U3bHdwOUR0ckhYblZOcnMxQzdUVUN5SFVoTVZiV0xqWjJRYXU5R3F4X1FyOTdUclJ2QlpCOURWYmNMWTQyQnU5Sm90a0c2YjUxSU5SMlpxVXp2aFVUYUROZGpXQll1RlhRYV9fRTJZ?oc=5",
-  "auto": true
- },
- {
-  "id": "adani-in-talks-with-indigo-co-founder-rakesh-gangwal-for-air-c661e",
-  "date": "2026-12-18",
-  "tag": "Market entry",
-  "title": "Adani in talks with IndiGo co-founder Rakesh Gangwal for airline entry: Report",
-  "body": "Adani in talks with IndiGo co-founder Rakesh Gangwal for airline entry: Report",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU3FVbW9kWWhibzljQzE2REQ5TkI2bFVlSTZfZ1NDdUxCcTBoUWJiU1h2ZVJ6VjNGLW9VZlFSQ2NlX1cyMVlGVi04YkpFczdNS3pRMHJNTkZmMng3VnIwVDRaVHFXNWNfcW5iQXVWRHNOaHBhWXAyVVNvMFVaVkx5UTJvMWNsMHJRZ3JnS0ZBXzBzUkxDZlE5V0c2SEpyV1lEb2JMLVVJVXVMVWFaTkREWk5KLWRJS1hBbk1IaThPYXNtbzNhR3VicTF1MktKSGlDNjdROXdHa2dBWWxZMXZBMDVWV3Y5MlZYdjNuODRZTnl6VmxMN0HSAfsBQVVfeXFMT0ZBYlQ5YUJTaXVEbENQeWRaTS1ZR2J6Z0ZJdk5TYzhwSkpQWkF4bWR3VjZmSHBXUWpVLTB4Zi1WRjJ0SV9iS2xLMlZhUExNbTlBNnRpS2M3UVRITHY4X2ZIYTMxWERWeDBEQzc2UW1RdkNtQUFFRkYyY1pscUJzc1ZYVlBkLThEZURKZFZVZkV4N1NCSG1nWUhMT1RaLWpMRlZXV3FVNlBHa09MMEc4eHZER2tYWVdTVFdSS01oQ3dQQUJOMW9ja2VwRzVyM2RfUzJmLVgwU2pXd0c0cmFjWG42Qy1kcmViSTRnMnZ1cTZ0d0JpdTMyYVVndTQ?oc=5",
-  "auto": true
- },
- {
-  "id": "bulk-deals-carnelian-amansa-holdings-buy-2-5-stake-in-fibe-p-0a721",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Bulk Deals: Carnelian, Amansa Holdings buy 2.5% stake in Fibe parent; Porinju Veliyath's Equity...",
-  "body": "Bulk Deals: Carnelian, Amansa Holdings buy 2.5% stake in Fibe parent; Porinju Veliyath's Equity...",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWndHeTRzcUU1QUo3d0VvMWlNbWN1bjlnd1VESUxIazRLT2hndmVaazRleWJtY00zTkU3Y19fRTNqcnpmMWRRZDIzbGdWOEd1bGlNUk1WNU8xanNMRFUwSDNYRmxqVkhTOGl4dFFLSVl2MDFJamVDNENPVWFJdXUtbzlOR2RsTFlNTE13Vks0QW9CY0IwblpEdXZwdDNveGVzdmVFalg5cHVPLU43TGx3dUZyVGtFX3p6bXVQR05ncWZabFdjQWZWWlpwMDFxemJkMjh1R080RGUzTUZ1RmRUQjdfZGhuVXp3ZEVmR0lNcDdFOTJGZjQ1Y0J2Mko5SkNoYzRBSHE4N2VicC1tWnN3eHJhdmVtUFNLQV9lQ08ydUTSAaYCQVVfeXFMUGM0N1ZDR2RRSW5YMTcwTWtFTkdudC1XbUhpRkJzWldxTDVHUzdncU0tNHdvUDZTSDFTeEFaTFVZSHdjTWZId3p6SEt2cWZTNGtOR2trSktHeC0wUGZsQmtfVWhoSVd2Y3pzem8tWl9VdDFuS0JwUU5zX2hZLUROaDRzc3FmWmVRb3BhODg1N2ZtWDlQUVVxLXJReVFrejBvX1FkOENyUkUxeE5XZndIRTg2M3didW9hQkg2Vzh5elZ6NWJ2ZE5RT0lPdTRabkFvRnl4RHlEaTljSFJiUXB6STFVVGNTVG9CcDlteXlueUtaUXpVNFdkZ25OU0Z1NUZaSGs0d2JTV29jb3B6cnZWeXFIanpWUG91cHJYZ0NtWnV1ZHozamdn?oc=5",
   "auto": true
  },
  {
@@ -247,32 +595,6 @@
   "auto": true
  },
  {
-  "id": "adani-eyes-entry-into-airline-business-explores-partnership-538ba",
-  "date": "2026-12-18",
-  "tag": "Market entry",
-  "title": "Adani eyes entry into airline business, explores partnership with IndiGo co-founder Rakesh Gangwal, report says",
-  "body": "Adani eyes entry into airline business, explores partnership with IndiGo co-founder Rakesh Gangwal, report says",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPLXo2QVJTSjFIblc5dVEtOWFUNEJ1dngwZmVZMTZYU1JYOUpjbDVabXdJeVYyazFpdWxia3ZXdXRxMUU4X3ROUThsYnJwX2VDcEYxRTlWVUFRd2FTU1RmVUNGRWJJSDcwU3lJbVBqUTdiUURWcnl0T00xaUg0UWc2SElwS2VzZTNUV2JvcUxtWUcwY1ZVeW9acFRpelNKak9jOGZLSlRaenFQd2gwa1czTG5Ta2NKOFcwdTNRNTF5eHh6VklFQWlta2FzTlAtSVNaQlBZODUzUzNyMjI4ZGZhVktCSVplQmdibklnWjRIdDVmYlRqemwxRnRlcXRaUdIBgwJBVV95cUxPNmZCbElDaS1WY2t0aHdkdncxVi01aE9wTmw1WVBfVGVBbkpBcUp3Zm9HbzNMMlFBeUY0aF9YX0pRWXZmV1JpZ3JlSVVvNTJhRmp4V0VIM2MyQ05OQ3BheWFWcUtEM05KWjItdFhrcTU5TGhKQXE0UW5DN0c0RG5tMG56SzhNcW1FRmhMaU0yeExXT0h5UDlLVlFxdE1RQXZSc2hFTUE3bUp1U09DUWJnVFBNM0ZtYXh1QzJnNWh4QllZLWJ3c011WllENEZFUmtxQXpDSFQ2THFiS253RDFJYUdqUVlxOTFtTkhnb1pZS0puSG4xRV9vTXFkbGFGc2hxN2tR?oc=5",
-  "auto": true
- },
- {
-  "id": "kwality-wall-s-to-buy-go-zero-stake-build-wellness-ice-cream-e11e4",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Kwality Wall’s to buy Go Zero stake, build wellness ice cream scale",
-  "body": "The wellness label is forecast to generate ₹200–220 crore in FY27 as it moves from digital platforms toward wider retail",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/kwality-walls-to-buy-go-zero-stake-build-wellness-ice-cream-scale/article71824498.ece",
-  "auto": true
- },
- {
   "id": "foxconn-cooperating-with-police-after-reported-nvidia-chip-t-f37a3",
   "date": "2026-12-18",
   "tag": "Operations",
@@ -299,32 +621,6 @@
   "auto": true
  },
  {
-  "id": "up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapp-0259d",
-  "date": "2026-12-18",
-  "tag": "Market entry",
-  "title": "Up to $211bn of Nvidia’s sales next year rides on cash-strapped neoclouds. How far will it go to save them?",
-  "body": "Up to $211 billion in potential Nvidia sales next year depends on 11 major neocloud partners, but funding shortages, delayed data centres and tighter lending are threatening their expansion plans. How far will Jensen Huang go to keep the AI infrastructure boom alive?",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html",
-  "auto": true
- },
- {
-  "id": "adani-in-talks-with-indigo-co-founder-rakesh-gangwal-over-ai-de429",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Adani in talks with IndiGo co-founder Rakesh Gangwal over airline venture, sources say",
-  "body": "Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for its planned airline venture. Talks remain exploratory, with Gangwal potentially taking an equity stake while Adani intends to retain majority ownership. Adani has sought government approval, as its ownership of Mumbai airport currently…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/articleshow/136823606.cms",
-  "auto": true
- },
- {
   "id": "82-of-indian-organisations-report-higher-storage-costs-amid-e4698",
   "date": "2026-12-18",
   "tag": "Pricing",
@@ -335,19 +631,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/tech/internet/82-of-indian-organisations-report-higher-storage-costs-amid-nand-flash-price-hikes-finds-dell-idc-study/articleshow/136823330.cms",
-  "auto": true
- },
- {
-  "id": "tata-motors-pv-raises-prices-of-its-vehicles-by-up-to-35-000-e56ef",
-  "date": "2026-12-18",
-  "tag": "Pricing",
-  "title": "Tata Motors PV raises prices of its vehicles by up to ₹35,000",
-  "body": "Tata Motors PV raises prices of its vehicles by up to ₹35,000",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/tata-motors-pv-raises-prices-of-its-vehicles-by-up-to-35000/article71827008.ece",
   "auto": true
  },
  {
@@ -374,19 +657,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/mm-forgings-plans-310-crore-expansion-at-viralimalai/article71826819.ece",
-  "auto": true
- },
- {
-  "id": "nykaa-shares-rise-1-3-as-it-buys-majority-stake-in-deepika-p-a89c0",
-  "date": "2026-12-18",
-  "tag": "M&A",
-  "title": "Nykaa shares rise 1.3% as it buys majority stake in Deepika Padukone’s 82 East",
-  "body": "Stock opened at ₹376.95 and traded between ₹370.30 and ₹382.25, near its 52-week high of ₹384.55 (Dec 10)",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/nykaa-shares-rise-13-as-it-buys-majority-stake-in-deepika-padukones-82-east/article71826149.ece",
   "auto": true
  },
  {
