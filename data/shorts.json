@@ -1,29 +1,562 @@
 [
  {
+  "id": "cred-recorded-2-846-crore-operating-revenue-in-fy26-losses-r-2fed6",
+  "date": "2026-12-19",
+  "tag": "Strategy",
+  "title": "CRED's losses almost halve again as growth slows to 4%",
+  "body": "CRED's operating revenue rose just 4% to ₹2,846 crore in FY26, but its operating loss fell 46% to ₹159 crore, the third straight year of narrowing losses. Lending is now the engine, with managed loans above ₹23,000 crore, and 10 lakh members insure vehicles through the app. The open question is whether a premium payments club can grow again without spending heavily.",
+  "why": "CRED shows the classic late-stage trade-off: it is buying profitability by giving up growth.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/cred-recorded-2846-crore-operating-revenue-in-fy26-moved-closer-to-profitability-as-operating-losses-reduced-by-46/article71830664.ece",
+  "auto": true,
+  "orig": "CRED recorded ₹2,846 crore operating revenue in FY26, losses reduced by 46%",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "CRED reported consolidated operating revenue of ₹2,846 crore for FY26, up from ₹2,735 crore a year earlier. Its operating loss shrank to ₹159 crore from ₹298 crore. The company said this was its third consecutive year of rising revenue and falling operating losses.",
+      "The mix matters more than the headline. Managed lending assets crossed ₹23,000 crore, vehicle insurance reached 10 lakh members, and CRED launched a RuPay co-branded card with IndusInd Bank and Kuvera by CRED for wealth. Transaction value crossed ₹9 lakh crore against ₹8.5 lakh crore in FY25, and 30% of active members used five or more products."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use the growth–profitability matrix. CRED has moved from 'grow at any cost' (66% revenue growth in FY24) to 'profit first' (4% in FY26)."
+     ],
+     "list": [
+      "Revenue per user above ₹2,000 says the affluent-member model monetises well; the problem is adding members, not earning from them.",
+      "Lending is the profit pool but also the risk pool: a credit cycle hits a lending-led fintech harder than a payments one.",
+      "Cross-sell (five-plus products per member) is the lever that grows revenue without new acquisition spend."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Operating losses have fallen every year since FY23, from ₹1,024 crore to ₹159 crore. At this pace CRED is close to operating break-even, but net losses (which include ESOP costs and depreciation) were much larger in FY25, at ₹1,457 crore."
+     ],
+     "line": {
+      "title": "CRED operating loss",
+      "unit": "₹ crore",
+      "points": [
+       [
+        "FY23",
+        1024
+       ],
+       [
+        "FY24",
+        609
+       ],
+       [
+        "FY25",
+        298
+       ],
+       [
+        "FY26",
+        159
+       ]
+      ],
+      "note": "Company statements via PTI, Inc42"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether CRED turns operating profit in FY27 and discloses its FY26 net loss.",
+      "Loan quality in the ₹23,000 crore book if credit conditions tighten."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "India's most talked-about fintech is nearly out of the red. The price was growth.",
+   "sections": [
+    {
+     "h": "A quieter kind of result",
+     "p": [
+      "For years CRED was famous for flashy ads and a members-only image built around people with high credit scores. Its FY26 numbers tell a more sober story. Operating revenue rose 4% to ₹2,846 crore, while the operating loss fell 46% to ₹159 crore. That makes three years in a row of higher revenue and lower losses.",
+      "The direction is clear: CRED is no longer chasing size. It is squeezing more money out of the members it already has."
+     ]
+    },
+    {
+     "h": "From rewards app to financial supermarket",
+     "p": [
+      "CRED began as a way to pay credit card bills and earn rewards. Today the money comes mainly from three places: lending, payments and insurance. Its managed lending book crossed ₹23,000 crore in FY26, up from ₹22,000 crore in FY25. Ten lakh members now insure their vehicles through the app.",
+      "New products this year included a RuPay co-branded credit card with IndusInd Bank, gift cards and Kuvera by CRED, a separate wealth app. About 30% of active members used five or more products, and revenue per monthly transacting user was above ₹2,000."
+     ]
+    },
+    {
+     "h": "Why growth slowed",
+     "p": [
+      "Revenue grew 66% in FY24 and 16% in FY25. In FY26 it grew 4%. Part of this is deliberate. Cutting customer acquisition spend and rewards intensity lowers losses quickly but also slows the arrival of new users. CRED says it crossed 2 crore annual and 1.4 crore monthly transacting users, but its target market (affluent card holders) is finite.",
+      "There is also a ceiling on lending. Regulators have tightened rules on unsecured personal loans, and lending partners price risk more carefully late in a credit cycle."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "A consultant would frame CRED's choice with the Ansoff matrix. Market penetration among affluent Indians is largely done. Product development (wealth, insurance, cards) is where growth now comes from, and market development, reaching less affluent users, would dilute the brand that makes the model work.",
+      "The key metric is therefore not member count but products per member and revenue per member. If cross-sell keeps rising, CRED can grow modestly and profitably. If it stalls, the company may face pressure to loosen its 'creditworthy only' entry rule."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "CRED's next milestone is operating profit, which looks reachable within a year at the current pace. The harder test is net profit, since ESOP costs and depreciation pushed the FY25 net loss to ₹1,457 crore. For students of strategy, CRED is a live case in when to stop buying growth."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Operating loss",
+     "Loss from the core business before interest, tax and one-off items."
+    ],
+    [
+     "Managed AUM",
+     "Loans arranged through a platform but sitting on partner lenders' books."
+    ],
+    [
+     "ARPU",
+     "Average revenue per user over a period."
+    ],
+    [
+     "Cross-sell",
+     "Selling additional products to existing customers."
+    ]
+   ],
+   "sources": [
+    [
+     "Inc42: CRED slashes FY26 operating loss 46%",
+     "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%E2%82%B9159-cr-revenue-up-4/"
+    ],
+    [
+     "CRED newsroom: FY2024-25 results",
+     "https://newsroom.cred.club/cred-fy2024-25-wider-product-adoption-drives-2-735-crore-in-revenue/"
+    ]
+   ]
+  }
+ },
+ {
   "id": "takeover-target-imperial-should-seek-52-a-share-or-walk-away-fedd0",
   "date": "2026-12-19",
   "tag": "M&A",
-  "title": "Takeover target Imperial should seek £52 a share or walk away, investor says",
-  "body": "Takeover target Imperial should seek £52 a share or walk away, investor says",
-  "why": "",
+  "title": "An Imperial Brands investor says hold out for £52 a share",
+  "body": "Framtiden Holdings, a top-100 shareholder in Imperial Brands, told the board to seek about £52 a share or walk away from Altria and Japan Tobacco. Imperial has already rejected three approaches, the latest at £38. Many analysts expect a deal near £40. The bidders face a 24 December deadline under UK takeover rules to make a firm offer or step back.",
+  "why": "It shows how shareholders try to anchor price in a contested bid, and how far apart buyer and seller still are.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/takeover-target-imperial-should-seek-52-a-share-or-walk-away-investor-says-11797620128101.html",
-  "auto": true
+  "auto": true,
+  "orig": "Takeover target Imperial should seek £52 a share or walk away, investor says",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Altria, the Marlboro maker, and Japan Tobacco have jointly approached Imperial Brands, maker of Davidoff and Rizla. The board rejected proposals at £36.40 and £37.40, then a third at £38 a share, valuing the equity at about £28.5 billion.",
+      "In a 17 December letter seen by Reuters, Framtiden, which says it owns 1.4 million shares, called £52 the minimum fair price, about £39 billion in total. It cited roughly £2.6 billion of annual free cash flow and how hard Imperial's assets are to replicate."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Valuation in a takeover is a negotiation between standalone value and synergy value. The bidders plan to split Imperial between them, which raises their synergy pool."
+     ],
+     "list": [
+      "A public price floor from a shareholder raises the board's walk-away price and puts pressure on bidders.",
+      "The UK \"put up or shut up\" rule forces a firm bid or a six-month exit by 24 December.",
+      "Splitting a target between two buyers can ease competition worries but adds deal complexity."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The third bid was a 40.1% premium to Imperial's three-month undisturbed average. Framtiden's figure sits far above both the bid and analyst expectations."
+     ],
+     "bars": {
+      "title": "Imperial: price markers",
+      "unit": "£ per share",
+      "items": [
+       [
+        "Undisturbed (Jefferies)",
+        28.2
+       ],
+       [
+        "Bid 1",
+        36.4
+       ],
+       [
+        "Bid 2",
+        37.4
+       ],
+       [
+        "Bid 3",
+        38.0
+       ],
+       [
+        "Framtiden floor",
+        52.0
+       ]
+      ],
+      "note": "Reuters, Newsquawk, Proactive Investors"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "A fourth, firm offer before 5pm on 24 December, or a statement that the bidders will not proceed.",
+      "Whether larger shareholders back Framtiden's number or a deal nearer £40."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "india-uk-consider-corrigendum-to-resolve-bulk-scotch-whisky-f37f5",
   "date": "2026-12-19",
-  "tag": "Pricing",
-  "title": "India, UK consider corrigendum to resolve bulk Scotch whisky duty row",
-  "body": "India and Britain consider a corrigendum resolving bulk Scotch whisky tariff classification differences under CETA. Indian customs questioned preparations' classification under the tariff heading receiving larger duty reductions under CETA. CETA gradually lowers qualifying whisky duties from 150 to 40 per cent over ten years.…",
-  "why": "",
+  "tag": "Strategy",
+  "title": "India and UK weigh a 'corrigendum' to end the bulk Scotch duty fight",
+  "body": "India and the UK are considering a corrigendum, a formal correction, to settle the row over duty on bulk Scotch. Indian customs had questioned how some imports were classified, at one point seeking 162.5% instead of the deal's 75%. Bulk Scotch is the raw material for many Indian whisky brands, so the fix matters for local blenders' costs, not just for imported bottles.",
+  "why": "A paperwork fix could unlock the trade deal's biggest consumer concession and the economics of Indian whisky blending.",
   "image": "",
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/india-uk-consider-corrigendum-to-resolve-bulk-scotch-whisky-duty-row/articleshow/136856943.cms",
-  "auto": true
+  "auto": true,
+  "orig": "India, UK consider corrigendum to resolve bulk Scotch whisky duty row",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Under the India–UK trade deal in force since July, India cut basic customs duty on qualifying whisky from 150% to 75%, falling to 40% over ten years. Customs later questioned whether some bulk shipments, often concentrated whisky used for blending, belonged under the tariff line that gets the cut. At one point it sought an effective 162.5% duty and held containers at ports.",
+      "On 8 December the finance ministry allowed bulk shipments at 75% as a stop-gap. Because the treaty text cannot be amended, the two sides are now weighing a corrigendum to align its tariff codes with India's customs schedule, PTI reported on 18 December."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a classic implementation-risk case: the headline deal was agreed, but value leaks out through classification details."
+     ],
+     "list": [
+      "About 80% of Scotch exported to India arrives in bulk, so the classification decides who actually benefits.",
+      "Indian blenders (IMFL makers) gain most from cheaper bulk spirit; bottled imports compete with them at the premium end.",
+      "For companies, trade deals need a customs-readiness workstream, not just a tariff schedule."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The duty a bulk shipment pays has swung widely in six months, which is why importers wanted certainty."
+     ],
+     "bars": {
+      "title": "Duty on Scotch under different readings",
+      "unit": "%",
+      "items": [
+       [
+        "Before the deal",
+        150
+       ],
+       [
+        "Customs demand on bulk",
+        162.5
+       ],
+       [
+        "Deal rate, year 1",
+        75
+       ],
+       [
+        "Deal rate, year 10",
+        40
+       ]
+      ],
+      "note": "Reuters, PTI, Business Today"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the corrigendum is signed before the interim 75% relief is reviewed.",
+      "Labelling: food regulator FSSAI is separately reviewing rules on disclosing Scotch content in blends."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "vecv-eyes-6-000-crore-investment-over-fy27-fy30-targets-maas-add92",
+  "date": "2026-12-19",
+  "tag": "Market entry",
+  "title": "Eicher-Volvo's VECV plans ₹6,000 crore and a trucks-as-a-service push",
+  "body": "VE Commercial Vehicles, the Eicher–Volvo joint venture, plans to invest about ₹6,000 crore from FY27 to FY30. A key bet is mobility-as-a-service: leasing, renting and running trucks and buses under contract. VECV expects that fleet to exceed 2,000 vehicles by 2030, adding recurring income to its conventional sales after crossing one lakh vehicles in FY26.",
+  "why": "Mobility-as-a-service turns one-off truck sales into recurring revenue, a shift many industrial firms are attempting.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/vecv-eyes-6000-crore-investment-over-fy27-fy30-targets-maas-expansion/article71795323.ece",
+  "auto": true,
+  "orig": "VECV eyes ₹6,000 crore investment over FY27-FY30, targets MaaS expansion",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "VECV outlined investment of roughly ₹6,000 crore over FY27–FY30, according to BusinessLine. Alongside product and capacity spending, it is building a mobility-as-a-service (MaaS) business that offers trucks and buses through leasing, rentals and contracted transport.",
+      "The company expects the MaaS fleet to pass 2,000 vehicles by 2030. VECV crossed one lakh vehicle sales in FY26 across light, medium and heavy trucks, buses and exports, and has been expanding electric buses."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a product-to-service business model shift."
+     ],
+     "list": [
+      "Recurring service revenue smooths the deep cycles of truck demand.",
+      "Owning the fleet means carrying assets, residual-value risk and financing costs.",
+      "Uptime data from service fleets can feed back into product design and pricing."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "2,000 MaaS vehicles would be a small share of annual sales above one lakh, so this is an option on a new model rather than a near-term revenue driver. The details here rest on a single report."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How the ₹6,000 crore splits between capacity, EVs and MaaS.",
+      "Whether rivals Tata Motors and Ashok Leyland launch similar fleet services."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "adani-group-to-invest-over-50-000-crore-in-2-5-gw-renewable-d6f2b",
+  "date": "2026-12-19",
+  "tag": "Strategy",
+  "title": "Adani to supply up to 2.5 GW of round-the-clock green power to Bengal",
+  "body": "Adani Energy Solutions' unit won a 25-year deal to supply 1,750 MW of round-the-clock renewable power to West Bengal's power distributor, extendable to 2,500 MW. Karan Adani said the group will invest over ₹50,000 crore and that the deal will lift the state's renewable share from 10% to 30%. Supply starts in July 2028.",
+  "why": "Round-the-clock renewable contracts are the next stage of India's energy shift, and they need very large upfront investment.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/adani-group-to-invest-over-50000-crore-in-25-gw-renewable-power-deal-with-west-bengal/article71830868.ece",
+  "auto": true,
+  "orig": "Adani Group to invest over ₹50,000 crore in 2.5 GW renewable power deal with West Bengal",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Powerpulse Trading Solutions, a wholly owned subsidiary of Adani Energy Solutions, received a Letter of Award from West Bengal State Electricity Distribution Company after an electronic reverse auction. The base award is 1,750 MW of round-the-clock (RTC) renewable supply for 25 years, with an option to raise it to 2,500 MW.",
+      "According to the group, the investment will exceed ₹50,000 crore and the contract will raise renewables from about 10% to 30% of the state's power. Deliveries are due to begin in July 2028."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "RTC power is about solving intermittency: solar and wind must be paired with storage or hybrids to deliver steady supply."
+     ],
+     "list": [
+      "A 25-year contract gives revenue visibility that supports heavy borrowing.",
+      "Reverse auctions push tariffs down, so execution cost decides returns.",
+      "Vertical integration (generation, transmission, trading) is Adani's edge in bidding."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The investment works out to roughly ₹20 crore per MW at 2,500 MW, reflecting the cost of adding storage to generation. Adani Green surpassed 20 GW of operating capacity in July and targets 50 GW by 2030."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The tariff discovered in the auction, once disclosed.",
+      "Progress on storage capacity needed to meet the July 2028 start."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "india-mulls-easing-airport-slot-rules-for-new-airlines-repor-319ed",
+  "date": "2026-12-19",
+  "tag": "Market entry",
+  "title": "India may reserve 5% of busy-airport slots for new airlines",
+  "body": "A 14 December civil aviation ministry letter, reported by Reuters, proposes giving new airlines up to 5% of slots at capacity-constrained airports such as Delhi and Mumbai. Incumbents like IndiGo and Air India could have to give up some peak-hour slots despite historic rights. Comments are sought within 30 days. The plan comes as the Adani Group explores an airline.",
+  "why": "Slots at Delhi and Mumbai are the scarcest asset in Indian aviation, so this rule could decide whether new airlines can compete.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-mulls-easing-airport-slot-rules-for-new-airlines-report/articleshow/136847669.cms",
+  "auto": true,
+  "orig": "India mulls easing airport slot rules for new airlines: Report",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Today, airlines that already hold slots get priority to keep them each season, known as grandfather rights. The proposal would reserve up to 5% of each busy airport's declared slots per scheduling year for airlines that receive operating permits after the rules take effect.",
+      "The letter says peak-hour slots of existing airlines may be adjusted proportionately, notwithstanding historic rights. Separately, Reuters reported the ministry has proposed about ₹33,500 crore in subsidies for buying locally built passenger aircraft."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use Porter's five forces: slot scarcity is a barrier to entry that protects incumbents. Lowering it shifts power towards new entrants."
+     ],
+     "list": [
+      "IndiGo and Air India together dominate domestic capacity, so even 5% of peak slots is meaningful for a newcomer.",
+      "New entrants still face aircraft delivery delays, which limits how fast they can use slots.",
+      "The rule pairs with talk of letting airport operators own airlines, raising conflict-of-interest questions."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The 5% cap applies per airport per scheduling year. The current rule bars Delhi and Mumbai airport operators from owning more than 10% of any airline, a limit also under review."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Airline responses during the 30-day comment window.",
+      "Whether Adani, which runs Mumbai and Navi Mumbai airports, formally files for an airline permit."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "mercedes-benz-leads-fta-price-cuts-maybach-sl-680-cheaper-by-55d9a",
+  "date": "2026-12-19",
+  "tag": "Pricing",
+  "title": "Mercedes cuts imported-car prices by up to ₹65 lakh after India–EU deal",
+  "body": "Mercedes-Benz India cut prices on nine imported models from 18 December, by ₹7.5 lakh to ₹65 lakh, citing the India–EU trade deal and a stronger rupee. The Maybach SL 680 gets the biggest cut. But locally built cars, which are most of its sales, will cost up to 2.5% more from January. The deal helps the top of the range, not the mass of buyers.",
+  "why": "It is the first big, visible pass-through of India–EU trade deal savings to customers, and it shows exactly where those savings land.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/mercedes-benz-leads-fta-price-cuts-maybach-sl-680-cheaper-by-65-lakh-amg-g-63-by-40-lakh/article71830197.ece",
+  "auto": true,
+  "orig": "Mercedes-Benz leads FTA price cuts: Maybach SL 680 cheaper by ₹65 lakh, AMG G 63 by ₹40 lakh",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Mercedes-Benz India reduced prices of nine completely built-up (CBU) models, imported whole from Europe. The cuts, effective 18 December, range from ₹7.5 lakh on the AMG A 45 to ₹65 lakh on the Maybach SL 680 Monogram Series. The AMG G 63, G 63 Offroad Pro and AMG GT 63 Pro each fall by ₹40 lakh.",
+      "The company gave two reasons: expected benefits from the India–EU free trade agreement and a stronger rupee over the past month. At the same time it said locally manufactured cars will become up to 2.5% dearer from 1 January 2027."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think of it as tariff pass-through by segment. A duty cut only reaches buyers of products that actually cross the border."
+     ],
+     "list": [
+      "In January Mercedes said over 90% of its India volume is made locally and only about 5% comes as CBUs, so the deal touches a thin slice of sales.",
+      "Cutting halo models (Maybach, G-Class) is cheap marketing: it signals value while revenue impact stays small.",
+      "Dual pricing, cuts on imports and hikes on local cars, protects margin across the portfolio."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Reported cuts run from about 6% to 15%, averaging nearly 10% across the nine models. The largest rupee cuts sit on the costliest cars."
+     ],
+     "bars": {
+      "title": "Price cut by model",
+      "unit": "₹ lakh",
+      "items": [
+       [
+        "Maybach SL 680",
+        65
+       ],
+       [
+        "AMG G 63",
+        40
+       ],
+       [
+        "AMG GT 63 Pro",
+        40
+       ],
+       [
+        "AMG GT 63",
+        30
+       ],
+       [
+        "AMG A 45",
+        7.5
+       ]
+      ],
+      "note": "Mercedes-Benz India via Autocar Pro, DriveSpark"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether BMW, Audi and JLR match the cuts on their imported models.",
+      "The final tariff schedule as the India–EU deal moves to formal implementation."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-cce40",
+  "date": "2026-12-19",
+  "tag": "Operations",
+  "title": "Oracle explains its cuts: fewer layers, more AI engineers at clients",
+  "body": "Oracle co-CEO Mike Sicilia says the company decides on job cuts by asking which roles it still needs as AI changes customer demand, and whether staff can be retrained first. Oracle is adding forward-deployed engineers who work inside client systems. Its workforce fell by about 21,000 in fiscal 2026, as capital spending on data centres rose sharply.",
+  "why": "Oracle is a clear example of a company reshaping its workforce mix, not just its size, around AI.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html",
+  "auto": true,
+  "orig": "Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Speaking at a Wall Street Journal leadership event, Sicilia tied this year's cuts to years of acquisitions, such as Cerner, that left layered structures. He said managers look at operating metrics and spans of control to judge whether each labour function still earns its cost.",
+      "Oracle is hiring forward-deployed engineers, specialists who embed with customers to put AI into mission-critical systems. Sicilia said the first question is whether existing staff can be retrained for such roles; if not, it becomes a business decision."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is an organisation-design question: spans and layers plus a capability shift."
+     ],
+     "list": [
+      "Post-acquisition integration often leaves duplicate layers; AI gives a reason to finally remove them.",
+      "Forward-deployed engineers move value from licences to implementation, which changes how software firms earn.",
+      "Heavy AI capital spending creates pressure to fund it from operating costs."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Oracle's headcount fell from about 162,000 to 141,000 in fiscal 2026, roughly 13%, according to its annual filing. Capital expenditure that year was reported at $55.7 billion, mostly for data centres."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether Oracle's cloud revenue growth justifies its data-centre spending.",
+      "Other software companies copying the forward-deployed engineer model."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "ifc-offloads-over-4-holding-in-parag-milk-foods-775dc",
@@ -104,19 +637,6 @@
   "auto": true
  },
  {
-  "id": "who-is-kiran-shah-meet-the-iim-lucknow-grad-whose-shark-tank-6555c",
-  "date": "2026-12-19",
-  "tag": "M&A",
-  "title": "Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a ₹600 crore Kwality Wall’s deal",
-  "body": "Kwality Wall’s will acquire a 63.67% stake in Go Zero’s parent, SKKY Desserts Private Limited, for ₹429.75 crore before buying the remaining shares in FY31.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/people/who-is-kiran-shah-meet-the-iim-lucknow-grad-whose-shark-tank-brand-go-zero-landed-a-600-crore-kwality-wall-s-deal-11797612944219.html",
-  "auto": true
- },
- {
   "id": "jupiter-wagons-looks-to-set-up-800-crore-greenfield-passenge-183d7",
   "date": "2026-12-19",
   "tag": "Operations",
@@ -127,19 +647,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/jupiter-wagons-looks-to-set-up-800-crore-greenfield-passenger-coach-plant/article71832053.ece",
-  "auto": true
- },
- {
-  "id": "adani-group-to-invest-over-50-000-crore-in-green-energy-992f9",
-  "date": "2026-12-19",
-  "tag": "Strategy",
-  "title": "Adani Group to invest over ₹50,000 crore in green energy",
-  "body": "To support a 2,500 MW renewable power supply agreement with West Bengal government",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/adani-group-to-invest-over-50000-crore-in-green-energy-in-west-bengal/article71831682.ece",
   "auto": true
  },
  {
@@ -195,19 +702,6 @@
   "auto": true
  },
  {
-  "id": "vecv-eyes-6-000-crore-investment-over-fy27-fy30-targets-maas-add92",
-  "date": "2026-12-19",
-  "tag": "Market entry",
-  "title": "VECV eyes ₹6,000 crore investment over FY27-FY30, targets MaaS expansion",
-  "body": "The company expects the MaaS business, which offers trucks and buses through leasing, rentals and contracted transport services, to exceed 2,000 vehicles by 2030, creating a recurring revenue stream alongside conventional vehicle sales.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/vecv-eyes-6000-crore-investment-over-fy27-fy30-targets-maas-expansion/article71795323.ece",
-  "auto": true
- },
- {
   "id": "most-uncertain-december-of-my-career-microsoft-engineer-shar-a4fd2",
   "date": "2026-12-19",
   "tag": "Strategy",
@@ -221,19 +715,6 @@
   "auto": true
  },
  {
-  "id": "cred-recorded-2-846-crore-operating-revenue-in-fy26-losses-r-2fed6",
-  "date": "2026-12-19",
-  "tag": "Strategy",
-  "title": "CRED recorded ₹2,846 crore operating revenue in FY26, losses reduced by 46%",
-  "body": "The company’s lending business grew to over ₹23,000 crore in managed AUM, and insurance reached a milestone with 10 lakh members",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/cred-recorded-2846-crore-operating-revenue-in-fy26-moved-closer-to-profitability-as-operating-losses-reduced-by-46/article71830664.ece",
-  "auto": true
- },
- {
   "id": "105-storeys-tall-2-000mw-capacity-china-s-mega-dam-set-to-be-69557",
   "date": "2026-12-19",
   "tag": "Operations",
@@ -244,19 +725,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/infrastructure/105-storeys-tall-2-000mw-capacity-chinas-mega-dam-set-to-become-worlds-tallest-10-key-details-to-know-11797593797917.html",
-  "auto": true
- },
- {
-  "id": "adani-group-to-invest-over-50-000-crore-in-2-5-gw-renewable-d6f2b",
-  "date": "2026-12-19",
-  "tag": "Strategy",
-  "title": "Adani Group to invest over ₹50,000 crore in 2.5 GW renewable power deal with West Bengal",
-  "body": "25-year PPA with WBSEDCL to raise state’s renewable energy share from 10% to 30%, says Karan Adani",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/adani-group-to-invest-over-50000-crore-in-25-gw-renewable-power-deal-with-west-bengal/article71830868.ece",
   "auto": true
  },
  {
@@ -283,19 +751,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/tech/technology/facebook-owner-metas-legal-challenge-against-uk-media-regulator-fails/articleshow/136849756.cms",
-  "auto": true
- },
- {
-  "id": "india-mulls-easing-airport-slot-rules-for-new-airlines-repor-319ed",
-  "date": "2026-12-19",
-  "tag": "Market entry",
-  "title": "India mulls easing airport slot rules for new airlines: Report",
-  "body": "India has proposed allocating up to five percent of airport slots to new airlines, potentially reducing incumbents' peak-hour access. The plan appears in a December 14 letter from the civil aviation ministry, which Reuters reviewed. The proposal comes as billionaire Gautam Adani considers entering aviation…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-mulls-easing-airport-slot-rules-for-new-airlines-report/articleshow/136847669.cms",
   "auto": true
  },
  {
@@ -335,58 +790,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/zee-inducts-12-senior-leaders-expands-gamechangers-cohort/article71830383.ece",
-  "auto": true
- },
- {
-  "id": "indigo-shares-slide-on-oil-spike-adani-airline-buzz-ab83c",
-  "date": "2026-12-19",
-  "tag": "Pricing",
-  "title": "IndiGo shares slide on oil spike, Adani airline buzz",
-  "body": "The decline follows a rise in crude oil prices and reports that the Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for an airline venture",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece",
-  "auto": true
- },
- {
-  "id": "mercedes-benz-leads-fta-price-cuts-maybach-sl-680-cheaper-by-55d9a",
-  "date": "2026-12-19",
-  "tag": "Pricing",
-  "title": "Mercedes-Benz leads FTA price cuts: Maybach SL 680 cheaper by ₹65 lakh, AMG G 63 by ₹40 lakh",
-  "body": "Effective December 18, the reductions range from 5.8% to 14.8%, averaging nearly 10% across the nine models",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/mercedes-benz-leads-fta-price-cuts-maybach-sl-680-cheaper-by-65-lakh-amg-g-63-by-40-lakh/article71830197.ece",
-  "auto": true
- },
- {
-  "id": "oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-cce40",
-  "date": "2026-12-19",
-  "tag": "Crisis",
-  "title": "Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push",
-  "body": "Oracle is reshaping its workforce as AI priorities grow, cutting jobs while hiring for customer-facing engineering roles.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html",
-  "auto": true
- },
- {
-  "id": "rising-flash-prices-to-drive-corporate-storage-budgets-in-20-dd940",
-  "date": "2026-12-19",
-  "tag": "Pricing",
-  "title": "Rising flash prices to drive corporate storage budgets in 2027",
-  "body": "A joint study has shown that 87% of organisations expect an annual data growth of 10–30%, with efficiency emerging as a key purchase consideration for at least 66% organisations",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/info-tech/rising-flash-prices-to-drive-corporate-storage-budgets-in-2027/article71827603.ece",
   "auto": true
  },
  {
