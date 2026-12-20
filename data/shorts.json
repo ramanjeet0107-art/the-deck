@@ -1,29 +1,522 @@
 [
  {
+  "id": "shalimar-paints-acquires-control-of-infra-market-through-a-r-1e8fb",
+  "date": "2026-12-20",
+  "tag": "M&A",
+  "title": "Shalimar Paints takes control of its own parent, Infra.Market, in a ₹4,054 crore swap",
+  "body": "Shalimar Paints has made Infra.Market its subsidiary by issuing ₹4,054 crore of its own shares to 346 Infra.Market shareholders. Until now Infra.Market owned a majority of Shalimar. Investors such as the Kamath brothers and Ashish Kacholia now hold Shalimar shares directly. The board also approved a name change, and reports describe the step as coming before a full merger.",
+  "why": "It is an unusual reverse structure: a small listed company buying control of the startup that owns it, a possible route to the stock market.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/cons-products/paints/shalimar-paints-acquires-control-of-infra-market-through-a-rs-4054-cr-share-swap/articleshow/136879416.cms",
+  "auto": true,
+  "orig": "Shalimar Paints acquires control of Infra.Market through a Rs 4,054-cr share swap",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Shalimar Paints, a listed paint company, allotted about 39.79 crore equity shares and 7.90 crore compulsorily convertible preference shares (CCPS) at ₹85 each. In return it received shares of Hella Infra Market, the company behind the Infra.Market construction-materials platform. The deal was worth ₹4,054.02 crore and Infra.Market became a subsidiary from 17 December, with Shalimar able to name a majority of its board.",
+      "The twist is the direction. Hella Infra Market already held about 53% of Shalimar. Now the listed company controls the private one, and Infra.Market's investors become listed shareholders. Zerodha's Kamath brothers hold 7.60% and Ashish Kacholia 2.69% on a fully diluted basis."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think of the listing options matrix: IPO, direct listing, SPAC or a reverse merger into a listed shell. This deal resembles the last."
+     ],
+     "list": [
+      "A share swap needs no cash, which suits a startup that wants liquidity for investors without an IPO process.",
+      "Minority shareholders of Shalimar face heavy dilution, so valuation fairness becomes the key governance question.",
+      "Strategic logic exists: paints sit naturally inside a construction-materials distribution platform."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Five marquee investors together hold 16.72% of Shalimar on a fully diluted basis, worth about ₹1,546 crore at the 18 December close of ₹151. The issue price of ₹85 was well below that market price, which shows how much the stock has moved."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The new company name and the timeline for a full statutory merger.",
+      "Infra.Market's first consolidated results inside Shalimar, from this quarter."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "A small paint company just swallowed the construction startup that owned it. Here is why that matters.",
+   "sections": [
+    {
+     "h": "The deal in one line",
+     "p": [
+      "Shalimar Paints, a Kolkata-origin paint brand listed on the stock exchanges, has taken control of Infra.Market, one of India's best-known construction-materials startups. It paid nothing in cash. Instead it issued its own shares worth ₹4,054 crore to 346 Infra.Market shareholders, and Infra.Market became its subsidiary on 17 December."
+     ]
+    },
+    {
+     "h": "Why it looks upside down",
+     "p": [
+      "Normally a big company buys a small one. Here the order is reversed. Infra.Market's parent, Hella Infra Market, already owned roughly 53% of Shalimar after buying into it earlier. So a subsidiary has now acquired control of its own parent.",
+      "The practical effect is that people who held private Infra.Market shares now hold listed Shalimar shares. Among them are Zerodha's Nithin and Nikhil Kamath (7.60% combined) and investor Ashish Kacholia (2.69%). Five well-known investors together hold 16.72%, worth about ₹1,546 crore at Friday's price."
+     ]
+    },
+    {
+     "h": "A back door to the market?",
+     "p": [
+      "Companies usually list through an initial public offering (IPO), which involves a prospectus, regulator review and selling shares to the public. Another route, used often in the US, is a reverse merger: a private company merges into an already-listed one and takes over its listing.",
+      "Reports describe the swap as a step before a full statutory merger, and Shalimar's board has approved a name change. Read together, these suggest Infra.Market is building its listed home inside Shalimar. That is our inference; the companies have not described it in those words."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "A consultant would test three things. First, strategic fit: Infra.Market sells cement, steel, tiles and other materials to builders, and paint fits into that basket, giving Shalimar much bigger distribution. Second, valuation: Shalimar issued shares at ₹85 while they traded at ₹151 by 18 December, so how each side was valued decides whether existing minority holders were treated fairly. Third, governance: when the same group sits on both sides of a deal, independent valuation and shareholder approval matter more than usual.",
+      "There is also a speed argument. A share swap avoids the months of an IPO and needs no fresh cash, useful when markets are choppy."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For Shalimar's old shareholders, the company is now a very different business: a large B2B materials platform with a paint brand attached. For Infra.Market's investors, it offers a path to liquidity. For students, it is a live example of how deal structure, not just deal size, shapes who wins."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Share swap",
+     "Paying for an acquisition with the buyer's own shares instead of cash."
+    ],
+    [
+     "CCPS",
+     "Compulsorily convertible preference shares, which must turn into ordinary shares later."
+    ],
+    [
+     "Reverse merger",
+     "A private company merging into a listed one to gain a stock-market listing."
+    ],
+    [
+     "Fully diluted",
+     "Ownership counted as if all convertible securities had been converted."
+    ]
+   ],
+   "sources": [
+    [
+     "Free Press Journal: Shalimar Paints seals ₹4,054 crore Infra.Market deal",
+     "https://www.freepressjournal.in/business/shalimar-paints-seals-4054-crore-infra-market-deal-kamath-brothers-ashish-kacholia-other-marquee-investors-hold-1546-crore-stake"
+    ],
+    [
+     "DSIJ: Shalimar Paints completes share swap",
+     "https://insights.dsij.in/dsijarticledetail/shalimar-paints-completes-rs-4054-crore-inframarket-share-swap-shares-gain-22-per-cent"
+    ]
+   ]
+  }
+ },
+ {
   "id": "jio-airtel-and-vi-eye-20-tariff-hikes-will-unlimited-5g-come-63d82",
   "date": "2026-12-20",
   "tag": "Pricing",
-  "title": "Jio, Airtel and Vi eye 20% tariff hikes: Will unlimited 5G come to an end in 2027? What users should know",
-  "body": "CLSA expects Jio, Airtel and Vi to raise mobile tariffs by around 20% by FY28, potentially making 5G plans costlier in 2027. With operators expanding 5G networks and data consumption rising, could unlimited 5G benefits become less affordable? Here's what the expected tariff hikes could…",
-  "why": "",
+  "title": "Telcos may raise tariffs about 20% by FY28, says CLSA",
+  "body": "Brokerage CLSA expects Jio, Airtel and Vi to raise mobile tariffs by a cumulative 20% through late FY27 and FY28. It forecasts India's mobile revenue rising from ₹3.2 lakh crore to ₹4.1 lakh crore by FY29. The cheapest unlimited 5G plans already cost ₹349 a month, about 17% more than 4G. No operator has announced a hike yet.",
+  "why": "Telecom pricing is a textbook oligopoly case: three players, heavy 5G spending and a need to lift revenue per user.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/telecom/jio-airtel-and-vi-eye-20-tariff-hikes-will-unlimited-5g-come-to-an-end-in-2027-what-users-should-know-11797703138146.html",
-  "auto": true
+  "auto": true,
+  "orig": "Jio, Airtel and Vi eye 20% tariff hikes: Will unlimited 5G come to an end in 2027? What users should know",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In a new report CLSA said it factors in a cumulative 20% tariff increase for all three private operators, with hikes towards the end of FY27 and during FY28. It expects these to lift average revenue per user (ARPU) and grow mobile revenue to ₹4.1 lakh crore by FY29.",
+      "CLSA's price check found the minimum plan for unlimited 5G is ₹349 for 28 days at all three operators, a 17% premium over comparable 4G plans. This is a forecast; operators have not announced new prices."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Indian telecom is a three-player oligopoly, so pricing moves tend to happen together."
+     ],
+     "list": [
+      "Operators need higher ARPU to earn a return on 5G spectrum and network spending.",
+      "A listing of Jio would make strong cash flow, and so tariff discipline, more valuable.",
+      "Restricting unlimited 5G is a quiet way to raise price per gigabyte without changing headline plans."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Entry prepaid prices are already close together, a sign of competition based on network quality rather than price."
+     ],
+     "bars": {
+      "title": "28-day entry prepaid plan",
+      "unit": "₹",
+      "items": [
+       [
+        "Jio",
+        177
+       ],
+       [
+        "Airtel",
+        185
+       ],
+       [
+        "Vi",
+        185
+       ]
+      ],
+      "note": "CLSA tariff check, via Shattered.io/Mint"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which operator moves first, historically the signal for the others.",
+      "Whether unlimited 5G is capped or moved to costlier plans."
+     ]
+    }
+   ]
+  }
  },
  {
-  "id": "aurobindo-pharma-buys-70-stake-in-us-firm-for-115-5-mn-cac11",
+  "id": "inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facil-85bca",
   "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
-  "body": "Aurobindo Pharma buys 70% stake in US firm for $115.5 mn",
-  "why": "",
+  "tag": "Market entry",
+  "title": "POWERGRID opens a ₹440 crore, 14 MW government data centre",
+  "body": "POWERGRID has opened a 14 MW commercial data centre at Manesar, Haryana, built for about ₹440 crore through its telecom arm PowerTel. The power ministry calls it India's largest single-site, government-owned commercial data centre. It starts with 250 racks, can grow to 1,000, and offers sovereign cloud and GPU capacity for AI work.",
+  "why": "A power-transmission company entering data centres shows how AI demand is pulling infrastructure firms into new businesses.",
   "image": "",
   "credit": "",
-  "source": "The Financial Express",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1F6ZWx6MDFRWUJGdEw0aFgyZTNGRHRGckZDT2JjS1hNY0wzbEgtWGlRcnhHTUVrNWRsdEpTZFZZMFhQMnZIRHZZejVVOXZoVXBOanlpSVdhYTVkaHhGTG96YW1fZkp1Y2VfUVY1Vkp2elB5ck9MYXlKdUpZaE9Pa3pIVlQ3M0Q5d1hqTjRKUWN4c0MxOGNBTThnVWVsbDI3cC1BNldzLUFNbV9rbHhF0gG2AUFVX3lxTE92R0Y5NWxuTWo4TEk5RURDZzZURUlUSzFPaldXVl9EaUlkZ3FMa1dPZGMxMkdvZlpPLUdoTGUzcW12MGtHYlNSWHZXVjhUZFJwaTlUaEVnZ2JUOC11V2V5V1ZMQjg2RjlVMWFTQ0p4bkRoNEZpY3AydTAyLWdRVGhleC11dThxUkRUVHF2SkJCcjVIczItOHdMcEU3MFRLbU01VHRLUE52VFNMenRfaml1VV9Jdml3?oc=5",
-  "auto": true
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html",
+  "auto": true,
+  "orig": "Inside POWERGRID’s ₹440 crore data centre: Why the 14 MW facility matters for India’s digital infra push | Explained",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Power Minister Manohar Lal inaugurated the facility on 18 December. It was developed by PowerTel, POWERGRID's wholly owned telecom subsidiary, and customers can rent rack space or dedicated halls.",
+      "The centre is pitched as sovereign infrastructure: data stays on government-owned facilities in India, which matters for public bodies and regulated sectors. It also offers GPU capacity for AI workloads."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is an adjacency move: using existing assets (land, power access, fibre) to enter a fast-growing market."
+     ],
+     "list": [
+      "Data centres need reliable power, which is exactly what POWERGRID knows best.",
+      "Sovereign hosting is a niche where a state-owned operator has a trust edge over private players.",
+      "At 14 MW it is small next to private campuses, so the bet is on positioning, not scale."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The cost works out to roughly ₹31 crore per MW. Capacity can expand from 250 to 1,000 racks at the same site."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Anchor customers among ministries and public-sector firms.",
+      "Whether POWERGRID plans more sites in other states."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ferrero-strengthens-premium-play-brings-kinder-bueno-to-indi-3590f",
+  "date": "2026-12-20",
+  "tag": "Market entry",
+  "title": "Ferrero brings Kinder Bueno to India at ₹130 a pack",
+  "body": "Ferrero has launched Kinder Bueno in India at ₹130 for a two-bar pack, aimed at young adults rather than children. The company says Bueno is the biggest brand in its Kinder range globally. India is only the second market outside Europe to get it, after the US. Ferrero India's revenue grew over 19% in FY25.",
+  "why": "It shows a global FMCG firm using a premium product to move up-market in India's crowded chocolate aisle.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/ferrero-strengthens-premium-play-brings-kinder-bueno-to-india/article71835180.ece",
+  "auto": true,
+  "orig": "Ferrero strengthens premium play, brings Kinder Bueno to India",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Ferrero India launched Kinder Bueno on 19 December across retail channels. Managing director Hamid Touil called it the top brand in the Kinder portfolio worldwide. The marketing team is targeting Gen Z and Gen Alpha, whom it describes as digitally native.",
+      "Ferrero is best known in India for Kinder Joy, made at its Baramati plant, along with Ferrero Rocher, Nutella and Tic Tac."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use a portfolio ladder: Kinder Joy brings children in, and Bueno tries to keep them as they become young adults."
+     ],
+     "list": [
+      "Premium price points protect margins when cocoa costs are high.",
+      "Launching in impulse packs tests demand before bigger formats.",
+      "Competitors Mondelez (Cadbury) and Nestlé dominate mass chocolate, so Ferrero competes on premium positioning."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Ferrero India reported revenue of ₹2,585.5 crore in FY25 and says it aims to grow at twice the category rate. At ₹130 for two bars, Bueno is priced well above mass chocolate."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether Ferrero adds local manufacturing for Bueno to lower costs.",
+      "Regulatory scrutiny: FSSAI questioned some Kinder Joy pack claims in June."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ufbu-opposes-bill-to-raise-fdi-limit-to-49-pc-in-psu-banks-t-a3453",
+  "date": "2026-12-20",
+  "tag": "Strategy",
+  "title": "Bank unions threaten strike over plan to allow 49% foreign investment in PSU banks",
+  "body": "The government plans a Banking Corporate Governance Reforms Bill that would raise the foreign investment limit in public sector banks from 20% to 49%. The United Forum of Bank Unions opposes it, saying it opens the door to privatisation, and has threatened protests and strikes. The Bill is expected in Parliament's winter session from 22 December and would also extend managing directors' terms.",
+  "why": "Raising the foreign ownership cap could change how state banks raise capital, and the unions see it as a step towards privatisation.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/ufbu-opposes-bill-to-raise-fdi-limit-to-49-pc-in-psu-banks-threatens-strike/articleshow/136873090.cms",
+  "auto": true,
+  "orig": "UFBU opposes Bill to raise FDI limit to 49 pc in PSU banks, threatens strike",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "According to a UFBU circular dated 19 December, the government will introduce the Bill in the winter session beginning 22 December. Besides the higher foreign investment cap, it would change governance structures and allow managing directors of state banks to serve up to 10 years.",
+      "The unions plan to lobby MPs and wear black badges on the day the Bill is tabled, and say further protests, including strikes, will follow depending on developments. The Congress has also called the proposal a step towards privatisation."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a stakeholder-mapping problem: government, bank boards, foreign investors, unions and depositors want different things."
+     ],
+     "list": [
+      "A higher cap widens the pool of capital for state banks without the government selling control.",
+      "A higher limit does not mean foreign investors will actually buy 49%; demand depends on returns.",
+      "Longer CEO tenures address a long-standing complaint about short-term leadership in PSU banks."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The proposed limit would narrow the gap with private banks, where foreign investment of up to 74% is already allowed."
+     ],
+     "bars": {
+      "title": "Foreign investment limits in Indian banks",
+      "unit": "%",
+      "items": [
+       [
+        "PSU banks today",
+        20
+       ],
+       [
+        "PSU banks proposed",
+        49
+       ],
+       [
+        "Private banks",
+        74
+       ]
+      ],
+      "note": "UFBU circular; RBI/FDI policy for private banks"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the Bill is introduced and sent to a parliamentary committee.",
+      "Strike dates, which would disrupt branch banking."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-c1389",
+  "date": "2026-12-20",
+  "tag": "Crisis",
+  "title": "Nike freezes hiring and cuts travel as sales fall 11%",
+  "body": "Nike will freeze most hiring for the second half of its fiscal year and cut travel, its finance chief told staff after a weak quarter. Revenue fell 11% to $11.02 billion, with Greater China down 29%. The company told employees rivals have gained about $5 billion of business and expects sales to keep shrinking before recovering. Critical roles will still be filled.",
+  "why": "Nike's turnaround is a live lesson in what happens when a brand leader loses share and pricing power at once.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-weak-sales/article71834129.ece",
+  "auto": true,
+  "orig": "Nike to freeze hiring, cut back on travel in effort to offset weak sales",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Nike reported fiscal second-quarter revenue of $11.02 billion, down from $12.43 billion, and net income fell to $543 million. Sales dropped in every region, and Sportswear and Jordan kept shrinking.",
+      "At an all-hands meeting on 17 December, CFO Dave Denton outlined a hiring freeze through May and less travel. He said Nike is losing share, with competitors gaining about $5 billion in business. Management kept guidance for a high-single-digit revenue fall this fiscal year."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use a turnaround lens: stop the bleeding, fix the core, then grow."
+     ],
+     "list": [
+      "Hiring freezes and travel cuts are quick cost levers while deeper fixes take time.",
+      "CEO Elliott Hill describes choosing quality of revenue over volume, meaning fewer discounts and cleaner inventory.",
+      "Denton told staff that rivals have gained about $5 billion of business from Nike, so cost cuts alone will not fix share loss."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Every region declined on a currency-neutral basis, with China far worse than the rest."
+     ],
+     "bars": {
+      "title": "Nike revenue change by region, Q2 FY27",
+      "unit": "%",
+      "items": [
+       [
+        "Greater China",
+        -32
+       ],
+       [
+        "EMEA",
+        -11
+       ],
+       [
+        "North America",
+        -8
+       ],
+       [
+        "APLA",
+        -3
+       ]
+      ],
+      "note": "Nike earnings call, currency-neutral"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether running products such as Vomero keep growing.",
+      "China, where retailers lose online selling rights for Nike from 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-456d3",
+  "date": "2026-12-20",
+  "tag": "Operations",
+  "title": "Skydance delays raises to March and plans layoffs from February",
+  "body": "Skydance, formed from the merger of Paramount and Warner Bros. Discovery, is moving merit raises and bonuses to March and plans to begin layoffs in February, Business Insider reported. The pay delay aims to align two different calendars: Paramount paid at year-end, Warner in February or March. The company is separately running a $6 billion cost-cutting programme.",
+  "why": "Merging two giant studios forces choices on pay, people and culture, the hard part of any big deal.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
+  "auto": true,
+  "orig": "Newly formed Skydance planning to delay salary hikes, bonuses till March; may begin layoffs in February: Report",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Managers at Paramount and Warner Bros. Discovery were told in a Slack message that the new pay cycle starts on 1 March, with details in late February. The report said the change is operational, not part of the cost programme.",
+      "Job cuts are expected to start in February, after voluntary buyouts offered in October. Skydance's shares slipped about 2.5% late on Friday."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Post-merger integration has three layers: structure, systems and culture. Pay calendars sit in all three."
+     ],
+     "list": [
+      "Harmonising compensation early prevents two classes of employees inside one firm.",
+      "Announcing layoff timing reduces rumours but can push top talent to leave first.",
+      "Synergy targets such as $6 billion usually rely heavily on headcount."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Skydance targets $6 billion in cost savings. Its market value was about $42 billion at the 18 December close."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The size of the February layoffs.",
+      "Whether key creative talent stays through the integration."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "belrise-industries-to-acquire-spain-s-ae-group-to-expand-foo-bc378",
+  "date": "2026-12-20",
+  "tag": "M&A",
+  "title": "Belrise buys Spanish aerostructures maker AE Group for €90.8 million",
+  "body": "Pune-based Belrise Industries agreed to buy Spain's AE Group (Aercal), which makes complex aircraft structures, from investor CAPZA for €90.82 million in cash. It is Belrise's largest acquisition. AE Group employs over 300 people at five sites in Seville and Cádiz. Belrise had promised aerospace and defence deals after raising $180 million earlier this year.",
+  "why": "An Indian auto-parts maker buying European aerospace capability is a clear diversification play.",
+  "image": "",
+  "credit": "",
+  "source": "ET Manufacturing",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPd01wT3BEUUtqTDdXNVpOdkR3NEhxQWFHb1hiRzdlQi1QY25td3ZaRWlsdjJVdE5Qdks3SU5jZHROQlBCZi1WZnNZWjlkLWVqaEpCbV94RnZ0bGJ2dFZMWEZTTXNVdzl4SmZjOHhHV0NaTXRNTmtXWG1UYlpfUTBkQnk3U2E0aHYwem9TbDhRck0xaE9nVHdDelB4YjFMd254ZGptREw0SkUwcllPbE5YR1BJajkxM3JaaTJWbzZOdmttd0k3bUJrZFJBQ0Vqay1YOVVGUFBLN3E4WXduVUVaNnVyX3AtMWxKQkhTTllrV2xrWWJQeHhGbmcxc3B4TWcwMnRMWGltU0o4QdIBjwJBVV95cUxNWnIyR2U1YldBZ1hJZVVlMU5QVDlLUTczeVJ0dlprOEhmdzB4ZkdDd3BxRjhvVHRqaE5lSEoyeWVOaHRpMlhrQk5TdHV6SlJXejZHWXl6a0dIWHdoMF9QbjlCTndxck81cWU1b0g0WEdQNmxCTXhKWkhTZFZuV2cxeC02bldtZ2x5TFozcUhFY003RjJOMkF3RVFQTF9XakJueFRfQkh5STFsYUgxU0FmcVBWdS1nbnBNVGVEWG9wMUZtME1hdk53Y3R4NHlvQkIyUnZFUW9CcHlwa09HUHF0aDVsQjVPOW5BZWVKZlV1czYxWUhKdzk0dWlBeVFncU5FLUt3VlpKU3BjYmxDbTUw?oc=5",
+  "auto": true,
+  "orig": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Belrise signed on 18 December, through a UK subsidiary, to buy 100% of Audeline Investments, the parent of AE Group. Completion is expected within about six months, subject to approvals including Spanish foreign-investment clearance.",
+      "AE Group does sheet metal forming, stretching, precision machining, chemical milling, surface treatment, painting and assembly for aircraft makers. Since CAPZA invested in 2022, its revenue has grown about 39% a year and EBITDA has quadrupled, according to the announcement."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is related diversification: metal forming skills from autos carry over, but aerospace certification and customer relationships do not."
+     ],
+     "list": [
+      "Buying a certified supplier is faster than building aerospace credentials from scratch.",
+      "Southern Spain sits close to Airbus's supply chain.",
+      "Integration risk is real: customers judge suppliers on delivery reliability."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "€90.82 million is the headline cash price before adjustments. Belrise raised $180 million in a share sale earlier this year and called this deal its first step in aerospace and defence M&A."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Regulatory approval in Spain and deal closing in 2027.",
+      "New aircraft programmes AE Group wins with Belrise's backing."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "pc-jeweller-plans-750-crore-investment-to-launch-lightweight-9ba2e",
@@ -52,19 +545,6 @@
   "auto": true
  },
  {
-  "id": "inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facil-85bca",
-  "date": "2026-12-20",
-  "tag": "Market entry",
-  "title": "Inside POWERGRID’s ₹440 crore data centre: Why the 14 MW facility matters for India’s digital infra push | Explained",
-  "body": "POWERGRID has entered the commercial data centre business with a ₹440 crore, 14 MW facility in Haryana. The Manesar centre can expand from 250 to 1,000 racks and offers sovereign cloud and GPU capacity for AI workloads.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html",
-  "auto": true
- },
- {
   "id": "inside-sachin-tendulkar-s-3-major-property-investment-worth-39411",
   "date": "2026-12-20",
   "tag": "Pricing",
@@ -78,32 +558,6 @@
   "auto": true
  },
  {
-  "id": "shalimar-paints-acquires-control-of-infra-market-through-a-r-1e8fb",
-  "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Shalimar Paints acquires control of Infra.Market through a Rs 4,054-cr share swap",
-  "body": "Shalimar Paints has acquired Infra Market through a share-swap deal, bringing it into the group as a subsidiary and issuing shares to 346 shareholders under the Rs 4,054-crore agreement. Its board has approved renaming the company Infra Market Limited, subject to shareholder and regulatory clearances.…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/cons-products/paints/shalimar-paints-acquires-control-of-infra-market-through-a-rs-4054-cr-share-swap/articleshow/136879416.cms",
-  "auto": true
- },
- {
-  "id": "ferrero-strengthens-premium-play-brings-kinder-bueno-to-indi-3590f",
-  "date": "2026-12-20",
-  "tag": "Market entry",
-  "title": "Ferrero strengthens premium play, brings Kinder Bueno to India",
-  "body": "The launch adds a globally leading Kinder product to Ferrero’s Indian portfolio as the company targets differentiated snacking and wider consumer reach",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/ferrero-strengthens-premium-play-brings-kinder-bueno-to-india/article71835180.ece",
-  "auto": true
- },
- {
   "id": "who-is-bhavesh-gupta-banking-veteran-who-led-paytm-and-is-no-96099",
   "date": "2026-12-20",
   "tag": "Operations",
@@ -114,32 +568,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/people/who-is-bhavesh-gupta-banking-veteran-who-led-paytm-and-is-now-appointed-as-rishihood-univs-innovation-council-chief-11797683169296.html",
-  "auto": true
- },
- {
-  "id": "aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-fo-5da8e",
-  "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Aurobindo Pharma acquires 70% stake in US supplements firm for $115.5 million",
-  "body": "The transaction will strengthen the Hyderabad-based drugmaker’s consumer health portfolio, expand its e-commerce capabilities and support entry into international markets",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/aurobindo-pharma-acquires-70-stake-in-us-supplements-firm-for-1155-million/article71835050.ece",
-  "auto": true
- },
- {
-  "id": "aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-11-50a45",
-  "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
-  "body": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZG9venhNOElxNlN1RVJEZ3NmUE1nemFBcmJ5R1lkSFI1UDNzdmcxcGNheXFta2JtNzIyc2V4Sm5lTEY5b3ZXNm9TZDluQ2hlekJURTViVEZsS1JNLUVyQVZnbllpS2docEkzdF9JNzU0UHpmcDlGLTRjbzlfNDVfNHczNkw1Y2ZPcEE1WndEOW1uVWRyaVRJLVo4LWFleVY4d0VWSElEdWt0U0pVX2dTbWMyVVVibklPZ3JyZWVuYmg1OFBIUmkteHFxa1FRMzc3VHdfeWJMb9IB3AFBVV95cUxQZGc3clJGR2R3cjRqVzRZX0tOX1VjUUFSWlZNN2ZZd3dQNnZBYVlnU0dVM3FEWU5tUV9vTkZyc1JqSXd6RVF2bGEzQlh2Uy0wcUxoU190Mkx0OXc0VlRiZmx3UEdNd19ScjNFUUozQUdoenEzaGhsclR6elBjQ2tzdWxwYWJqREQyWkljRl9aZUpTZkRESWhOTTNPbjhXLThiTVR4amtEc3pIU2ZZZnZiY3R6dUUwWGVodUprSEw5WFdxcGZ2T01abDI0T294eWdGMmwtRldlUF9obTN0?oc=5",
   "auto": true
  },
  {
@@ -195,32 +623,6 @@
   "auto": true
  },
  {
-  "id": "ufbu-opposes-bill-to-raise-fdi-limit-to-49-pc-in-psu-banks-t-a3453",
-  "date": "2026-12-20",
-  "tag": "Crisis",
-  "title": "UFBU opposes Bill to raise FDI limit to 49 pc in PSU banks, threatens strike",
-  "body": "UFBU opposes the Banking Corporate Governance Reforms Bill, saying it could enable bank privatisation and affect people. The Bill would raise bank foreign investment limits to 49 per cent from 20 per cent, UFBU says. UFBU will contact lawmakers, while bank employees and officers plan…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/ufbu-opposes-bill-to-raise-fdi-limit-to-49-pc-in-psu-banks-threatens-strike/articleshow/136873090.cms",
-  "auto": true
- },
- {
-  "id": "aurobindo-pharma-s-us-arm-acquires-70-stake-in-supplements-f-4093d",
-  "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know",
-  "body": "Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, has entered into a definitive agreement for acquisition of 70% of membership interest in Lightning Intermediate I, LLC on 18 December.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html",
-  "auto": true
- },
- {
   "id": "india-trade-wrap-2026-record-exports-rising-imports-and-tari-9a5a5",
   "date": "2026-12-20",
   "tag": "Pricing",
@@ -273,19 +675,6 @@
   "auto": true
  },
  {
-  "id": "nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-c1389",
-  "date": "2026-12-20",
-  "tag": "Strategy",
-  "title": "Nike to freeze hiring, cut back on travel in effort to offset weak sales",
-  "body": "The sportswear company will implement a hiring freeze in H2 of its fiscal year ending in May, CFO Dave Denton said at an all-hands meeting after weak quarterly earnings",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-weak-sales/article71834129.ece",
-  "auto": true
- },
- {
   "id": "us-data-center-power-capacity-likely-to-rise-by-28-gw-in-202-4b310",
   "date": "2026-12-20",
   "tag": "Market entry",
@@ -312,19 +701,6 @@
   "auto": true
  },
  {
-  "id": "newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-456d3",
-  "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Newly formed Skydance planning to delay salary hikes, bonuses till March; may begin layoffs in February: Report",
-  "body": "Skydance is delaying employee salary hikes and bonuses until March, while planning to begin layoffs in February, according to a report. The move comes as CEO David Ellison-led company works to integrate Paramount and Warner Bros. Discovery following their merger.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/newly-formed-skydance-planning-to-delay-salary-hikes-bonuses-till-march-may-begin-layoffs-in-february-report-11797647459256.html",
-  "auto": true
- },
- {
   "id": "will-complete-acquisition-of-ford-india-s-plant-in-january-t-d9b14",
   "date": "2026-12-20",
   "tag": "Operations",
@@ -335,45 +711,6 @@
   "credit": "",
   "source": "NDTV Profit",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVTNDZVMzN1o2ajhlTnd3ODlEa09sdnpPeFo1eF9wYUJYZHE5alJKODl4WVVmOXY0SWdabnRRREh2Wk90TGJ3WWs5VlFVdGpPLUZQeXZNZGNpeHVKa0F6aDBZOUNzT0xoSUh2NWtncHNTNUJBd2cwMFZVSzdrVk9ldEk1QWRtQ0tkajFuVU5YMEdVa3lSR19pckwtUDJUdDRuRElqX3hPUUdPVkxxWWl2eFVSTE9NTFROaGlwbVlmc9IBxwFBVV95cUxPNlhnRUNJNXdsQzNPLXV0STVoLTNkWnU3Sno4ZURpYWhBbVJ0UTdLb0dma3IxX1picnBPNUc3VmdGb3phN0o3a2xzQldFQWs3MDlxLXVETEJvcFJISHRLWlFJd1BvRkZRMU05Zk5Td1I2UHdpUzRxOHJ4YjhWem5pRDZ4TjdKd0swMFdXajkwTGR1V0VXMmR5bVRNbGViaHhRT195ZUlCTDh3VWVhZk9sQTU1OHRidFR6S19oM1lnNnRXWUtOSnBj?oc=5",
-  "auto": true
- },
- {
-  "id": "belrise-industries-to-acquire-spain-s-ae-group-to-expand-foo-bc378",
-  "date": "2026-12-20",
-  "tag": "M&A",
-  "title": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
-  "body": "Belrise Industries to acquire Spain's AE Group to expand footprint in European aerospace market",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "ET Manufacturing",
-  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPd01wT3BEUUtqTDdXNVpOdkR3NEhxQWFHb1hiRzdlQi1QY25td3ZaRWlsdjJVdE5Qdks3SU5jZHROQlBCZi1WZnNZWjlkLWVqaEpCbV94RnZ0bGJ2dFZMWEZTTXNVdzl4SmZjOHhHV0NaTXRNTmtXWG1UYlpfUTBkQnk3U2E0aHYwem9TbDhRck0xaE9nVHdDelB4YjFMd254ZGptREw0SkUwcllPbE5YR1BJajkxM3JaaTJWbzZOdmttd0k3bUJrZFJBQ0Vqay1YOVVGUFBLN3E4WXduVUVaNnVyX3AtMWxKQkhTTllrV2xrWWJQeHhGbmcxc3B4TWcwMnRMWGltU0o4QdIBjwJBVV95cUxNWnIyR2U1YldBZ1hJZVVlMU5QVDlLUTczeVJ0dlprOEhmdzB4ZkdDd3BxRjhvVHRqaE5lSEoyeWVOaHRpMlhrQk5TdHV6SlJXejZHWXl6a0dIWHdoMF9QbjlCTndxck81cWU1b0g0WEdQNmxCTXhKWkhTZFZuV2cxeC02bldtZ2x5TFozcUhFY003RjJOMkF3RVFQTF9XakJueFRfQkh5STFsYUgxU0FmcVBWdS1nbnBNVGVEWG9wMUZtME1hdk53Y3R4NHlvQkIyUnZFUW9CcHlwa09HUHF0aDVsQjVPOW5BZWVKZlV1czYxWUhKdzk0dWlBeVFncU5FLUt3VlpKU3BjYmxDbTUw?oc=5",
-  "auto": true
- },
- {
-  "id": "power-grid-nestle-tata-consumer-products-q3-results-today-ea-77dfb",
-  "date": "2026-12-20",
-  "tag": "Strategy",
-  "title": "Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",
-  "body": "Power Grid, Nestle, Tata Consumer Products Q3 Results Today — Earnings Estimates",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "NDTV Profit",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ05LWFVWTXZBWUs5QWVyeFVESVAzQUlYV1lseEZteFBmRE9zSmF1d004NThrSHhEZVhQbzV1Z1lfMmlDblJ3VG5WUnVtTHRKaFhiQmVfNHJYUlVXcXZKWGpZSzhFVDZSYThidi1BYnhoTnpyakxmdHpxamFUdFR1dkljRkNxdzRXV1FISVZHNlE5MlFSWEF6aklJbkdEVU5UR1pQLVRhc2xPQXNwdVBScGVuQTFBZlVfa0ZV0gHDAUFVX3lxTE5PaUZZcW8waE00SEE2VklGOWo0WnNvZlhCUC1qX3c4QlhJZ2ZJSXpaR1VKSEJRSG9qSV9ybTlpNGZXLTFDQ3hicllCQV9BS3FPcTZMZHE2QVR3NTJYUHp6SVFmVV92LTE4eHRNWE9KS1Y2d2Y0OUdPTUpKQzJycTNxcjNoUFNKeVhPU0x2OUFRTENnRzVUNTNDdmxiZVBUOTlUQnU2eEdlOVFJTzJMRTFGMWN6M2J6blZveWFsbHFCaVNJbw?oc=5",
-  "auto": true
- },
- {
-  "id": "mercedes-to-cut-prices-of-select-imported-cars-083b7",
-  "date": "2026-12-20",
-  "tag": "Pricing",
-  "title": "Mercedes to cut prices of select imported cars",
-  "body": "Mercedes to cut prices of select imported cars",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUkxUbno5b1pWY2Nqajh2RWJkOFhzNVY4LWFKQXUwNTd6enFGaG5Cb3FCWVQtX3BSLVZ0T3Q1cllHZC11ZFpaS2dXX2RzdDg3MGZ2YnFITGZZY09YZml1Tlc3a3Vwb3RyMXZpRm5jMExkZHVmeHB1UzBrdDQ1ei16MHd2bnBud3NEYWR1NkZKWVdEWUlnR2ZISmphOHpoZ3NHMHp2b01UMTMyZzlPdUhVZGJwWFp4cDItYmJOVG81Z0VuemVBSVlmR3FUaDPSAdIBQVVfeXFMUENSZ1EwWHV5RDFEbE9yenBDa2kzd1V6TDRxOVAtSmJfLVJ5SFdtSlBHTzAyRW1JTzdDTGVLd1ZBeDhhU1gyN3VjUlUxZGlvcVpQZGZqTHdTVG9oaGlGMzZnWjlHS29ieXhLNTc4TUxmUzM2cXRveGo2bm9Hb3JLZklMUUgyQ1ZtcWdyeElEeDlnY3RzX3ZPeXM1c1Z3SlpmTjVoVnFwSEJ6T18yQ3pVZE1MaEZEc3kyV3kzWVlUd3Y2UDVPOGpjcTBySHN3UDZDU2V3?oc=5",
   "auto": true
  },
  {
