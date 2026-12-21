@@ -1,55 +1,517 @@
 [
  {
+  "id": "lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-indi-d1b5a",
+  "date": "2026-12-21",
+  "tag": "Strategy",
+  "title": "Lockheed and Embraer fight for the IAF's ₹1 lakh crore transport plane deal",
+  "body": "The Indian Air Force wants about 60 medium transport aircraft to replace its ageing An-32s, in a deal worth around ₹1 lakh crore. Lockheed Martin, partnered with Tata, says it would build the C-130J in India and export from here if it wins. Embraer offers its jet-powered C-390 with Mahindra. Airbus's larger A400M is also in the race.",
+  "why": "The winner gets 60 aircraft orders and could turn India into an export base, a test of how 'Make in India' shapes defence deals.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
+  "auto": true,
+  "orig": "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The defence ministry issued a request for proposals in August for about 60 Medium Transport Aircraft, with an option reported at 50% more. Each foreign maker must work with an Indian lead partner and transfer technology.",
+      "Lockheed Martin is pitching the C-130J-30 with Tata Advanced Systems, building on 15 years of IAF service, and says India could become a production and export hub. Embraer confirmed Mahindra as its partner in September. Reports suggest the contest is now mainly Lockheed–Tata versus Embraer–Mahindra."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Defence buying is a multi-criteria decision: capability, life-cycle cost, local industry and geopolitics all carry weight."
+     ],
+     "list": [
+      "Lockheed has incumbency: the IAF already flies C-130Js, which cuts training and maintenance costs.",
+      "Embraer offers a newer jet design with higher payload and speed, attractive for carrying light tanks.",
+      "A local assembly line and export rights may matter as much as the aircraft itself."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The three contenders differ most on how much they can carry, which decides what kit the IAF can move in one sortie."
+     ],
+     "bars": {
+      "title": "Maximum payload",
+      "unit": "tonnes",
+      "items": [
+       [
+        "C-130J",
+        20
+       ],
+       [
+        "C-390",
+        26
+       ],
+       [
+        "A400M",
+        37
+       ]
+      ],
+      "note": "Manufacturer figures via defence.in"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Trial evaluations and the shortlist in 2027.",
+      "How much of each aircraft would be built in India, and by whom."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "Sixty planes, three bidders and a big promise: build them here and sell them to the world.",
+   "sections": [
+    {
+     "h": "The need",
+     "p": [
+      "The IAF's Antonov An-32 fleet has flown for more than four decades. These twin-engine turboprops move troops and supplies to high-altitude bases and remote airstrips. They are due for replacement. In August the defence ministry asked for bids for about 60 Medium Transport Aircraft (MTA) in a programme estimated at ₹1 lakh crore."
+     ]
+    },
+    {
+     "h": "The bidders",
+     "p": [
+      "Three planes are in contention. Lockheed Martin's C-130J Super Hercules is a four-engine turboprop that the IAF already operates; Lockheed has paired with Tata Advanced Systems. Embraer's C-390 Millennium is a twin-jet design, offered with Mahindra. Airbus offers the bigger A400M, though reports have long said its cost could count against it.",
+      "Payloads differ: roughly 20 tonnes for the C-130J, 26 for the C-390 and 37 for the A400M."
+     ]
+    },
+    {
+     "h": "Lockheed's pitch",
+     "p": [
+      "Lockheed's newest promise is industrial. It says it will set up C-130J production in India if it wins, making India a possible export hub for the aircraft. It also points to 15 years of service with the IAF and an existing supply relationship with Tata, which already makes C-130J parts."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "A consultant would build a weighted scoring model. Capability (payload, range, speed, short-field performance) is one block. Life-cycle cost, including fuel, spares and training, is another; incumbency gives Lockheed an edge there. Industrial value (local content, technology transfer, export potential) is the third, and is where both bidders are now competing hardest.",
+      "Geopolitics sits on top. Buying American deepens ties with Washington; buying Brazilian diversifies suppliers. Neither is purely an engineering decision."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "Whoever wins, the deal is likely to create a large aerospace assembly line in India, with Tata or Mahindra as a prime contractor. For Indian manufacturing, that matters beyond this order: a line that exports aircraft would put India into global defence supply chains. The decision will take time, with trials and negotiations likely to run through 2027."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "RfP",
+     "Request for proposals: the formal invitation for bidders to submit offers."
+    ],
+    [
+     "Life-cycle cost",
+     "The total cost of owning a system over its life, not just the purchase price."
+    ],
+    [
+     "Technology transfer",
+     "The supplier sharing know-how so the buyer's industry can build or maintain the product."
+    ],
+    [
+     "Incumbency advantage",
+     "The edge an existing supplier has because systems, training and spares are already in place."
+    ]
+   ],
+   "sources": [
+    [
+     "Asian Military Review: India issues RfP for MTA programme",
+     "https://www.asianmilitaryreview.com/2026/08/india-issues-rfp-for-medium-transport-aircraft-programme-foc/"
+    ],
+    [
+     "The Tribune: India invites bids for 60 military transport aircraft",
+     "https://www.tribuneindia.com/news/india/india-invites-bids-for-60-new-military-transport-aircraft/amp"
+    ]
+   ]
+  }
+ },
+ {
   "id": "tata-motors-bets-on-avinya-new-models-to-capture-20-pv-marke-e8025",
   "date": "2026-12-21",
-  "tag": "Operations",
-  "title": "Tata Motors bets on Avinya, new models to capture 20% PV market by FY31",
-  "body": "Targets 1.8 lakh EV sales by FY27-end; Rs 4,000-crore Sanand plant to support new product",
-  "why": "",
+  "tag": "Strategy",
+  "title": "Tata Motors targets 1.8 lakh EV sales by FY27 and is open to more alliances",
+  "body": "Tata Motors' passenger vehicle arm is targeting 1.8 lakh EV sales by the end of FY27 and a 20% share of India's car market by FY31, helped by the premium Avinya range and a ₹4,000 crore Sanand plant. CEO Shailesh Chandra said the company is open to more Stellantis-style alliances, while expecting fourth-quarter growth to slow to 5–10%.",
+  "why": "Tata's plan shows how a challenger tries to win share: new segments, EVs and partners instead of going alone.",
   "image": "",
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/tata-motors-bets-on-avinya-new-models-to-capture-20-pv-market-by-fy31/article71838158.ece",
-  "auto": true
- },
- {
-  "id": "tata-motors-pv-open-to-more-stellantis-like-alliances-shaile-4d074",
-  "date": "2026-12-21",
-  "tag": "Market entry",
-  "title": "Tata Motors PV open to more Stellantis-like alliances: Shailesh Chandra",
-  "body": "Sees Q4 growth moderating to 5-10%; bets on new launches, small cars, and EV upgrades to sustain growth and strengthen its market position",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/tata-motors-pv-open-to-more-stellantis-like-alliances-shailesh-chandra/article71838736.ece",
-  "auto": true
+  "auto": true,
+  "orig": "Tata Motors bets on Avinya, new models to capture 20% PV market by FY31",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In interviews with BusinessLine, Chandra laid out the plan: Avinya and other new launches, small cars and EV upgrades. The new Sanand plant will support new products.",
+      "He said Tata is open to alliances similar to its existing partnership with Stellantis, under which plants and components are shared. Growth in the March quarter is expected to moderate to 5–10% after a strong year."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use the challenger playbook: attack segments where the leader is weak."
+     ],
+     "list": [
+      "Tata leads India's EV market, so EV growth is its main share lever.",
+      "Alliances spread the cost of platforms and plants across partners.",
+      "The 20% target means taking volume from Maruti and Hyundai, not just market growth."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Tata's FY31 plan, set out in June, aims to lift sales from about 6.4 lakh vehicles in FY26 to over 12 lakh and its share from about 13–14% to 20%."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Avinya launch timing and pricing.",
+      "Any new partner announcement after Stellantis."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "amns-india-targets-up-to-30-share-of-automotive-steel-market-3886e",
   "date": "2026-12-21",
   "tag": "Market entry",
-  "title": "AMNS India targets up to 30% share of automotive steel market by 2030",
-  "body": "The new manufacturing complex will produce advanced high-strength and coated steel grades, expanding domestic availability and reducing dependence on imports",
-  "why": "",
+  "title": "AM/NS India targets up to 30% of the automotive steel market by 2030",
+  "body": "ArcelorMittal Nippon Steel India aims for up to 30% of India's automotive steel market by 2030. Its new Hazira complex, built for about ₹9,000 crore, will make advanced high-strength and coated steels that carmakers now partly import. The complex is part of a ₹60,000 crore expansion and uses technology from both parent companies.",
+  "why": "Making advanced car steel locally replaces imports and locks in high-value customers.",
   "image": "",
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/amns-india-targets-up-to-30-share-of-automotive-steel-market-by-2030/article71839933.ece",
-  "auto": true
+  "auto": true,
+  "orig": "AMNS India targets up to 30% share of automotive steel market by 2030",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "AM/NS India is commissioning an automotive steel complex at Hazira, Gujarat, combining cold rolling, annealing and coating lines. It can make grades with strength up to 1,180 megapascals, used to make lighter, safer car bodies.",
+      "The company says this will expand domestic supply and reduce automakers' dependence on imports. It works with carmakers through joint engineering teams."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is moving up the value chain: from commodity flat steel to specified, high-margin grades."
+     ],
+     "list": [
+      "Automotive approval cycles are long, so early supply wins create sticky customers.",
+      "Import substitution aligns with policy and protects against currency swings.",
+      "Competitors JSW and Tata Steel are chasing the same segment."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "In 2025 AM/NS put its automotive market share near 15%, so 30% would roughly double its position. The Hazira complex cost about ₹9,000 crore."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Approvals from major carmakers for the new grades.",
+      "How fast the complex reaches full output."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "tata-trusts-to-seek-trustee-charity-commissioner-nod-before-03f06",
   "date": "2026-12-21",
-  "tag": "M&A",
-  "title": "Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group’s part stake",
-  "body": "A proposed share buyback could give the SP Group cash for part of its Tata Sons holding, avoiding the slower capital-reduction route. The Tata Trusts may abstain, leaving more of the buyback available to the SP Group. The plan remains subject to approvals, negotiations and…",
-  "why": "",
+  "tag": "Strategy",
+  "title": "Tata Trusts want trustee and regulator approval before backing the SP Group buyback",
+  "body": "Tata Trusts will seek approval from all trustees and Maharashtra's charity commissioner before supporting a Tata Sons buyback of part of the SP Group's stake. The Mistry-owned SP Group holds about 18.4% of Tata Sons and wants around ₹25,000 crore, largely to cut debt. The Trusts, which own about 66%, may abstain, leaving more of the buyback for the SP Group.",
+  "why": "The Tata–Mistry stake is India's most watched shareholder exit, and the Trusts' approvals now set its pace.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/tata-trusts-to-seek-trustee-charity-commissioner-nod-before-backing-tata-sons-buyback-of-s-p-group-s-part-stake-11797768966535.html",
-  "auto": true
+  "auto": true,
+  "orig": "Tata Trusts to seek trustee, charity commissioner nod before backing Tata Sons buyback of SP Group’s part stake",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The SP Group has pushed for Tata Sons to buy back part of its holding, a faster route to cash than a court-approved capital reduction. Shapoor Mistry has discussed the plan with Tata Sons chairman N Chandrasekaran and Tata Trusts chairman Noel Tata.",
+      "The Trusts now say they will seek sign-off from every trustee and from the charity commissioner, which oversees public charitable trusts in Maharashtra. If the Trusts abstain from tendering their own shares, a larger part of the buyback would go to the SP Group."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a classic minority-exit problem in an unlisted company: no market price and no easy buyer."
+     ],
+     "list": [
+      "A buyback gives the SP Group cash while keeping control with the Trusts.",
+      "Valuation is the core dispute: an unlisted stake carries a discount, and SP will want little or none.",
+      "The charity commissioner's role adds a regulatory step that could slow the deal."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The ownership shows why the Trusts' vote decides the outcome."
+     ],
+     "bars": {
+      "title": "Tata Sons shareholding",
+      "unit": "%",
+      "items": [
+       [
+        "Tata Trusts",
+        66
+       ],
+       [
+        "SP Group",
+        18.4
+       ],
+       [
+        "Others (approx.)",
+        15.6
+       ]
+      ],
+      "note": "Business Today, Matrix News; others derived"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The valuation agreed for the buyback tranche.",
+      "Whether the trustee rift and pending charity commissioner decisions delay approval."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "prime-focus-eyes-2-000-crore-equity-raise-as-forex-swings-sw-e24bb",
+  "date": "2026-12-21",
+  "tag": "Crisis",
+  "title": "Prime Focus weighs a ₹2,000 crore share sale as currency swings swell its debt",
+  "body": "Prime Focus, owner of VFX studio DNEG and lead producer of the film Ramayana, is in talks with Citigroup and ICICI Securities about raising up to ₹2,000 crore through a qualified institutional placement. Money would go towards cutting debt, which has risen partly because of exchange-rate moves. Its board had approved raising up to ₹3,000 crore in September.",
+  "why": "It shows how foreign-currency borrowing can hurt a company with Indian reporting when the rupee weakens.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/prime-focus-eyes-2-000-crore-equity-raise-as-forex-swings-swell-debt-11797746437953.html",
+  "auto": true,
+  "orig": "Prime Focus eyes ₹2,000 crore equity raise as forex swings swell debt",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "According to Mint, Prime Focus is discussing a QIP with the two banks to reduce borrowings. Much of DNEG's business and debt sits overseas, so a weaker rupee raises the rupee value of what it owes.",
+      "In September the board cleared an enabling resolution to raise up to ₹3,000 crore through equity, debt or other routes."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Capital structure choices: equity dilutes shareholders, more debt raises risk."
+     ],
+     "list": [
+      "A QIP is quick, sold only to institutions, and avoids a full public offer.",
+      "Currency mismatch (foreign debt, mixed revenue) creates swings unrelated to operations.",
+      "The Ramayana films are a large bet whose box office will affect cash flow."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Reported total debt has climbed over three years, with the latest year showing the sharpest jump."
+     ],
+     "line": {
+      "title": "Prime Focus total debt",
+      "unit": "₹ crore",
+      "points": [
+       [
+        "FY24",
+        4859
+       ],
+       [
+        "FY25",
+        4879
+       ],
+       [
+        "FY26",
+        5716
+       ]
+      ],
+      "note": "Company filings via companiesmarketcap"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The QIP size and price, and how much debt it retires.",
+      "Release dates and box office for Ramayana."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "pepsico-s-4-billion-investor-elliott-scouts-board-candidates-a4b15",
+  "date": "2026-12-21",
+  "tag": "Strategy",
+  "title": "Elliott scouts PepsiCo board candidates as snacks stall",
+  "body": "Activist investor Elliott, which disclosed a $4 billion PepsiCo stake last year, is approaching possible board candidates and gathering ideas to revive growth, the Wall Street Journal reported. PepsiCo shares are down 5% this year while Coca-Cola's are up 33%. The nomination window opens on 6 January, and Elliott has not yet committed to a slate.",
+  "why": "An activist moving from talks to a possible board fight is a sign that a cost deal did not fix growth.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/pepsicos-4-billion-investor-elliott-scouts-board-candidates-as-lays-and-cheetos-sales-remain-flat-11797775200074.html",
+  "auto": true,
+  "orig": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Elliott reached a cost-cutting agreement with PepsiCo last December, but North American snacks such as Lay's and Cheetos remain flat. PepsiCo cut its annual profit forecast in October as demand weakened.",
+      "PepsiCo's board has reportedly weighed successors to CEO Ramon Laguarta and discussed changes such as transferring ownership of some bottling operations."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Activists usually push one of three levers: cost, capital allocation or portfolio structure."
+     ],
+     "list": [
+      "Cost was tried first; a board fight suggests Elliott now wants structural change.",
+      "Refranchising bottlers would make PepsiCo asset-lighter, as Coca-Cola did.",
+      "Health trends and weight-loss drugs pressure snack volumes, so brand renewal matters."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The gap with Coca-Cola, 38 percentage points in share-price performance this year, is the core of Elliott's case."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether Elliott nominates directors after 6 January.",
+      "Any announcement on bottling or CEO succession."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-e203b",
+  "date": "2026-12-21",
+  "tag": "Operations",
+  "title": "Ethanol plants warn of shutdowns as maize costs rise and prices fall",
+  "body": "Grain-based ethanol makers say several distilleries may shut. Oil marketing companies cut the price for maize-based ethanol to ₹68.86 a litre from ₹71.86 for 2026–27, while maize has risen above ₹30 a kilo. Together this adds about ₹18.80 a litre to costs. Industry bodies warn of loan defaults and seek government intervention.",
+  "why": "It is a squeeze between input costs and a regulated selling price, and it threatens India's 20% blending goal.",
+  "image": "",
+  "credit": "",
+  "source": "CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNalduY2puWDBkbFJVeVZ3WTl3WEtmUEVubkcyYk83RUpnLWM1b0dUUk1xOEgwMjd6ZW9vMC1JMU50TnFudkV2bmVXazlhd3lrYmp4WE1yNFBqa1RDYzNCSlpRUkhtMlBPVkh2X0pfdzhCMktVcHhabjJaYnkxWGhJaGNhVTk2eTNDM3VPcFdMNklQQ1h6R0M2RS1sbWFVODVjLTRaUUlTY203VERYX01aM0RjWTBYYnZWMFdHOGZQZl8yYUVnb3NZd3hXRUFKZ1JpbnRya3ZQaTRqT1Q2UDZJ0gHkAUFVX3lxTE5nUnhPNGdydVNCdVBpRU0yWkZKUjAwRE9GSzlxdWljendENHhVNDB2TTdteWpqcGU5SzBhOW12c0NfWm1PVTZBQ0Z3elUwczJkR0VmakpkZE5BUldEOVhkdG1GWFZlcXdEc1dwRC1TMnRjRVNSWDRISEdiWnl4VGVwTjVkSVJDNzJDdzJmSHo3R3hvMnlmdFhJWWwyUC1wbGhVQmV6WVdTam1Id3gwSW9va0NudHJSXzNnNU1LWTNOdFZKeFVKWnI4ZUFfTGxycUg5ellKeEdHd18xdFp1VzFCWS1DcQ?oc=5",
+  "auto": true,
+  "orig": "Maize price surge threatens shutdowns at grain-based ethanol plants; industry seeks govt intervention",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The ₹3 cut in the 2026–27 tender was the first reduction in the maize-ethanol price. At the same time maize prices climbed in key markets, partly because ethanol makers, poultry and starch firms all compete for the same crop.",
+      "Oil companies have also capped ethanol made from surplus rice and damaged grain, pushing distillers further towards maize."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "This is a margin squeeze in a policy-made market: the buyer (state oil firms) sets the price, while inputs float freely."
+     ],
+     "list": [
+      "Plants built on loans for the blending programme now face repayment stress.",
+      "Feedstock flexibility (switching between cane, rice and maize) is the key resilience lever.",
+      "Higher maize demand raises feed costs for poultry, a knock-on effect."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Industry estimates put the combined cost hit near ₹18.80 a litre, against a selling price of ₹68.86."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any mid-year revision of the ethanol price.",
+      "Whether the 20% blending target slips if plants close."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ac-makers-to-hike-prices-from-january-1-due-to-sustained-ele-3219e",
+  "date": "2026-12-21",
+  "tag": "Pricing",
+  "title": "AC prices to rise again from January as copper costs climb",
+  "body": "Air-conditioner makers plan price increases of up to 6% from January on select models, barely two months after a 6–8% hike in November. They blame sustained cost inflation, especially copper. Price rises may also spread to LED TVs, refrigerators and washing machines. The timing is ahead of summer, when AC demand peaks.",
+  "why": "Two hikes in three months test how much cost pressure durables firms can pass on before demand suffers.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/ac-makers-to-hike-prices-from-january-1-due-to-sustained-elevated-cost-pressures/article71837677.ece",
+  "auto": true,
+  "orig": "AC makers to hike prices from January 1 due to sustained elevated cost pressures",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Several manufacturers told PTI they will raise prices from January because commodity costs, particularly copper, keep rising. The increase follows a 6–8% hike in November.",
+      "Copper is a large part of an AC's bill of materials, in coils and tubing. A weaker rupee raises the cost of imported components too."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Price elasticity decides the trade-off: pass costs on and risk volume, or absorb them and lose margin."
+     ],
+     "list": [
+      "Pre-summer timing lets brands raise prices when buyers are about to need ACs.",
+      "Leaders like Voltas and Blue Star can move first; smaller brands may hold prices to gain share.",
+      "Cheaper aluminium coils are a design lever to reduce copper exposure."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Combined with November's hike, some models could cost over 12% more than in October."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Summer sales volumes after back-to-back hikes.",
+      "Whether TV and fridge makers follow."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "upgrad-enters-venture-street-and-its-first-stop-is-lymph-lab-d6ed7",
@@ -62,19 +524,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/temasekbacked-upgrad-enters-venture-investing-to-add-a-new-growth-engine-11797747816336.html",
-  "auto": true
- },
- {
-  "id": "prime-focus-eyes-2-000-crore-equity-raise-as-forex-swings-sw-e24bb",
-  "date": "2026-12-21",
-  "tag": "Strategy",
-  "title": "Prime Focus eyes ₹2,000 crore equity raise as forex swings swell debt",
-  "body": "Prime Focus, the lead producer of Nitesh Tiwari’s two-part mythological epic Ramayana, is in discussions with Citigroup and ICICI Securities about a potential QIP.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/prime-focus-eyes-2-000-crore-equity-raise-as-forex-swings-swell-debt-11797746437953.html",
   "auto": true
  },
  {
@@ -104,32 +553,6 @@
   "auto": true
  },
  {
-  "id": "analysis-nike-faces-uphill-battle-in-china-to-regain-appeal-17315",
-  "date": "2026-12-21",
-  "tag": "Strategy",
-  "title": "ANALYSIS-Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-  "body": "NIKE-RESULTS/CHINA (REPEAT, UPDATE 1, ANALYSIS, PIX, GRAPHICS):RPT-ANALYSIS-Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-11797807710363.html",
-  "auto": true
- },
- {
-  "id": "lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-indi-d1b5a",
-  "date": "2026-12-21",
-  "tag": "Strategy",
-  "title": "Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report",
-  "body": "Lockheed Martin plans to establish C-130J Super Hercules production in India if it wins a ₹1 lakh crore Indian Air Force tender for 60 medium transport aircraft. The company is competing with Embraer, alongside Indian partners Tata Advanced Systems and Mahindra, respectively.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html",
-  "auto": true
- },
- {
   "id": "gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-n-d13f7",
   "date": "2026-12-21",
   "tag": "Market entry",
@@ -140,32 +563,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
-  "auto": true
- },
- {
-  "id": "jk-tyre-s-big-6-000-crore-bet-production-capacity-to-rise-25-028b7",
-  "date": "2026-12-21",
-  "tag": "Market entry",
-  "title": "JK Tyre's big ₹6,000 crore bet: Production capacity to rise 25% as EV and export plans take shape",
-  "body": "JK Tyre plans ₹6,000 crore investment over three years to boost production by 25%, expand EV offerings and grow exports across global markets.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html",
-  "auto": true
- },
- {
-  "id": "britannia-industries-godrej-properties-nykaa-q3-results-toda-529a4",
-  "date": "2026-12-21",
-  "tag": "Strategy",
-  "title": "Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates",
-  "body": "Britannia Industries, Godrej Properties, Nykaa Q3 Results Today — Earnings Estimates",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "NDTV Profit",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdURqclgybEZZeFBXT1NYdFNKT2hiS09QZVQzZkpzOWFKaEhnSGpKbnJpVGx4SGdnWE5fNHdsTkgzYVRydW5NdjNNdGZTWnR6UzZKeWk4dlJPYWhpWVRsM2UxV3RmV3VEd2hROElGYXdEX01jc1oyTXBOTmhzYjJjV2VvN29VYllsREhSMlc4X1h5eEhtT0M2a3FYV1NWeFQ2ZnY0STJER0lHRFlfbVBOZ2ZRcmJoSzI4b3M2QVhzVTPSAcgBQVVfeXFMUENQNXZyLTBDb0Z2ZnRRdG40SXR3TVdWeHE5dGNLZG5YOEVtR3lVN2FpUXNjcDlNTlVhZ194eHk5QnNMa3ZWaXhjbmhDQkNzTjNiX1pRUzIxbm1VdlRnM2dXTzRzSTZrVHZJUDBPejNUYWkteEJ6QUZkcm9ySExhOG5oSDhPX0xSdW0tRFBaZ01WcE1LY3lyNk9aZ29vRW9hUmZCb0UzRURHS0ZJcHVGTjB6dlI1ZEZoeEN2Z2k2VXQ3eENnMFNHQ3k?oc=5",
   "auto": true
  },
  {
@@ -195,45 +592,6 @@
   "auto": true
  },
  {
-  "id": "lockheed-martin-banks-on-15-year-ties-with-iaf-tatas-to-pitc-c11a8",
-  "date": "2026-12-21",
-  "tag": "Strategy",
-  "title": "Lockheed Martin banks on 15-year ties with IAF, Tatas to pitch advanced C-130J-30 for ₹1 lakh crore MTA deal",
-  "body": "The competition for the MTA programme, meant to replace the ageing Russian AN-32 fleet, appears focussed largely on Lockheed Martin–Tata Advanced Systems Ltd and Brazilian planemaker Embraer’s partnership with the Mahindra Group",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/lockheed-martin-banks-on-15-year-ties-with-iaf-tatas-to-pitch-advanced-c-130j-30-for-1-lakh-crore-mta-deal/article71838609.ece",
-  "auto": true
- },
- {
-  "id": "pepsico-s-4-billion-investor-elliott-scouts-board-candidates-a4b15",
-  "date": "2026-12-21",
-  "tag": "Strategy",
-  "title": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat",
-  "body": "PepsiCo faces fresh pressure from Elliott Investment Management, which is exploring board candidates and seeking changes to revive business growth.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/pepsicos-4-billion-investor-elliott-scouts-board-candidates-as-lays-and-cheetos-sales-remain-flat-11797775200074.html",
-  "auto": true
- },
- {
-  "id": "government-raises-60-262-cr-through-disinvestment-in-2026-hi-147d8",
-  "date": "2026-12-21",
-  "tag": "M&A",
-  "title": "Government raises ₹60,262 cr through disinvestment in 2026, highest in 8 years; IDBI Bank sale emerges as biggest deal",
-  "body": "The Centre has mobilised more than 83% of its budgeted target of ₹80,000 crore for miscellaneous capital receipts in 2026-27",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
-  "auto": true
- },
- {
   "id": "swelect-energy-systems-commissions-1-5-mw-solar-plant-at-din-46075",
   "date": "2026-12-21",
   "tag": "Operations",
@@ -257,19 +615,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/from-kitkat-to-rockets-nestle-adani-among-firms-lining-up-investments-ahead-of-vibrant-gujarat-summit-2027/article71837953.ece",
-  "auto": true
- },
- {
-  "id": "ethanol-makers-face-shutdown-risk-as-maize-prices-rise-and-g-03b6e",
-  "date": "2026-12-21",
-  "tag": "Pricing",
-  "title": "Ethanol makers face shutdown risk as maize prices rise and government procurement rates fall",
-  "body": "Ethanol makers face shutdown risk as maize prices rise and government procurement rates fall",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaXc0dVRBZi1KOXFVMzRHODVPbnRweVJOdHl0azl1UHpMb2pRQ2N5cHR4U1c3NjdpaFgwR2JmelpJQkJsMGo4ZmlscUxjZ2NVYVlnVlNFaGpmcHBUZHZsYjZROEdOTGxzcW92c1YxVkZobldvbFdSMHpZM3B6akYxdFppbVluYWs0STBzQnI4OWlxTlh4WGtXMldfXzl2WUZtWjFiQ0pCcW05aTM2dmNXalh3eXVIcmZmdFlBTks2NXJROGY3X2REd05BUjg3LXdFNjIzY2t1djU4MTVFc0RCYXFLcGwyTlQ4NzEtWl9uRTEtS1VmUjlvemd4TGdtUmpRbWhvcVdNQkM2UdIBjwJBVV95cUxPZ2xaNy1heGlLTWpMWWVUd0E0U21iTkFVMEJmUnZPbzEzTlZ3akN5cUkydl9WZW12WkxfTXlFeU4teXYtWmlNR0QwdGVTbjYzMTJxb3ZyUHN1UEU0MnJ6M2paSVY1ZFFHVlVCRXQwR3RPN0ZENGp5di1WUmIxUk5CcFU4YWM4NzRsZ2x3RnhWS1hZVmh6cjJzVFk5Xy1NeFROS0FqRnNfMVJQZGU1bXczLUswNDlEZmdTa0lldVBfREwtQUhuU2pYSXpkYUhnN1NwbjM2eEYySzM0dG15eHlwR1BzYnFMWU1qYW9FNXRxQ0RLeHpETnctNW9EbnNxQ1RIbTBhcmJSWmtwVHc4aDA0?oc=5",
   "auto": true
  },
  {
@@ -299,19 +644,6 @@
   "auto": true
  },
  {
-  "id": "maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-e203b",
-  "date": "2026-12-21",
-  "tag": "Pricing",
-  "title": "Maize price surge threatens shutdowns at grain-based ethanol plants; industry seeks govt intervention",
-  "body": "Maize price surge threatens shutdowns at grain-based ethanol plants; industry seeks govt intervention",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNalduY2puWDBkbFJVeVZ3WTl3WEtmUEVubkcyYk83RUpnLWM1b0dUUk1xOEgwMjd6ZW9vMC1JMU50TnFudkV2bmVXazlhd3lrYmp4WE1yNFBqa1RDYzNCSlpRUkhtMlBPVkh2X0pfdzhCMktVcHhabjJaYnkxWGhJaGNhVTk2eTNDM3VPcFdMNklQQ1h6R0M2RS1sbWFVODVjLTRaUUlTY203VERYX01aM0RjWTBYYnZWMFdHOGZQZl8yYUVnb3NZd3hXRUFKZ1JpbnRya3ZQaTRqT1Q2UDZJ0gHkAUFVX3lxTE5nUnhPNGdydVNCdVBpRU0yWkZKUjAwRE9GSzlxdWljendENHhVNDB2TTdteWpqcGU5SzBhOW12c0NfWm1PVTZBQ0Z3elUwczJkR0VmakpkZE5BUldEOVhkdG1GWFZlcXdEc1dwRC1TMnRjRVNSWDRISEdiWnl4VGVwTjVkSVJDNzJDdzJmSHo3R3hvMnlmdFhJWWwyUC1wbGhVQmV6WVdTam1Id3gwSW9va0NudHJSXzNnNU1LWTNOdFZKeFVKWnI4ZUFfTGxycUg5ellKeEdHd18xdFp1VzFCWS1DcQ?oc=5",
-  "auto": true
- },
- {
   "id": "india-eu-fta-to-draw-fresh-investments-as-european-firms-div-73f64",
   "date": "2026-12-21",
   "tag": "Operations",
@@ -335,45 +667,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/signature-global-to-launch-rs-12000-cr-projects-in-gurugram-by-march-to-meet-fy27-pre-sales-target/articleshow/136892608.cms",
-  "auto": true
- },
- {
-  "id": "ac-makers-to-hike-prices-from-january-1-due-to-sustained-ele-3219e",
-  "date": "2026-12-21",
-  "tag": "Pricing",
-  "title": "AC makers to hike prices from January 1 due to sustained elevated cost pressures",
-  "body": "Price hikes may also been seen in other appliance categories including LED TVs, refrigerators and washing machines",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/ac-makers-to-hike-prices-from-january-1-due-to-sustained-elevated-cost-pressures/article71837677.ece",
-  "auto": true
- },
- {
-  "id": "centre-hits-83-of-80-000-crore-disinvestment-target-what-hap-1f841",
-  "date": "2026-12-21",
-  "tag": "M&A",
-  "title": "Centre hits 83% of ₹80,000-crore disinvestment target. What happens next with IDBI Bank stake sale",
-  "body": "Centre hits 83% of ₹80,000-crore disinvestment target. What happens next with IDBI Bank stake sale",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Today",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV0E2ejdrSTZPQzJhYzh1VEl3NW5QMVRXdV95VjFTV3ZEQnJBUE91ZTctQzRMQUtKY2xtQlpFOW5sZ1NoZGVod3hhWHhYeUEwSDZjSmVqRjZWMlpaNHNjQVJlNk1YaGY2TXZwM29najRmdmU1cS1hR3BaOXZOci1QOGFjYnpnZnJlYzNxSE0ydklud1gwYTltMnc0WXVpb0hYRUxpOEFOVkUwZkc1NS1kZjEtbmVfSjNLMDlTVXd6QThCcHNidnUxNUtBVWtFYWM5empsTXdQaTJBX2xvZGlZWlhGbUE2Yk5lQ2Vj0gHwAUFVX3lxTFBJVDJsMkRzSGRUMmhra0pwYmIzMGw4amI1NHpGMkFTY09XckNudl93QXk5Y2NiZFZya185TnNRNW1GTnVTUGl0WkRFT1RJdFo3UG5kd3VBaWtwSnE4SDRTdDloODUzZm9qNTJKUzdwZGRrTzRuVDU0OWZXaEFqbk5HY2RUYnU4UktTeDZoeFhpaEN3MzZIYnZOc25NbExYSkx3d2dINkpQY2J1LTVYcEdsb1JFNXVXaTlpdDRTeF9NaDZRZ2x0SnVidTkzMnoycHhWX0JkdzZYMzhoNkZPWWRURDl6bl9Sb3I2bWpkZmV1Tg?oc=5",
-  "auto": true
- },
- {
-  "id": "psu-disinvestment-hits-8-year-high-at-rs-60-262-crore-lic-co-36a4d",
-  "date": "2026-12-21",
-  "tag": "M&A",
-  "title": "PSU disinvestment hits 8-year high at Rs 60,262 crore; LIC, Coal India and SAIL lead stake sales",
-  "body": "PSU disinvestment hits 8-year high at Rs 60,262 crore; LIC, Coal India and SAIL lead stake sales",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "ET Now",
-  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOdUxlSlc3ZmRfMDRYNGhvQUVDanVaOHJobDV0US1Eb3loVnUtaUNfTUFCTjI4bk0waTZGN0F4VkEyY05LeG5ham5ESEdwR2FTYzg3NGtTRlBZdFF3ZW1hNUVuYXVpTk54Ynp1WXhybXI4dHk0dXkzMUYxdHB0aXV5c2VzUjNnS08xWHY4SE1Scl9lSUx0Vko0anV5alZUOWw2b2RJdXhwWjNob1F3cnVBRkVxTE43Qnc5OVpGSTZreGpMZ2VSOEpyVk1tajNWcE5lRHR3ZDQ2VFZWbG5nOEFwcVN1b2hSUWFldF83dHRfMk04eVFOdmxsSjBUSVhYYWpXUWxHUm1qQXNjNXFGTGhvalFTeEsyLUxK0gGeAkFVX3lxTE4zaGEtZV9ld0ZyQWY5Y0Rqd1ctbnl4aEVWVU1qVDFvT2Y4SXRUODFod1VJMzEwOE1ndjA1TjdWX3pzVVQ2dkRIOVFZY0t6MmdPNE5UR2Y1SV9ucW5mTVpINEJQQm1zMW1PaDZ6Mm9pUGx0Q1RRWFd5ekNhalB4c3lfOF9pRmF1OWVoSEtaeGdYdmVTc21udVVvOGFQeU9SYkt3WV93NjBDSWdvXzBMTlpNbHB5R2EwU083RWhzbkduTzRremtBaV9IbmFfby1LeW1KeW5qRkNFVW5OSXVaZ244QVVoRFVHMHVqQ0dCZkl3Q0hhS2h3OE15QlE5dUhrSGxUZTN1dXdrTE9SZ2dDMUNycHhIbmdPN1RUeWg2YVE?oc=5",
   "auto": true
  },
  {
