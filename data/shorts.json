@@ -1,5 +1,504 @@
 [
  {
+  "id": "jsw-group-plans-45-000-crore-integrated-ev-plant-industrial-057d3",
+  "date": "2026-12-23",
+  "tag": "Strategy",
+  "title": "JSW plans a ₹45,000 crore EV hub at Singur, 18 years after Tata left",
+  "body": "JSW Group has proposed ₹45,000 crore of investment at Singur in West Bengal: an integrated electric vehicle plant, an industrial park, a sports centre, a healthcare hub and a township. JSW will invest ₹25,000 crore first. The state says it will buy about 997 acres at market prices, without forced acquisition, and hand over the land by February.",
+  "why": "Singur is India's best-known case of a land dispute killing a factory, so a second attempt tests whether politics and land policy have changed.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/news/national/jsw-group-plans-45000-crore-integrated-ev-plant-industrial-park-in-west-bengal/article71844510.ece",
+  "auto": true,
+  "orig": "JSW Group plans ₹45,000-crore integrated EV plant, industrial park in West Bengal",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Chief Minister Suvendu Adhikari announced the proposal on 22 December. Singur is where Tata Motors planned its Nano small-car plant until protests over land acquisition pushed it to Gujarat in 2008.",
+      "This time the state plans to buy land through a district land purchase committee at market prices rather than acquiring it compulsorily. JSW already makes cars in India through its JSW MG Motor venture."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Site selection weighs land, labour, logistics, incentives and political risk. Singur scores well on location and badly on history."
+     ],
+     "list": [
+      "Voluntary purchase at market prices lowers the risk of the 2008 conflict repeating.",
+      "Near Kolkata, the site offers port access and a large labour pool.",
+      "Bundling a township and hospital builds local support but adds cost and complexity."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Of the ₹45,000 crore proposed, ₹25,000 crore is the first phase. The land parcel is about 997 acres."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether land purchase completes by February without disputes.",
+      "Details of the EV plant: capacity, models and timeline."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "The town that became a byword for failed industrialisation gets a second chance, this time with electric cars.",
+   "sections": [
+    {
+     "h": "The announcement",
+     "p": [
+      "On 22 December West Bengal's chief minister announced that the Sajjan Jindal-led JSW Group has proposed investing ₹45,000 crore in Singur, in Hooghly district. The plan includes an integrated electric vehicle (EV) manufacturing plant, an industrial park, a sports centre, a healthcare hub and a township. JSW will invest ₹25,000 crore in the first phase."
+     ]
+    },
+    {
+     "h": "Why Singur matters",
+     "p": [
+      "In 2006 Tata Motors began building a plant at Singur for the Nano, the ₹1 lakh car. Farmers protested against the acquisition of their land, the protests became a political movement, and in 2008 Tata moved the project to Sanand in Gujarat. Singur became shorthand for how land disputes can drive investment away from a state."
+     ]
+    },
+    {
+     "h": "What is different now",
+     "p": [
+      "The state says it will buy about 997 acres at market prices through a district land purchase committee, without forced acquisition, and complete the handover to JSW by February. That directly addresses the issue that sank the Nano plant: owners who did not want to sell.",
+      "The investor is different too. JSW is a steel, energy and cement group that entered cars through its joint venture with MG Motor, and is building an EV business."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "A consultant would score the site on five factors. Land: now being bought willingly, which lowers risk. Labour: West Bengal has a large workforce. Logistics: Kolkata and Haldia ports are close. Incentives: likely generous, given the political symbolism. Political risk: the biggest unknown, since a change in local mood could still delay work.",
+      "Bundling social infrastructure such as a hospital and township is a way to win local support, but it adds non-core spending. The test is how quickly the factory itself gets built."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "If the plant gets built, eastern India gains a large auto manufacturing base it has long lacked, and West Bengal can change the story investors tell about it. For JSW, Singur would anchor its EV ambitions. For students, it is a live example of how stakeholder management can matter as much as cost in choosing a site."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Land acquisition",
+     "The state compulsorily buying private land for a public or industrial purpose."
+    ],
+    [
+     "Integrated plant",
+     "A factory that makes major components and assembles the final product on one site."
+    ],
+    [
+     "Site selection",
+     "Choosing a location by comparing cost, access, labour, incentives and risk."
+    ],
+    [
+     "Stakeholder management",
+     "Engaging the groups affected by a project to secure their support."
+    ]
+   ],
+   "sources": [
+    [
+     "Business Standard: JSW eyes Singur for EV plant",
+     "https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html"
+    ],
+    [
+     "The Week: JSW Group to set up integrated EV plant in Singur",
+     "https://www.theweek.in/news/biz-tech/2026/12/22/singur-jsw-ev-plant-investment.html"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-seco-04f53",
+  "date": "2026-12-23",
+  "tag": "Market entry",
+  "title": "Ice cream brand Hocco raises ₹460 crore from Sofina to go national",
+  "body": "Ahmedabad-based Hocco raised ₹460 crore from Belgian investor Sofina: ₹290 crore of fresh capital and ₹170 crore to buy shares from early angels and employees. Hocco will expand into new states, add manufacturing capacity and build cold chain. Founded in 2023 by Ankit Chona, from the family behind Havmor, it has raised ₹782 crore in primary capital and targets pan-India presence by 2028.",
+  "why": "A three-year-old brand raising big money shows investors think India's ice cream market still has room for new players.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html",
+  "auto": true,
+  "orig": "Hocco raises ₹460 cr from Sofina in a mix of primary and secondary share sale",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The round combines primary and secondary money, letting early backers and ESOP holders sell while giving the company growth capital. Sofina is known for long-term consumer bets.",
+      "Hocco's founder comes from a family with over seven decades in ice cream; the family earlier built Havmor, which it sold."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "In ice cream, cold chain is the moat: distribution freezers decide reach."
+     ],
+     "list": [
+      "Capacity and cold chain spending are large upfront costs.",
+      "Amul, HUL's Kwality Wall's and regional brands compete fiercely for freezer space.",
+      "Secondary sales reward early backers without diluting the company."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Fresh capital of ₹290 crore lifts total primary funding to ₹782 crore within about three years of launch."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Entry into new states and the summer 2027 season.",
+      "Competition as listed ice cream players expand."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "reliance-jio-s-cheaper-broadband-play-puts-nokia-ericsson-on-9f223",
+  "date": "2026-12-23",
+  "tag": "Strategy",
+  "title": "Jio's Wi-Fi plan for idle 26 GHz spectrum could cut broadband costs and hurt Nokia and Ericsson",
+  "body": "Jio wants to deliver fixed wireless home broadband over its little-used 26 GHz spectrum using Wi-Fi-based technology instead of standard 5G equipment. That could lower deployment costs and favour low-cost, Indian-designed gear over Nokia and Ericsson. Airtel has opposed the plan. Few phones in India can use 26 GHz, which is why the band has sat largely idle.",
+  "why": "Using cheaper Wi-Fi gear on 5G spectrum could change who supplies India's broadband networks.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/reliance-jio-s-cheaper-broadband-play-puts-nokia-ericsson-on-notice-11797932537099.html",
+  "auto": true,
+  "orig": "Reliance Jio’s cheaper broadband play puts Nokia, Ericsson on notice",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "In 2022 Jio, Airtel, Vodafone Idea and Adani Data paid ₹14,709 crore for 26 GHz spectrum. Jio bought the largest share. Uptake has been slow because few devices support the band.",
+      "Jio asked the telecom department to let it use the spectrum for broadband based on IEEE Wi-Fi standards. A new Indian standard now allows this, and Jio says it has met its rollout obligations."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Use asset utilisation: idle spectrum is sunk cost earning nothing."
+     ],
+     "list": [
+      "Wi-Fi equipment is cheaper and has more suppliers than 5G radio gear.",
+      "Lower cost per home could speed broadband in areas where laying fibre is slow.",
+      "Interference rules between neighbouring spectrum blocks are Airtel's main objection."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Jio already has about 15.4 million fibre-to-home customers. The 26 GHz auction raised ₹14,709 crore in 2022."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Equipment orders and which vendors win them.",
+      "Whether Airtel follows or keeps pushing back."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "facebook-india-s-ad-engine-drives-fastest-growth-in-four-yea-d583c",
+  "date": "2026-12-23",
+  "tag": "Strategy",
+  "title": "Facebook India's revenue grows 32% to ₹4,996 crore, fastest in four years",
+  "body": "Facebook India Online Services, Meta's Indian unit, grew revenue 32% to ₹4,996.4 crore in FY26, its fastest growth in four years. Nearly two-thirds of the increase came from advertising on Facebook and Instagram, which make up roughly three-fifths of revenue. Growth sped up from 25% in FY25, when revenue was ₹3,793 crore and profit ₹647 crore.",
+  "why": "It shows how quickly Indian brands are moving ad budgets to Instagram and Facebook.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/facebook-india-s-ad-business-zooms-it-to-fastest-growth-in-four-years-11797914629521.html",
+  "auto": true,
+  "orig": "Facebook India’s ad engine drives fastest growth in four years",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The FY26 filing shows advertising driving most of the gain. The Indian unit resells ad inventory to Indian advertisers and also earns from services it provides to the parent.",
+      "In FY25 revenue rose 25% to ₹3,793 crore and net profit 28% to ₹647 crore, so growth accelerated this year."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Think in terms of share of wallet: digital platforms are taking a larger slice of total ad spend."
+     ],
+     "list": [
+      "Reels and short video give advertisers a TV-like format at lower cost.",
+      "Small businesses using click-to-WhatsApp ads widen the advertiser base.",
+      "India revenue is still small next to Meta's global total, leaving room to grow."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Revenue has risen sharply over three years."
+     ],
+     "line": {
+      "title": "Facebook India revenue",
+      "unit": "₹ crore",
+      "points": [
+       [
+        "FY24",
+        3034
+       ],
+       [
+        "FY25",
+        3793
+       ],
+       [
+        "FY26",
+        4996
+       ]
+      ],
+      "note": "Filings via Tofler, Mint; FY24 implied from 25% FY25 growth"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether profit kept pace with revenue in FY26.",
+      "Competition for ad budgets from YouTube and quick-commerce ads."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "wow-momo-enters-india-s-burger-market-with-drip-burger-mulls-527c3",
+  "date": "2026-12-23",
+  "tag": "Market entry",
+  "title": "Wow! Momo launches Drip Burger from 100 cloud kitchens to take on McDonald's",
+  "body": "Wow! Momo Foods has launched Drip Burger, a premium, delivery-only burger brand running from more than 100 kitchens in eight cities. It will invest up to ₹50 crore over three years and target about 500 outlets. The brand uses existing Wow! Momo and Wow! Chicken kitchens first, aiming at diners who want indulgent burgers without gourmet prices.",
+  "why": "Using existing kitchens to launch a new brand is a low-cost way to test a crowded category.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html",
+  "auto": true,
+  "orig": "Wow! Momo enters India's burger market with Drip Burger; mulls ₹50 crore investment to take on McDonald's, Burger King",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Tiger Global-backed Wow! Momo announced the brand on 22 December. Co-founder Sagar Daryani described burgers as a category that cuts across age groups.",
+      "The company is also expanding its chicken business."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Multi-brand kitchens spread fixed costs: one kitchen, several menus."
+     ],
+     "list": [
+      "Cloud-only launch avoids rent and lets the brand fail cheaply if demand is weak.",
+      "Burgers are dominated by McDonald's, Burger King and KFC, so differentiation must be clear.",
+      "Delivery commissions squeeze margins on cloud-only brands."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "₹50 crore over three years is modest, about ₹10 lakh per outlet if 500 are reached, which fits a cloud-kitchen model."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Repeat orders after the launch buzz fades.",
+      "Whether Drip opens dine-in outlets."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "adani-green-targets-30-gw-pumped-storage-portfolio-flags-reg-bb15d",
+  "date": "2026-12-23",
+  "tag": "Operations",
+  "title": "Adani Green builds a 30 GW pumped storage pipeline but says clearances are slow",
+  "body": "Adani Green has a pipeline of about 30 GW of pumped storage and hydro projects. About 3 GW is under construction, site investigations cover another 6 GW, and its first 500 MW project is due by January. Its business head said forest, environment and afforestation approvals are the biggest obstacle, and called for a single-window system.",
+  "why": "Storage is the missing piece for round-the-clock renewable power, and approvals are its bottleneck.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/adani-green-targets-30-gw-pumped-storage-portfolio-flags-regulatory-clearances-as-key-hurdle/article71846189.ece",
+  "auto": true,
+  "orig": "Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Sumit Verma, who leads pumped storage and hydro development, outlined the pipeline on 22 December. The company also has about 5 GW of hydro in Bhutan under memoranda of understanding.",
+      "Pumped storage moves water uphill when power is cheap and releases it through turbines when demand peaks, acting like a giant battery."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Bottleneck analysis: the slowest step, here approvals, sets the pace of the whole pipeline."
+     ],
+     "list": [
+      "Pumped storage lasts decades and suits daily cycling better than many batteries.",
+      "Projects need large land areas, often forest, which slows clearance.",
+      "Pairing storage with solar is how Adani can offer round-the-clock contracts."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Most of the pipeline is still early-stage."
+     ],
+     "bars": {
+      "title": "Adani Green pumped storage pipeline",
+      "unit": "GW",
+      "items": [
+       [
+        "First project",
+        0.5
+       ],
+       [
+        "Under construction",
+        3
+       ],
+       [
+        "Site investigation",
+        6
+       ],
+       [
+        "Total portfolio",
+        30
+       ]
+      ],
+      "note": "Adani Green via ANI"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Commissioning of the first 500 MW project.",
+      "Any government move to speed clearances."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "trai-scraps-price-caps-on-enterprise-connectivity-shifts-to-89ebd",
+  "date": "2026-12-23",
+  "tag": "Pricing",
+  "title": "Trai removes price caps on enterprise leased lines, moving to market pricing",
+  "body": "Telecom regulator Trai has removed tariff ceilings on all domestic leased circuits, the dedicated data lines businesses rent from telecom operators and internet providers. Prices will now be set by competition, but providers must report average charges every quarter. The 2014 framework capped tariffs for only four capacities; the new order covers every technology and bandwidth.",
+  "why": "Deregulating a price shows the regulator believes competition is now strong enough to protect business customers.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/trai-scraps-price-caps-on-enterprise-connectivity-shifts-to-market-pricing-11797946600869.html",
+  "auto": true,
+  "orig": "Trai scraps price caps on enterprise connectivity, shifts to market pricing",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The Telecommunication Tariff (73rd Amendment) Order, 2026 was released on 22 December after a consultation. It places all domestic leased circuit tariffs under forbearance, meaning Trai does not fix them.",
+      "The regulator kept oversight through quarterly reporting so it can step in if prices misbehave."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Price regulation versus forbearance: regulators cap prices where competition is weak and withdraw when it improves."
+     ],
+     "list": [
+      "More internet service providers in enterprise connectivity increase competition.",
+      "Large customers can now negotiate custom bundles.",
+      "Small businesses in less competitive areas could face higher prices."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Old ceilings applied to just four capacities under a 2014 order. The new rules apply to every capacity and technology."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Quarterly price data, and whether Trai intervenes.",
+      "Bundled enterprise offers from Jio, Airtel and Tata Communications."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "japan-s-sumitomo-mitsui-financial-group-open-to-raising-yes-e9c4b",
+  "date": "2026-12-23",
+  "tag": "M&A",
+  "title": "SMFG says it is open to raising its Yes Bank stake beyond 25%",
+  "body": "Japan's Sumitomo Mitsui Financial Group does not see its roughly 25% Yes Bank stake as a ceiling, CEO Toru Nakashima told Bloomberg. Further investment would depend on opportunities and Yes Bank's wishes. In 2025 its banking arm bought 20% from SBI and seven other lenders for ₹13,482 crore. Crossing 25% would trigger a mandatory open offer under SEBI rules.",
+  "why": "Crossing 25% would trigger an open offer, the first step to a foreign bank controlling an Indian private lender.",
+  "image": "",
+  "credit": "",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ0xRMmZlMUprWVp5NDlVRExNLThZZS1rZ3BpMVpIUHB4RVdWbFNhMER3aEhhVWkwd1JDeEZxSUZYNE1QcjREa1BVQjVqMnBwZjRSYW1MVkc0MW80d3l5ZkxyNURPUi1JVmVGSHBSbUg5dVZ6T3FwWlE4ZFY5eGVuM1lqTFE3bFBGWmlPdGh6cDlySWQyVklaOEhYaTNtU2VhQTg0QkR1ZXk0Y2pIa1I0YkFoRURMV2dsaW16TDYyVkJ5bUtVWW1SWTFvcjdVemJwWnc2Wl9raks1aWtnaFdaeGl5WHdoejBKUk1ia1c0enhWT293NTFCcXozYVU2dGJGTFNN0gGIAkFVX3lxTE1QSGx5OE1RNGkyZVpJMGpvN2RicG9UeE1Td2FqanNPYko3U21ySks0UmNna2VVaU5vclNGUkJFREpMNXhZYjRnbmdwNXRXTUkyVVlpWjBIQy0zc2VwZXN6dWc0OGRWRmNKVmk3VFQwQjNKUDNOX2diNnNfd2t5cFlmNk5ZZWZMdEZjclhqUVlVU25GbW0xWXpNU2JBUlNZMEVfMmtNOTRTMzRfaTRZeDlPNF82TlNvWl9rSUczS25nWnpFZU9zczZTZ3VqU0dwTm5QRzhZeFVGSWVZall3UTcyY1RBSFdBMEVZRDcxaVlPRkRtTzZhSHhlajBtUWtBSHRORDRWM2ttVg?oc=5",
+  "auto": true,
+  "orig": "Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "SMBC took its stake to about 24.99% in 2025 with RBI approval. In October 2025 an executive said it had no immediate plans to go higher, and Yes Bank's shares fell.",
+      "The new comments reverse that tone, but no proposal, amount or timeline has been disclosed."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Foreign entry by stake-building: buy a minority, prove value, then seek control."
+     ],
+     "list": [
+      "Above 25% a buyer must offer to buy at least 26% more from public shareholders.",
+      "RBI caps on promoter voting rights make control of an Indian bank hard.",
+      "For SMFG, Yes Bank is a platform to grow in India's fast-expanding credit market."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The 20% purchase cost ₹13,482 crore, the largest cross-border deal in Indian banking at the time."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any RBI approval request to go above 25%.",
+      "SBI's remaining stake, which it can now sell."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "govt-weighs-customs-duty-relief-on-15-cancer-and-rare-diseas-c7f9c",
   "date": "2026-12-23",
   "tag": "Pricing",
@@ -10,45 +509,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/govt-weighs-customs-duty-relief-15-cancer-rare-disease-drugs-11797934630666.html",
-  "auto": true
- },
- {
-  "id": "hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-seco-04f53",
-  "date": "2026-12-23",
-  "tag": "Market entry",
-  "title": "Hocco raises ₹460 cr from Sofina in a mix of primary and secondary share sale",
-  "body": "The fresh capital will be deployed to expand Hocco’s presence across new states, augment its manufacturing capacity, and strengthen its distribution and cold chain infrastructure",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html",
-  "auto": true
- },
- {
-  "id": "reliance-jio-s-cheaper-broadband-play-puts-nokia-ericsson-on-9f223",
-  "date": "2026-12-23",
-  "tag": "Strategy",
-  "title": "Reliance Jio’s cheaper broadband play puts Nokia, Ericsson on notice",
-  "body": "The use of Wi-Fi-based technology over underused 26GHz spectrum could cut fixed wireless broadband deployment costs, but the impact on traditional telecom equipment makers remains uncertain.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/reliance-jio-s-cheaper-broadband-play-puts-nokia-ericsson-on-notice-11797932537099.html",
-  "auto": true
- },
- {
-  "id": "facebook-india-s-ad-engine-drives-fastest-growth-in-four-yea-d583c",
-  "date": "2026-12-23",
-  "tag": "Strategy",
-  "title": "Facebook India’s ad engine drives fastest growth in four years",
-  "body": "Facebook India’s revenue grew 32% to ₹4,996.4 crore in FY26, with nearly two-thirds of the increase driven by advertising on Facebook and Instagram.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/facebook-india-s-ad-business-zooms-it-to-fastest-growth-in-four-years-11797914629521.html",
   "auto": true
  },
  {
@@ -78,19 +538,6 @@
   "auto": true
  },
  {
-  "id": "banking-bill-2026-from-49-foreign-investment-cap-to-removal-3b0b4",
-  "date": "2026-12-23",
-  "tag": "Strategy",
-  "title": "Banking Bill 2026: From 49% foreign investment cap to removal of employee directors, why signatories want it withdrawn",
-  "body": "The signatories have questioned the proposed increase in the foreign investment ceiling in public sector banks from 20% to 49%, warning that the government could subsequently raise it to 51%, potentially allowing majority foreign ownership.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/banking/banking-bill-2026-from-49-foreign-investment-cap-to-removal-of-employee-directors-why-signatories-want-it-withdrawn-11797959746012.html",
-  "auto": true
- },
- {
   "id": "shoppers-stop-opens-fifth-noida-store-at-central-ikon-expand-f49ef",
   "date": "2026-12-23",
   "tag": "Market entry",
@@ -114,45 +561,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html",
-  "auto": true
- },
- {
-  "id": "jsw-group-proposes-ev-manufacturing-hub-in-singur-plans-45-0-092e5",
-  "date": "2026-12-23",
-  "tag": "Operations",
-  "title": "JSW Group proposes EV manufacturing hub in Singur, plans ₹45,000 crore investment",
-  "body": "Marking a potential industrial revival for Singur, 18 years after Tata Motors exit",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/jsw-group-proposes-ev-manufacturing-hub-in-singur-plans-rs-45000-crore-investment/article71846187.ece",
-  "auto": true
- },
- {
-  "id": "wow-momo-enters-india-s-burger-market-with-drip-burger-mulls-527c3",
-  "date": "2026-12-23",
-  "tag": "Market entry",
-  "title": "Wow! Momo enters India's burger market with Drip Burger; mulls ₹50 crore investment to take on McDonald's, Burger King",
-  "body": "The new venture will follow a premium cloud-kitchen model, with operations initially spread across more than 100 kitchens in eight cities.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html",
-  "auto": true
- },
- {
-  "id": "adani-green-targets-30-gw-pumped-storage-portfolio-flags-reg-bb15d",
-  "date": "2026-12-23",
-  "tag": "Strategy",
-  "title": "Adani Green targets 30 GW pumped storage portfolio, flags regulatory clearances as key hurdle",
-  "body": "Sumit Verma, VP and Head of BD for PSP and Hydro at Adani Green Energy, said about 3 GW of pumped storage is under construction, with site investigations for another 6 GW",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/adani-green-targets-30-gw-pumped-storage-portfolio-flags-regulatory-clearances-as-key-hurdle/article71846189.ece",
   "auto": true
  },
  {
@@ -192,32 +600,6 @@
   "credit": "",
   "source": "Inc42",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWZILXdfaTFiaktZdDdpNjRkc0hfZWJudWROYkZmYnVVZm5uaU9Yd0VPYkhaTjdnbGk0TmZXc3JjZDFVaUNaVjBXVWFKNHVRaTFlc1Q2THk0NV9QVXRnbTQ0dDRteHZ5TlZLNmFxVzdvSzhESFB4T3VwVDJNd0RpVzZWU19YWkVFNWsxQzNacG5HMFM3X3huSA?oc=5",
-  "auto": true
- },
- {
-  "id": "trai-scraps-price-caps-on-enterprise-connectivity-shifts-to-89ebd",
-  "date": "2026-12-23",
-  "tag": "Pricing",
-  "title": "Trai scraps price caps on enterprise connectivity, shifts to market pricing",
-  "body": "Telecom operators can now negotiate domestic leased circuit tariffs with businesses as the entry of internet service providers expands competition.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/trai-scraps-price-caps-on-enterprise-connectivity-shifts-to-market-pricing-11797946600869.html",
-  "auto": true
- },
- {
-  "id": "the-wheel-comes-full-circle-in-singur-with-jsw-s-ev-plans-3d1eb",
-  "date": "2026-12-23",
-  "tag": "Operations",
-  "title": "The wheel comes full circle in Singur with JSW’s EV plans",
-  "body": "The West Bengal government has accepted JSW Group’s proposal to build an EV plant, an industrial park, and other facilities at the site where Tata Motors had planned to set up its Nano plant nearly two decades ago.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/the-wheel-comes-full-circle-in-singur-with-jsw-s-ev-plans-11797944033084.html",
   "auto": true
  },
  {
@@ -273,19 +655,6 @@
   "auto": true
  },
  {
-  "id": "jsw-group-plans-45-000-crore-integrated-ev-plant-industrial-057d3",
-  "date": "2026-12-23",
-  "tag": "Pricing",
-  "title": "JSW Group plans ₹45,000-crore integrated EV plant, industrial park in West Bengal",
-  "body": "The proposed projects would also include sports, healthcare and township facilities, with the State government offering to purchase land at market prices.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/news/national/jsw-group-plans-45000-crore-integrated-ev-plant-industrial-park-in-west-bengal/article71844510.ece",
-  "auto": true
- },
- {
   "id": "ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeove-40f60",
   "date": "2026-12-23",
   "tag": "M&A",
@@ -325,32 +694,6 @@
   "auto": true
  },
  {
-  "id": "icici-bank-q3-results-date-dividend-news-earnings-call-share-fdeec",
-  "date": "2026-12-23",
-  "tag": "Pricing",
-  "title": "ICICI Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-  "body": "ICICI Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "NDTV Profit",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOekR3enhrOTd5akR4Y0xWVmZ0c0NQM0R6cW9Sci0ySkI2UEpleDVLNnl3aTVtcEdveVVUMkJaOS1pYlhTVlVMSnhrSm1xbWoyYW1KQWlxbzlrQi0wd1B0Z2dGSmZQdDJydG02M0NqZUM5TGR0REIyd0FwaVJoSjlMbTV0ZF9QWWxGN3hjbUYtMUNFMEIwN1VvSVdidUgtMXhIR0NRdHVSUzEyUEpuazYyUzkzXzh4b0F1Y2JiWmU4THlWMzJIekHSAc4BQVVfeXFMUHYwWXE3WHRpU3JaZko1bDFjRmp5enBBSk42YTVucEpBRDVXVHJrV1pmelA1eEZXa0I3cnVlYlpfd2ljUkxxWktsbUJXbE52QTBPZkF2eXlNR1FMa3RUTldFdXBNSTYzdm0tVWhfUi11RktmdHhaajdRbmdKNUI2Yjl6S3RVc1NZel9NSnFjVFRKUk9rWkxpR3ptcTJvbHB2YXdmTXhsdFJsZF9TMjAzOUNvZlVLQzItckRlWWNUTXdoa1JoYjR1WVRqcUY2dEE?oc=5",
-  "auto": true
- },
- {
-  "id": "hcl-tech-q3-results-dividend-2026-announcement-news-check-ea-26d94",
-  "date": "2026-12-23",
-  "tag": "Pricing",
-  "title": "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major",
-  "body": "HCL Tech Q3 results, dividend 2026 announcement news: Check earnings schedule, share price history, yield for IT major",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMU5XUDN1VVNQeno0SndDMDJKY1pjX3NPbThsNjZPbjBpYmZhYXhWWmJ6NmhpeHN2NEVzSmFQUG02VlNMOXJzUVFHdktsQ2drbVNiU0dtaFZMZ1V4MElUVmM1NWVRQm4wbW1nczg2UHNmX01Zbm5McjJuYzF3N3pLZVNNbXpzYzEtRWJhanNFSmY5aDd4ak1VVzhGTDNaMmVpWWhwRXJSdUoxampRQXVTam9lQk5SZXRXdl9uZk9qckNaaTdITFN1WkVqbzctNmxBSFpnQzRzNW9hbTFUY2VXbmd0TGh3TmtibXdQVFBwY3hxbFZLdmE3ZTVB0gH_AUFVX3lxTE9fZ3RZTThacGcyNW9idnY4UE1LdVIyWGdWNHhRNU9DU3dGVmk2RTV5VVhZWWY4ejk2WGNwdlNQVWVhb2p4aWJEYXRXOWlHMDRPOHRCbUtQbVo4cUNDUVRjWXFWUklIbmUyVHZRNlROazlWMzI0RzlUQmNCVlV4UDlkbGhDM0JfcnlKdnRLM0JIdi0xa2RUQkk0U2lMZTNIbWtzS013Y3FpNGl3Wk83M2ZOR0VFRndMNTluOFlzM08ydU84Sjh1SEtZUTZqSHdLRXJXWVJjTi1hbnQyZXFSWjJyUnB5aGZUUFQ5ajBIanN1QnB6dmswMG1iT3Bmd3R3RQ?oc=5",
-  "auto": true
- },
- {
   "id": "nazara-promoters-sell-2-42-stake-in-350-crore-block-deals-3b2de",
   "date": "2026-12-23",
   "tag": "M&A",
@@ -361,32 +704,6 @@
   "credit": "",
   "source": "ET Entrepreneur",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczFwbDJNZGlVM1VueFJhVFVPQ3RoN2RDeURiTWxMblNPQzRVeWpvVy1iUFpidnI1dGhtQVgtNEd3QThyNE1LalhlUDRndnNIektjUGJWRE9BN3lHam5lQUxCUl80VUlFZzkyTlM1LTZabEhvWDluZm1TblNBVHNuTVZLalRhODE0UlZKVFNGcDJyYlRxdm5RRURQSXVfLW5Oc09kbXp1M0l6Q2VlSUxLS3FvdnJIbm5JcHlCVENLSdIBxAFBVV95cUxQZ09YUE85Z1RYS2JuVUszUGZmWlB1YVM1dzdiRlBxVklaelBacHZaUjhnWmdTc1hRWjgtM21Wa0pkQUl2SVVnSE1pUU4wbVNhcXlLa2FyVDI0akFlbzdLdWtZdmdhZ0VwSmhod0psSmxhUHBHcVFuV3Q1QktKUmFhWWRVR0tmQnEySlA3NVVRRU1Kdk5mcDc3VHpNLWxfcExiUlZ3Y013dktKZTFJTVV4MElhRFBmWDd0aFVuNE5zOE90b1RM?oc=5",
-  "auto": true
- },
- {
-  "id": "bandhan-financial-services-eyes-ipo-in-2027-after-shelving-s-ef231",
-  "date": "2026-12-23",
-  "tag": "M&A",
-  "title": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
-  "body": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVm5SY2FFVVB3V1VvNDRlcjRXckJROFpoa19yQ1NKZTY0RHBfaUZuNkI5TzRSMVAyaEhWT0k3Rml4QUJLdnQxSnFTdzQxc2Z4TTliMnRmTkZFZWxwU1hLbHdqMHA4UDkxSXJ6Rm5HUS13ZUJnNDd2bG1mcTQ1RktiVnMzY3hmUGZ1UG4weXhpSXctZ1I0dElWNnFGNzN3S1VJbnZKaHRhaFJSd0hLT3BrTUZqdkRMSGp6MDg1XzBBOWNsU2VEUlFwWl96Z0tEMkN0RlZHYXlCUS1fU0FR0gHiAUFVX3lxTE91WW84ZEFfT01xdWp5OUJSQjQxMUwzU1pxY01lNXhybWF5ZFdSYUhNbW01TkNTN3ZKNktIUVJ4ZDRBMGFXUEg4VFlkTkJxSXY4M1Y4QmNnY0tyNWhLSjItZjk3ZUw2aEVLcEhKV3N6eWJEdXlWXzF1YVhIQlhmNkktYkZHZzhWNHRyaS1Ld1QybDMxUTdaZU1TOUpKTjA0N1FLRkNjdnB4dVRNaEd2NElrdWloblE3TnhFY3ViWnVMYnVOdE9ZWWtXLXd4cDVmUGF5QS12ZTZSUnIydS00OElQVkE?oc=5",
-  "auto": true
- },
- {
-  "id": "japan-s-sumitomo-mitsui-financial-group-open-to-raising-yes-e9c4b",
-  "date": "2026-12-23",
-  "tag": "M&A",
-  "title": "Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report",
-  "body": "Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ0xRMmZlMUprWVp5NDlVRExNLThZZS1rZ3BpMVpIUHB4RVdWbFNhMER3aEhhVWkwd1JDeEZxSUZYNE1QcjREa1BVQjVqMnBwZjRSYW1MVkc0MW80d3l5ZkxyNURPUi1JVmVGSHBSbUg5dVZ6T3FwWlE4ZFY5eGVuM1lqTFE3bFBGWmlPdGh6cDlySWQyVklaOEhYaTNtU2VhQTg0QkR1ZXk0Y2pIa1I0YkFoRURMV2dsaW16TDYyVkJ5bUtVWW1SWTFvcjdVemJwWnc2Wl9raks1aWtnaFdaeGl5WHdoejBKUk1ia1c0enhWT293NTFCcXozYVU2dGJGTFNN0gGIAkFVX3lxTE1QSGx5OE1RNGkyZVpJMGpvN2RicG9UeE1Td2FqanNPYko3U21ySks0UmNna2VVaU5vclNGUkJFREpMNXhZYjRnbmdwNXRXTUkyVVlpWjBIQy0zc2VwZXN6dWc0OGRWRmNKVmk3VFQwQjNKUDNOX2diNnNfd2t5cFlmNk5ZZWZMdEZjclhqUVlVU25GbW0xWXpNU2JBUlNZMEVfMmtNOTRTMzRfaTRZeDlPNF82TlNvWl9rSUczS25nWnpFZU9zczZTZ3VqU0dwTm5QRzhZeFVGSWVZall3UTcyY1RBSFdBMEVZRDcxaVlPRkRtTzZhSHhlajBtUWtBSHRORDRWM2ttVg?oc=5",
   "auto": true
  },
  {
