@@ -1,68 +1,501 @@
 [
  {
-  "id": "dlf-share-price-dlf-stock-price-dlf-ltd-stock-price-share-pr-1f1dd",
+  "id": "indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-7e3c2",
   "date": "2026-12-27",
-  "tag": "Pricing",
-  "title": "DLF Share Price, DLF Stock Price, DLF Ltd. Stock Price, Share Price, Live BSE/NSE, DLF Ltd. Bids Offers. Buy/Sell DLF Ltd. news & tips, & F&",
-  "body": "DLF Share Price, DLF Stock Price, DLF Ltd. Stock Price, Share Price, Live BSE/NSE, DLF Ltd. Bids Offers. Buy/Sell DLF Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-  "why": "",
+  "tag": "Strategy",
+  "title": "Oil companies may need up to ₹1.4 lakh crore in FY27, far above their cash profits",
+  "body": "India's oil marketing companies could need ₹1.2–1.4 lakh crore of funding in FY27, CareEdge Ratings estimates, against expected cash profits of only ₹38,000–42,000 crore. Costlier crude, Hormuz and Red Sea disruptions, bigger inventories, LPG losses and heavy capex are driving the gap. Borrowing and debt are likely to rise from today's relatively low levels.",
+  "why": "When regulated retail prices meet volatile crude costs, state oil firms absorb the gap on their balance sheets.",
   "image": "",
   "credit": "",
-  "source": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVktKeFBwWHVOaGhDSXNLejlWRGdSenN6TTFyeHJGallXc2ZTSzBIVVdLT1FQcXhPWVdwQTBiNXZZQ0ppM0RnaE5kbGJYSkxELWRXQTR1VnY3UXkwNGVDenhkRnY3N1Y3MXl1b1NaUXlxcFJrX01RelprU0FWelBWb2RQaGZ1dVRYRXZDMmM5aXhLb25DN1lQMHRn?oc=5",
-  "auto": true
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-costs-lpg-losses-and-capex-pile-up-11798266552377.html",
+  "auto": true,
+  "orig": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "CareEdge said tensions between the US and Iran, disruption around the Strait of Hormuz and Red Sea security have raised freight, insurance and procurement costs for Indian refiners.",
+      "Under-recoveries on domestic LPG, sold below cost, reached ₹19,670 crore in the first half of FY27. Profitability is expected to fall from near-record FY26 levels."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Working-capital stress: rising input prices lock up cash in inventory before sales recover it."
+     ],
+     "list": [
+      "Regulated LPG prices shift losses to companies unless the government compensates.",
+      "Capex on refineries and petrochemicals continues regardless of margins.",
+      "Borrowing costs matter more as debt rises."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The funding gap is roughly three times annual cash profit."
+     ],
+     "bars": {
+      "title": "OMC funding need vs cash profit, FY27",
+      "unit": "₹ thousand crore",
+      "items": [
+       [
+        "Cash profit (midpoint)",
+        40
+       ],
+       [
+        "Funding need (low)",
+        120
+       ],
+       [
+        "Funding need (high)",
+        140
+       ],
+       [
+        "LPG under-recovery, H1",
+        19.7
+       ]
+      ],
+      "note": "CareEdge Ratings"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Government compensation for LPG losses.",
+      "Fuel price changes if crude stays high."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "India's fuel retailers are about to borrow heavily. The reasons start in the Strait of Hormuz.",
+   "sections": [
+    {
+     "h": "The warning",
+     "p": [
+      "CareEdge Ratings says India's oil marketing companies (OMCs), such as Indian Oil, BPCL and HPCL, will likely need ₹1.2–1.4 lakh crore of funding in FY27. That is far more than the ₹38,000–42,000 crore of cash profit they are expected to generate, so most of the gap will be filled by borrowing."
+     ]
+    },
+    {
+     "h": "Why crude costs bite",
+     "p": [
+      "Tensions between the US and Iran, disruption around the Strait of Hormuz and security problems in the Red Sea have raised the cost of buying and shipping crude. Freight rates, war-risk insurance and longer routes all add up. Higher prices also mean the same volume of inventory ties up more money."
+     ]
+    },
+    {
+     "h": "The LPG problem",
+     "p": [
+      "Household cooking gas is sold at prices set by the government, below what it costs OMCs to buy. These under-recoveries reached ₹19,670 crore in the first half of FY27. Unless the government compensates the companies, the loss sits on their books."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "A consultant would split the funding need into three drivers: working capital (more cash locked in costlier inventory), regulated losses (LPG), and capex (refinery expansions and new projects). Each needs a different fix. Working capital can be eased with better inventory management and supplier credit. Regulated losses need policy decisions on compensation or prices. Capex can be phased, though delays carry their own costs.",
+      "The key metric to watch is net debt to EBITDA. OMCs start from relatively low debt after strong FY26 profits, which gives them room, but that cushion can disappear quickly if crude stays high."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For consumers, the question is whether petrol, diesel or LPG prices rise. For the government, it is how much compensation to provide. For the companies, FY27 will test balance sheets that looked very healthy a year ago. Students should note how geopolitics flows through to working capital in a regulated industry."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "OMC",
+     "Oil marketing company: a firm that refines and sells fuels, such as IOC, BPCL and HPCL."
+    ],
+    [
+     "Under-recovery",
+     "The loss from selling a product below cost because of a regulated price."
+    ],
+    [
+     "Working capital",
+     "Money tied up in inventory and receivables, minus what is owed to suppliers."
+    ],
+    [
+     "Net debt to EBITDA",
+     "Debt minus cash, divided by operating profit; a measure of leverage."
+    ]
+   ],
+   "sources": [
+    [
+     "BW Businessworld: OMCs face ₹1.4 lakh crore funding need",
+     "https://www.businessworld.in/article/oil-marketing-companies-face-rs-1-4-lakh-cr-funding-need-in-fy27-careedge-639964"
+    ],
+    [
+     "The Hans India: Fuel retailers brace for funding call",
+     "https://www.thehansindia.com/business/fuel-retailers-brace-for-rs-14-lakh-crore-funding-call-1155888"
+    ]
+   ]
+  }
  },
  {
   "id": "akshayakalpa-targets-850-crore-revenue-in-fy27-high-protein-3990b",
   "date": "2026-12-27",
-  "tag": "Market entry",
-  "title": "Akshayakalpa targets ₹850 crore revenue in FY27; high-protein milk crosses ₹100-crore ARR",
-  "body": "The company’s high-protein milk business has crossed an annualised revenue run rate (ARR) of ₹100 crore within a year of launch, generating around ₹9 crore in monthly revenue",
-  "why": "",
+  "tag": "Strategy",
+  "title": "Organic dairy Akshayakalpa targets ₹850 crore revenue as high-protein milk takes off",
+  "body": "Akshayakalpa Organic is targeting about ₹850 crore revenue in FY27, with a 6% EBITDA margin and 2% net margin. Its high-protein milk crossed a ₹100 crore annual run rate within a year of launch. The Bengaluru-based brand, which expects about ₹600 crore in FY26, sells milk at ₹100–110 a litre and has expanded into Mumbai and Pune.",
+  "why": "It shows how a premium, farmer-linked brand can grow profitably against giants such as Amul and Nandini.",
   "image": "",
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/akshayakalpa-targets-850-crore-revenue-in-fy27-high-protein-milk-crosses-100-crore-arr/article71859733.ece",
-  "auto": true
+  "auto": true,
+  "orig": "Akshayakalpa targets ₹850 crore revenue in FY27; high-protein milk crosses ₹100-crore ARR",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Founder Shashi Kumar linked the company's profitability to its farmers becoming profitable. Akshayakalpa trains farmers to run 20–25 cow enterprises and buys back their milk.",
+      "Milk and milk products make up about 80% of revenue. High-protein milk, paneer and yoghurt target health-conscious buyers."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Premiumisation: charging nearly double the mass-market price requires clear proof of value."
+     ],
+     "list": [
+      "Organic certification and traceability justify the price premium.",
+      "Supply grows only as fast as the farmer network, limiting scale.",
+      "High-protein products ride the fitness trend with better margins."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Revenue has risen quickly, with the FY27 goal more than double FY25."
+     ],
+     "line": {
+      "title": "Akshayakalpa revenue",
+      "unit": "₹ crore",
+      "points": [
+       [
+        "FY25",
+        395
+       ],
+       [
+        "FY26 (expected)",
+        600
+       ],
+       [
+        "FY27 (target)",
+        850
+       ]
+      ],
+      "note": "Company via The Arc, BusinessLine"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Profitability of new Mumbai–Pune markets.",
+      "Whether milk supply keeps pace with demand."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "hyderabad-vijayawada-highway-to-get-6-lanes-all-about-10-287-5ce46",
   "date": "2026-12-27",
   "tag": "Operations",
-  "title": "Hyderabad-Vijayawada highway to get 6 lanes: All about ₹10,287 cr project & how people will benefit; what CM Naidu said",
-  "body": "The Centre approved a ₹10,287.08-crore project to widen the 226.3-km Hyderabad–Vijayawada highway to six lanes. The access-controlled corridor is expected to cut travel time from about four-and-a-half hours to three, improve links to industrial and logistics hubs.",
-  "why": "",
+  "title": "Cabinet clears ₹10,287 crore six-lane Hyderabad–Vijayawada highway under BOT toll",
+  "body": "The Cabinet approved widening the 226.3-km Hyderabad–Vijayawada stretch of NH-65 to a six-lane access-controlled corridor at ₹10,287 crore. It will be built under the build-operate-transfer toll model, where a private developer funds construction and recovers it from tolls. Travel time should fall from about 4.5 hours to 3 hours.",
+  "why": "Choosing the build-operate-transfer toll model means private builders take traffic risk, a sign of confidence in this busy corridor.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/infrastructure/hyderabadvijayawada-highway-to-get-6-lanes-all-about-10-287-crore-project-how-people-will-benefit-what-cm-sai-11798286991378.html",
-  "auto": true
+  "auto": true,
+  "orig": "Hyderabad-Vijayawada highway to get 6 lanes: All about ₹10,287 cr project & how people will benefit; what CM Naidu said",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The CCEA cleared the project on 24 December. The first package covers the 181.3-km Hyderabad–Nandigama brownfield upgrade.",
+      "Under BOT toll, unlike the hybrid annuity model, the private builder bears traffic risk."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "PPP model choice depends on traffic certainty."
+     ],
+     "list": [
+      "High existing traffic makes BOT toll viable here.",
+      "Access control improves speed and safety but limits local access.",
+      "Faster links between Hyderabad and Amaravati support regional growth."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The project costs about ₹45 crore per km and should save about 1.5 hours per trip."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Bidder interest in the BOT tender.",
+      "Toll rates once the corridor opens."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "gold-prices-slide-lenders-feel-the-heat-why-rbi-is-weighing-37fd4",
   "date": "2026-12-27",
-  "tag": "Pricing",
-  "title": "Gold prices slide, lenders feel the heat: Why RBI is weighing relief for gold loan NBFCs, borrowers",
-  "body": "RBI is considering regulatory relief for gold loan NBFCs as falling gold prices put pressure on lenders, borrowers and pledged jewellery.",
-  "why": "",
+  "tag": "Crisis",
+  "title": "RBI seeks gold-loan lenders' views on relief as falling prices stress collateral",
+  "body": "The RBI has asked major gold-loan NBFCs for suggestions on regulatory relief, such as NPA and capital norms, as gold prices fell 16.8% between April and mid-December. Earlier this month the governor said there was no systemic risk and no relief was under consideration. IIFL Finance has suspended auctions of pledged jewellery.",
+  "why": "When collateral loses value fast, lenders face margin calls and auctions that hurt borrowers.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/banking/gold-prices-slide-lenders-feel-the-heat-why-rbi-is-weighing-relief-for-gold-loan-nbfcs-borrowers-11798285244218.html",
-  "auto": true
+  "auto": true,
+  "orig": "Gold prices slide, lenders feel the heat: Why RBI is weighing relief for gold loan NBFCs, borrowers",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Falling prices pushed some loans above loan-to-value limits, forcing lenders to ask borrowers for more gold or repayment. The RBI earlier asked lenders to step up collections and avoid hasty auctions.",
+      "Banks hold about 75–80% of the gold-loan market, and the governor said their asset quality is sound."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Collateral-based lending is safe only while the collateral holds value."
+     ],
+     "list": [
+      "Higher LTV caps adopted in 2026 left less cushion when prices fell.",
+      "Bullet loans, where interest is paid at the end, add to the gap.",
+      "Auctions recover money but damage customer relationships."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "India's gold-loan market is estimated at about ₹23.3 lakh crore."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any RBI forbearance on NPA classification.",
+      "Gold-loan NBFC results for the December quarter."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "softbank-hits-pause-on-sb-energy-ipo-as-masayoshi-son-s-500-4bdda",
   "date": "2026-12-27",
   "tag": "Strategy",
-  "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
-  "body": "Masayoshi Son’s $500 billion US data centre ambition faces a funding hurdle as SoftBank puts SB Energy’s IPO plans on hold amid rising debt costs.",
-  "why": "",
+  "title": "SoftBank pauses SB Energy IPO as financing for its $500 billion AI campus gets harder",
+  "body": "SoftBank has put on hold the IPO of SB Energy, the unit building a $500 billion data centre campus in Ohio largely for OpenAI, Bloomberg reported. SB Energy had hoped to raise $5–7 billion and plans to fund the project with about 90% debt. It reported a $1.91 billion net loss for the first nine months of 2026, and none of its capacity is operating yet.",
+  "why": "The AI build-out depends on cheap debt, and this shows what happens when borrowing costs rise.",
   "image": "",
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
-  "auto": true
+  "auto": true,
+  "orig": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "SoftBank's own borrowing costs have risen, and the cost of insuring its debt hit its highest since 2009 this month. An Nvidia credit backstop of up to $105 billion depends on SB Energy funding and finishing the buildings and power.",
+      "SB Energy says it still intends to list when markets allow and that the first phase remains on track for 2028."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Capital structure: 90% debt magnifies returns but also risk."
+     ],
+     "list": [
+      "Equity from an IPO would support more borrowing; without it, debt is harder.",
+      "Contracted backlog does not equal near-term revenue.",
+      "Customer concentration on one AI lab adds risk."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Nine-month revenue was $177 million against a $1.91 billion net loss."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Alternative private funding for the Ohio campus.",
+      "Effects on other AI data centre financings."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartm-20cfd",
+  "date": "2026-12-27",
+  "tag": "Strategy",
+  "title": "NBCC auctions 71 Sarojini Nagar flats for ₹1,892 crore at about ₹60,000 per sq ft",
+  "body": "NBCC sold 71 apartments at Avenue Towers in Delhi's Sarojini Nagar through an e-auction for ₹1,892 crore on behalf of the government, averaging about ₹60,000 per sq ft against a reserve of about ₹40,877. Proceeds will fund redevelopment of government colonies. An earlier auction in October raised ₹5,191 crore. NBCC earns a 1% fee.",
+  "why": "Selling government-built flats funds the redevelopment of old colonies without new budget money.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/real-estate/delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartments-for-1-892-crore-on-govts-behalf-what-company-said-11798278221902.html",
+  "auto": true,
+  "orig": "Delhi property e-auction: NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore on govt's behalf; what company said",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The flats cover about 3.09 lakh sq ft. The sale is part of redeveloping old government housing in south Delhi, where new homes for officials are built and surplus units are sold.",
+      "NBCC earns about ₹18.9 crore as marketing fee."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Self-financing redevelopment: sell part of the new stock to pay for the rest."
+     ],
+     "list": [
+      "Prime location supports prices far above the reserve.",
+      "E-auctions improve transparency and price discovery.",
+      "Success depends on strong demand in luxury housing."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Combined Avenue Towers sales now total about ₹7,083 crore."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Further auctions in redeveloped colonies.",
+      "Delhi luxury housing prices in 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "bank-of-maharashtra-s-92-cr-cyberattack-what-s-pune-auto-dri-8266f",
+  "date": "2026-12-27",
+  "tag": "Crisis",
+  "title": "Hackers siphon ₹92.5 crore from Bank of Maharashtra by bypassing its approval system",
+  "body": "Cyber fraudsters took ₹92.54 crore from Bank of Maharashtra between 14 and 17 December by tampering with its maker-checker approval system and OTPs to access corporate accounts, Pune police say. They made 1,113 transfers to 57 banks. Police have questioned about 30 people and are examining nearly 60,000 accounts. No arrests yet.",
+  "why": "It exposes how internal controls such as maker-checker approvals can fail, a key operational-risk lesson.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html",
+  "auto": true,
+  "orig": "Bank of Maharashtra’s ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Maker-checker means one person initiates a transaction and another approves it. The attackers allegedly bypassed this control and the OTP step.",
+      "Funds were spread through thousands of 'mule' accounts, including some rented from ordinary people, to make tracing harder."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Defence in depth: no single control should be enough to stop or allow a large transfer."
+     ],
+     "list": [
+      "Unusual volumes of corporate transfers should trigger real-time alerts.",
+      "Mule account networks are a growing problem for all banks.",
+      "Recovery is hardest once money spreads across many banks."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "1,113 transactions to 57 banks in about four days."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "How much money is recovered.",
+      "RBI guidance on strengthening internet banking controls."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "rbi-approves-cred-operator-dreamplug-tech-s-acquisition-of-1-65b31",
+  "date": "2026-12-27",
+  "tag": "Strategy",
+  "title": "RBI clears CRED to take full ownership of its lending arm Newtap Finance",
+  "body": "The RBI has approved CRED's parent Dreamplug Technologies buying the remaining 74.78% of NBFC Newtap Finance, taking it from 25.22% to full ownership. Newtap manages loans worth about ₹4,582 crore. In 2023 the RBI had returned CRED's earlier application to raise its stake. The deal still needs to close.",
+  "why": "Owning a licensed lender lets a fintech keep more of the lending profit instead of passing it to partners.",
+  "image": "",
+  "credit": "",
+  "source": "CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkMweTlkQUo4SG83X21waE9QZ1BHNnZPYXNTMUZrUjhYa0VnVU9xb0F6ZjlIR29fdlpIY3Nsa3kwM1JXZzh6OGI1QUdRa0NSVnhQR1pCaU1BWGtQWDdUazFaQlQ1VFVkd3p3Q1ByMEFlR2JxWHk1a3NUNW5LaThMTjlDQ2owUlh1Qm1rMDN4cjR3dXB3TjN3bm5iejdZdlJmWG9pcEI5MW1mTmprelU0ZTBQaXJJR1pfc1N5dHlXZ0lOZEMwRVEw0gHMAUFVX3lxTFBMVVRlZDVFcTllZS1Fak5LbFEzWHdtcnBBTnZ2Xy1ORzRZS0pjWnloRDBET25GUWRCc2IxNlRaSklld19CRHNKcWNpa0daVTRuRHFoakVZYXVac0N3SVYzOVIzQzFoMXVYSFRGbjYwRHlKX19Fc3FJY1dlczA3V0JOYUZWMllEWjdnR3lzZXFpWmZndTRGOTV5UVBaNGg0dGQ5SEtTWE1XS21NWmJwck9xak1JT2ZXLXhNeHF1V3gwQU9ZeE10M01NMWF2ag?oc=5",
+  "auto": true,
+  "orig": "RBI approves CRED operator Dreamplug Tech's acquisition of 100% stake in Newtap Fin",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The approval letter is dated 22 December. Dreamplug will buy shares from existing holders and subscribe to new shares.",
+      "CRED's lending business is now its main revenue engine, with managed loans above ₹23,000 crore across partners."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Vertical integration in fintech: from loan distributor to lender."
+     ],
+     "list": [
+      "A captive NBFC earns interest margin, not just distribution fees.",
+      "It also carries credit risk and capital requirements.",
+      "Regulatory approval signals RBI comfort with CRED's governance."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Newtap's managed assets are about ₹4,582 crore, a fraction of CRED's wider lending book."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Capital CRED injects into Newtap.",
+      "How much lending shifts from partners to its own NBFC."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "india-uk-trade-deal-implementation-strengthens-bilateral-tie-e33df",
@@ -75,19 +508,6 @@
   "credit": "",
   "source": "ET Government",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamZqUW5EUGFkTWhzQnE3ekZ1YjRiTVF6MGM5empOZUhBYmk2Z29QMmVDQXJYT2N6SXpmdlFXUlF2RktIYXRhUVBvZ01YQ0FORFFTYmdmOTRWMjZnWnRRTHlGanFLc2d3emg4UlB5TVpYQXVPcldRZjEwQnloSTlNTHZVWGVXUXV1bS10YU1HWXk5NnlIMHBXYjhqaU1wc2xVMi1KbFM5SksxZ0w0LWMzcnFxamtNYUpwUFp0dk1JaVVBUkRIQlgwOGFheGZJQkpEQnF2azlIVdIB3AFBVV95cUxNTkVxcXAwS2ljSDRuQlVsLWdhYkZxbWVsMERQRmJUeTIyMlNQZTNvOF9ZTlNmRmdVWHNSV1ppTTEzUk5YN2NaalY0Zks5YnZYY3MxcXZ6YVV3V1lTTWt3MVdyZlVaRmxqSlZuTVoxSlotUG5YaC13MnZGZDZjZHh3QVJrX2t1eUU0azh6V2h1RUZ1OExZeXhVX0dQbzhtQTNkcWdaUm0zeVVZWUZMMW90S1pDcEZWVkdGZUtDSjhjY1NfLVFJSVRNYnV0RDRxdkZUQ1pVQkJTTzdVQ0tY?oc=5",
-  "auto": true
- },
- {
-  "id": "delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartm-20cfd",
-  "date": "2026-12-27",
-  "tag": "Pricing",
-  "title": "Delhi property e-auction: NBCC sells 71 Sarojini Nagar apartments for ₹1,892 crore on govt's behalf; what company said",
-  "body": "NBCC facilitated the online sale of 71 apartments at Delhi’s Avenue Towers for ₹1,892.07 crore, with prices averaging about ₹60,000 per sq ft. Proceeds from the sales will help fund redevelopment of government colonies, part of a self-financing initiative across seven GPRA colonies.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/real-estate/delhi-property-e-auction-nbcc-sells-71-sarojini-nagar-apartments-for-1-892-crore-on-govts-behalf-what-company-said-11798278221902.html",
   "auto": true
  },
  {
@@ -104,19 +524,6 @@
   "auto": true
  },
  {
-  "id": "bank-of-maharashtra-s-92-cr-cyberattack-what-s-pune-auto-dri-8266f",
-  "date": "2026-12-27",
-  "tag": "Strategy",
-  "title": "Bank of Maharashtra’s ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here",
-  "body": "During the investigation, Pune police found that an auto-rickshaw driver in the city was allegedly offered money in exchange for access to his bank account, according to a report.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html",
-  "auto": true
- },
- {
   "id": "bhel-clears-key-testing-milestone-for-propulsion-systems-of-08899",
   "date": "2026-12-27",
   "tag": "Pricing",
@@ -127,58 +534,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/bhel-clears-key-testing-milestone-for-propulsion-systems-of-80-vande-bharat-trains-key-details-11798269750012.html",
-  "auto": true
- },
- {
-  "id": "rbi-approves-cred-operator-dreamplug-tech-s-acquisition-of-1-65b31",
-  "date": "2026-12-27",
-  "tag": "M&A",
-  "title": "RBI approves CRED operator Dreamplug Tech's acquisition of 100% stake in Newtap Fin",
-  "body": "RBI approves CRED operator Dreamplug Tech's acquisition of 100% stake in Newtap Fin",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdkMweTlkQUo4SG83X21waE9QZ1BHNnZPYXNTMUZrUjhYa0VnVU9xb0F6ZjlIR29fdlpIY3Nsa3kwM1JXZzh6OGI1QUdRa0NSVnhQR1pCaU1BWGtQWDdUazFaQlQ1VFVkd3p3Q1ByMEFlR2JxWHk1a3NUNW5LaThMTjlDQ2owUlh1Qm1rMDN4cjR3dXB3TjN3bm5iejdZdlJmWG9pcEI5MW1mTmprelU0ZTBQaXJJR1pfc1N5dHlXZ0lOZEMwRVEw0gHMAUFVX3lxTFBMVVRlZDVFcTllZS1Fak5LbFEzWHdtcnBBTnZ2Xy1ORzRZS0pjWnloRDBET25GUWRCc2IxNlRaSklld19CRHNKcWNpa0daVTRuRHFoakVZYXVac0N3SVYzOVIzQzFoMXVYSFRGbjYwRHlKX19Fc3FJY1dlczA3V0JOYUZWMllEWjdnR3lzZXFpWmZndTRGOTV5UVBaNGg0dGQ5SEtTWE1XS21NWmJwck9xak1JT2ZXLXhNeHF1V3gwQU9ZeE10M01NMWF2ag?oc=5",
-  "auto": true
- },
- {
-  "id": "indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-7e3c2",
-  "date": "2026-12-27",
-  "tag": "Operations",
-  "title": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
-  "body": "Indian oil marketing companies may need ₹1.2-1.4 lakh crore in FY27, far exceeding expected cash profits of ₹38,000-42,000 crore.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-costs-lpg-losses-and-capex-pile-up-11798266552377.html",
-  "auto": true
- },
- {
-  "id": "after-fractal-analytics-eqt-backed-straive-files-for-rs-3-00-6fc22",
-  "date": "2026-12-27",
-  "tag": "Strategy",
-  "title": "After Fractal Analytics, EQT-backed Straive files for Rs 3,000 crore IPO in India",
-  "body": "After Fractal Analytics, EQT-backed Straive files for Rs 3,000 crore IPO in India",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3NETU91SEFwQUktNGN6dEJKT3ZtUzYyX1hsU0NIQ2hKOHpIbTRwT3lTNkljTXg4Zmo0N1ZXSFRTSVJBbE14VXdONlJTdXh3WFRoa1k0bGZHN3A4eHFYNHZOcHlNelFWTEFReS1QczRkbUlOeHJBa0VKWjBuNndfVTc2QUJnd3NzX3M3amNFVTBCNUJEbjd2OVlqNnR3MG41cE1NbDItNGhQRXBXTElrTmR5Um44TTRDWGNwOXBoT1R3el84bXdrNFRHakpPcDFEQTFBYnZoUWhSQdIB3wFBVV95cUxNeWtaQ2I0WnBQMHFoWGRxOE9qSFV4THgxSmxMYkxOVk9DSEdleXRlNjhIcFl5WG84Q0NYRXNVOHZ0bnBMTGJOQk5VVzNGWlpTMzdwb3Jqd1hhbGxmcEJqWE9SOS1Ca0lvVk5CbzNZOGZYTEswZzhxNHVsOU8yYTE1Y3JPM1dJaXVIeVBrZGhieVdmWVEwdVgtQnVDMkM5Q2xqei1sb09BaEptZXNiWTlvLXRHT3JJaDU0MGRFdnJnbnB1cHhXa21zUkNmN1lTQkZ1ZGdZZXZEWF9fUzdqSUww?oc=5",
-  "auto": true
- },
- {
-  "id": "spicejet-crisis-why-cash-trapped-airline-has-been-asked-to-v-333ad",
-  "date": "2026-12-27",
-  "tag": "Strategy",
-  "title": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports — What we know so far",
-  "body": "SpiceJet crisis: The directive to vacate the office space applies only to some AAI-operated airports, not to airports operated under the public-private partnership model. Here's all you need to know.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/spicejet-crisis-why-cash-trapped-airline-has-been-asked-to-vacate-office-space-at-some-airports-what-we-know-so-far-11798266986202.html",
   "auto": true
  },
  {
@@ -218,45 +573,6 @@
   "credit": "",
   "source": "The Financial Express",
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGZQUEJYNTZwa0ZTQWxMbWZFSWh2dzJDcTBGWWFqMWNuSHNaYmVuYV93dmVTRDRNZkNsNWVJZmxYVnJFVDNBU1dNVVlPcUFMN0JGQVJPWENVeXpUSTE2SnJiaVlTZ3ljLVFRNnhhV1ZtUkpDYndkdHJkU2hsbkRTV2dQYkN2bUxEWkhhSUc4MUV0bHpXQVloRXMtdkVfT1J0S1JEOW5UNDIxTmtpVFUwZWlWbmhaZ3VjOGlWVFJzb29DUzZETng4TUoteS1UUDgtMHfSAdgBQVVfeXFMT29YVENZQjJRYS00WXprUHBXbTBZRi1pbDllWkNVYmNXdy1Ea05GbGhlZlBQM01ISTVvMEZJNktOVmg5cUViWWRKRmtsYzd6ZXJlNDV4TFBPM3g3dDdpRmdsZnlWanRENjZCaXVDM1NiWGt0OGt0VGU5Q1YzdTE4V1VBWDhORmlCMVN0ZHB1U25pWnRvMGtfVFdrdUE2WFJUQ3VQWGR2R1JiZl9xNjRvOUVONHp1MDVjWEtsMlMwdVEweGhsbWctVjRHbnZYR25wWXpNMmpETmNm?oc=5",
-  "auto": true
- },
- {
-  "id": "bengaluru-shoffr-shutdown-what-is-karnataka-s-ev-road-tax-po-a5710",
-  "date": "2026-12-27",
-  "tag": "Strategy",
-  "title": "Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup’s collapse?",
-  "body": "Bengaluru-based electric cab startup Shoffr shut down services in Bengaluru and Delhi in December after a cash crunch, failed fundraising and a shareholder dispute. Co-founder Vikas Bardia cited Karnataka’s EV road-tax change as a financial trigger.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html",
-  "auto": true
- },
- {
-  "id": "samsung-galaxy-s25-ultra-gets-41-452-price-cut-on-flipkart-c-6ae87",
-  "date": "2026-12-27",
-  "tag": "Pricing",
-  "title": "Samsung Galaxy S25 Ultra gets ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features",
-  "body": "Samsung Galaxy S25 Ultra gets ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaWNzT2ZUbmozc3pnSXA0YVlXODZaZU1tX3A3em1fSGpwSW9KeVFiQl9IdHUtbXQ3eE1VdkhyZGxKOTVXV251WFlvbEJuQklVZm9ETTRxRGUwNWdibUhaSTJSTHk4WmEtWHB6SmhNOXJ1aE1ZYmhiZFFYZzFyblkyLXNRVjIxNFk0MnA3b2Z2LUpUcjBZenhtOVBVa1lZV3M5dVhVcjNOZEhfWHBPTEo2LW1FS2w1RGYxTUJza2Fsc200RmZiR3o3MWs3dGVNaWllZVpUTWR5WDJRcFRQdkRCLXJQU0xDbGNQb2U4R1VoRmk5blVzc0JaMUZUb9IBgAJBVV95cUxNc21Hc2pEVExLdEloenlMQ3ZsX2JjeDZaeFpnR0dhM2RES0IzOGx1S014dkFSeThJcEJ4cUoxMkNsakJsS0RDclhCUGhEcllUQU55YkduWW5nd2k4VW85RnA1MGpadG10b2FHYkk4LUgyMDluTkhxTm4wSFhRNkhYX09NQmFoOFJzYUdZX3NfajFVVkRjZVRZbERoX1o4OXNQZ0lIRVdCSUMwRmtabjFXU093VGFKYUdRUGlxYXQ3SzktQVR3NVZvV0ozNWtxUTdUbVVOMjRxOXBZMnVWTGc3bG5kc1BwWFNpNUZRMWVwTldlSmpCU1JLYkU1Mzd1M0FK?oc=5",
-  "auto": true
- },
- {
-  "id": "abu-dhabi-commodities-giant-expands-into-india-with-1-25-bil-e9254",
-  "date": "2026-12-27",
-  "tag": "M&A",
-  "title": "Abu Dhabi commodities giant expands into India with $1.25 billion energy deal after acquiring African copper and tin assets",
-  "body": "Abu Dhabi commodities giant expands into India with $1.25 billion energy deal after acquiring African copper and tin assets",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Insider Africa",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWl1RmY5SmFZU2p5SmttRzNvNnRmc1V5eUkzSkN5V0d1T2dac3pZQnVkTHVPT2ZQYXV2M05pcERvTExFdm92Y043N0lhSTRjNV9nUGp2SmxkTTV5cEtsSzVsVTFzbHNuSHZEOEV3YTB4d2hpUktlSFJST1h6eG5zdzdILU9hd25LLUlZdHNSX1QzUHJXZGRBUm44ZE1kQjA0MkVobElsZTFtZ2lMN2QweThYYjlyb0JHYl9NT3VFMHh1MGdFUzV1VnV4bEhWZGNBUG1LTQ?oc=5",
   "auto": true
  },
  {
