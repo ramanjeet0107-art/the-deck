@@ -1,16 +1,501 @@
 [
  {
+  "id": "tata-trusts-given-january-15-deadline-to-end-feud-as-tata-so-22ea4",
+  "date": "2026-12-29",
+  "tag": "Crisis",
+  "title": "Charity regulator gives Tata Trusts until 15 January to end feud that has frozen Tata Sons",
+  "body": "Maharashtra's charity commissioner has told the two main Tata Trusts to settle their internal disputes by 15 January 2027 or face legal action. The trusts own 51.54% of Tata Sons, and their deadlock has already stalled Tata Sons' annual meeting. Chairman N Chandrasekaran's term ends in February 2027, and a court hearing follows on 21 January.",
+  "why": "When a controlling shareholder is deadlocked, the whole group's decisions stall, from its AGM to its chairman and its listing.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
+  "auto": true,
+  "orig": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Tata Sons' AGM on 18 August 2026 was adjourned for lack of quorum because the trusts could not agree how to vote. The Registrar of Companies extended the deadline to hold it to 31 December 2026.",
+      "The regulator acted after a 16 December letter from Tata Sons' company secretary described the trouble the trusts were having in taking part in key shareholder decisions."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Corporate governance: concentrated ownership works only when the owner can decide."
+     ],
+     "list": [
+      "A split board of trustees can block an entire group.",
+      "Leadership succession becomes uncertain without shareholder votes.",
+      "A possible listing of Tata Sons depends on resolving the deadlock."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The two trusts hold 51.54% of Tata Sons, enough to decide most shareholder resolutions on their own."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Whether the trusts settle before 15 January.",
+      "The 21 January court hearing and the chairman decision."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "India's biggest conglomerate is stuck because its owners cannot agree. A regulator has now set a deadline.",
+   "sections": [
+    {
+     "h": "The deadline",
+     "p": [
+      "The Charity Commissioner of Maharashtra, who regulates public trusts in the state, has told the two trusts that control Tata Sons to resolve their internal disputes by 15 January 2027 or face legal action. Sir Dorabji Tata Trust and Sir Ratan Tata Trust, both chaired by Noel Tata, together own 51.54% of Tata Sons, the unlisted holding company of the Tata Group."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "Because the trusts hold a majority, Tata Sons cannot pass key resolutions without them. Its annual general meeting, held on 18 August 2026, was adjourned for lack of quorum after the trusts failed to agree. The Registrar of Companies extended the deadline for holding the AGM to 31 December 2026. A letter from Tata Sons' company secretary on 16 December described the problem, and the regulator's deadline followed."
+     ]
+    },
+    {
+     "h": "Three decisions on hold",
+     "p": [
+      "First, the AGM itself, which approves accounts and appointments. Second, leadership: N Chandrasekaran's term as chairman ends in February 2027, and he has said he will not seek reappointment, so a successor must be chosen. Third, the listing question: the RBI classified Tata Sons as an upper-layer NBFC in 2022, which normally requires listing within three years, and the group's response has been debated for months. A court hearing on a legal challenge brought by the trusts is due on 21 January."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "This is a textbook case of governance risk in a holding-company structure. Concentrated ownership gives stability when owners agree, but becomes a single point of failure when they do not. Unlike a listed company with many shareholders, there is no other bloc that can break the tie.",
+      "A consultant would map the decisions that need trustee approval, the voting rules inside each trust, and the deadlines that force action. The practical options are a negotiated settlement, clearer trust deeds and voting procedures, or a regulator- or court-imposed solution. Each carries different costs for control, reputation and speed."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For Tata companies, uncertainty at the top could slow big capital decisions in areas such as semiconductors, electric vehicles and airlines. For investors, the outcome will shape whether Tata Sons ever lists. For students, it shows that ownership structure, not just strategy, can decide a group's direction."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Holding company",
+     "A company that owns controlling stakes in other companies rather than running operations itself."
+    ],
+    [
+     "Quorum",
+     "The minimum number of members needed for a meeting to make valid decisions."
+    ],
+    [
+     "Charity Commissioner",
+     "The state official who supervises public trusts in Maharashtra."
+    ],
+    [
+     "Upper-layer NBFC",
+     "RBI category for the largest, most systemically important non-bank lenders, with stricter rules."
+    ]
+   ],
+   "sources": [
+    [
+     "Business Today: Charity regulator warns Tata Trusts",
+     "https://www.businesstoday.in/latest/corporate/story/resolve-disputes-by-january-15-or-face-legal-action-charity-regulator-warns-tata-trusts-576047-2026-12-28"
+    ],
+    [
+     "The Hawk: Charity Commissioner sets January 15 deadline",
+     "https://www.thehawk.in/news/economy-and-business/business/tata-trusts-row-maharashtra-charity-commissioner-sets-january-15-deadline-for-amicable-resolution"
+    ]
+   ]
+  }
+ },
+ {
   "id": "ems-sector-outlook-what-cyient-s-guidance-cut-means-for-dixo-b9f32",
   "date": "2026-12-29",
-  "tag": "Strategy",
-  "title": "EMS sector outlook: What Cyient’s guidance cut means for Dixon, Kaynes?",
-  "body": "EMS sector outlook: What Cyient’s guidance cut means for Dixon, Kaynes?",
-  "why": "",
+  "tag": "Operations",
+  "title": "Cyient DLM cuts growth and margin guidance on parts shortages, rattling electronics makers",
+  "body": "Cyient DLM, an electronics manufacturing services company, cut its FY27 revenue growth guidance to 20–25% from 25–30% and its EBITDA margin guidance to 7.5–8% from 9–10%, blaming raw material shortages and supply-chain disruption. Its shares fell 20% to the lower circuit. It was the company's second margin cut in three months, raising questions for peers such as Dixon and Kaynes.",
+  "why": "It shows how supply-chain shortages can stop a full order book from turning into revenue.",
   "image": "",
   "credit": "",
   "source": "The Financial Express",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWh5UDJaVWRoeGx3TUhSbVFpV1FXWG1qQVJZUl9WN0tSM3NPcEszUUZ4YUFLNG8yMlNmWlRSN2tZekI4dEk3ZkV0T1dmU0RldC0xLXgzMG9Ydkw2c2s4V1R6cl9ZcHRETUNEZzRUcm9jUUhTTzUzTXlmVEdCVm1oQm9pSFN0dWRGUHR1YWtvNkFwUTg2aUxKWkxyUVBKaWN6ZU1ZTFpzQzY2M0hnSFI0NkN2LWnSAbsBQVVfeXFMTW1fb05IWmpMdFZKMFdtUXhBUHlGQXJXOFltWkd2eXRQbmxudkRZb3loelExN0pfWlNpVk5Cek9FSG9XNks4N0ZiZkJiR2FycngtQkk2aDMzb1h4NzhLcFYwQXFxNENaUnUxYW1WNFUyVEFlZmxyOFByNk5jR01rVVQyREtScDlyM25XOTBFbGxDQ0Q0SVRoWFByaksxampuOVhKWjdsXzhCc25rSWNpMHNBSXpXemIwU2VYMA?oc=5",
-  "auto": true
+  "auto": true,
+  "orig": "EMS sector outlook: What Cyient’s guidance cut means for Dixon, Kaynes?",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The company said the December quarter's revenue growth and profitability would fall short of earlier expectations. Shortages slowed how fast it could convert orders into sales.",
+      "Its parent, Cyient, also fell nearly 8% during trading on 28 December."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Order-to-revenue conversion: backlog is worth little if inputs are not available."
+     ],
+     "list": [
+      "EMS margins are thin, so small cost or volume shocks hurt.",
+      "Component sourcing, often from abroad, is the main bottleneck.",
+      "Investors may now discount other EMS guidance more heavily."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Both guidance ranges were lowered at the top end."
+     ],
+     "bars": {
+      "title": "Cyient DLM FY27 guidance (upper end)",
+      "unit": "%",
+      "items": [
+       [
+        "Revenue growth, earlier",
+        30
+       ],
+       [
+        "Revenue growth, now",
+        25
+       ],
+       [
+        "EBITDA margin, earlier",
+        10
+       ],
+       [
+        "EBITDA margin, now",
+        8
+       ]
+      ],
+      "note": "Company filing"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Q3 results from Cyient DLM and peers.",
+      "Easing of component shortages."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "more-retail-turns-to-quick-commerce-for-growth-delays-ipo-pl-a63dd",
+  "date": "2026-12-29",
+  "tag": "Strategy",
+  "title": "More Retail shelves IPO plans to expand quick deliveries through Amazon Now",
+  "body": "More Retail, the supermarket chain owned by Samara Capital and Amazon, has put its IPO plans on hold to focus on quick commerce. It uses its existing stores to fulfil Amazon Now orders, and the pilot has grown from five cities to 100. In 2025 the company had said it was targeting a listing in 2026.",
+  "why": "Supermarkets are turning stores into delivery hubs to defend against 10-minute delivery apps.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
+  "auto": true,
+  "orig": "More Retail turns to quick commerce for growth, delays IPO plans",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Management says the quick-commerce pilot has worked and will become a major growth driver. Stores double as fulfilment centres, so no separate dark stores are needed.",
+      "Amazon is investing over ₹2,800 crore to take Amazon Now to 100 cities with more than 1,000 micro-fulfilment centres."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Omnichannel: use the same store network for walk-in and online sales."
+     ],
+     "list": [
+      "Higher store utilisation spreads fixed costs.",
+      "Delivery costs can squeeze grocery margins.",
+      "Delaying an IPO buys time to show the new model works."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The pilot expanded twentyfold, from five cities to 100."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Revised IPO timing.",
+      "Order volumes through Amazon Now."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ettech-state-of-startups-survey-founders-investors-bet-on-st-db66d",
+  "date": "2026-12-29",
+  "tag": "Strategy",
+  "title": "Founders and investors expect a stronger startup IPO market in 2027",
+  "body": "Most founders and investors in ETtech's State of Startups Survey expect public markets to welcome more new-age listings in 2027, alongside growth in homegrown AI. Indian startups raised about ₹30,000 crore through IPOs in 2026, below the previous year's record. Debutants included Oyo, Zetwerk, Shiprocket, Rentomojo, Sedemac Mechatronics and Turtlemint.",
+  "why": "IPO appetite shapes how startups raise money and how investors exit.",
+  "image": "",
+  "credit": "",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeVZMbzZCVnBCNmI0RUhxbjB5R240ZUJiQk1KTno4aVVFaWFNdGtqR2RPYk5ZOTlRcDBOc0wtTmJrTkxjUlRYWEFzaU1HODhIMFFqU0NaVld3WVFObVpIZTFKaWJ1Y1dybDFsZzRDRHg2U3JqX0dVT0RYbXVtUFVYR3hhX1ZsaU9wMG9OTTNNMF9SeFVwOXg4ZnNXZ1NHS3YtT2ZjazBmOGlGTDJBUzVfbE4xX3RBQmVQQVJBZVA2NDctc3lSTE9yRmlUS01CTWVRUW00SXlKWGM4ZUtNWlRBSmdxdDNSWTJtWndJcXJ3cW1RV1ZaVUYtRk5R0gH_AUFVX3lxTE1DckQ0RVZiRGVHOWx2VnR2ME5kMTFoNk1aeTBQTzlKeURyOHRfVTdKTHRydkpfaHBiOHZXNnZBNUdVaTRaMlhITmtZSDBTaTRjYVczSldGNlVfMDcwczV0YkJwQThHYzhOOXBXLWxKemtsT1N6bk9jdTJXRjlmdWt1SERBNjlYOFlGRmhKMzlNNDh5dDRSOUZlUzdLSUFaSW0xRXhMTThFVi1xUnktLVZvS0d0RmtCUkVEWWNTNEdfUTVLZ1VKUE00VmZaZUh0eDdBdmYxSTBzVFVpZE9jNnNiYXZtemp4WHl0S2dHZUx1c3BZQXAydWhRVloxT05HYw?oc=5",
+  "auto": true,
+  "orig": "ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in 2027",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Respondents see public markets as the biggest source of tech exits. AI remains a top priority for startup leaders.",
+      "Some 2026 listings, such as Zepto's, were delayed when valuations did not match investor expectations."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Exit routes: IPOs, acquisitions and secondary sales each suit different companies."
+     ],
+     "list": [
+      "Profitability now matters more for IPO readiness.",
+      "Domestic mutual funds increasingly set IPO pricing.",
+      "AI is reshaping where investors put money."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Startup IPO proceeds of about ₹30,000 crore in 2026 were down from the previous year's high."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "IPO filings in early 2027.",
+      "Valuation gaps between private and public markets."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "gates-expands-philanthropic-reach-with-new-10-billion-nonpro-b2918",
+  "date": "2026-12-29",
+  "tag": "Strategy",
+  "title": "Bill Gates quietly put $10 billion into a new nonprofit that can lobby",
+  "body": "Bill Gates donated about $10.2 billion in 2025 to Gates Global Philanthropy, a nonprofit set up in 2024, tax filings show. Unlike the Gates Foundation, it is a 501(c)(4), which can lobby and engage in some political activity, though Gates' spokesperson says it will not support or oppose candidates. It focuses on poverty, health and climate.",
+  "why": "The legal structure of a charity decides what it can do, from giving grants to shaping policy.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+  "auto": true,
+  "orig": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The filing, published by ProPublica, shows assets of about $10.16 billion at the end of 2025. The entity expects to pay out more than $300 million in grants in 2026.",
+      "Gates' spokesperson said he needs multiple vehicles to give at the scale he plans."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Choosing the right vehicle: structure determines tax treatment and allowed activities."
+     ],
+     "list": [
+      "Donations to a 501(c)(4) are not tax-deductible.",
+      "Advocacy can multiply impact beyond direct grants.",
+      "Transparency questions follow political capacity."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The new entity is small next to the main foundation but large for an advocacy group."
+     ],
+     "bars": {
+      "title": "Gates philanthropy in context",
+      "unit": "$ billion",
+      "items": [
+       [
+        "Gates Foundation assets (end-2025)",
+        91
+       ],
+       [
+        "Gates Global Philanthropy assets (end-2025)",
+        10.2
+       ],
+       [
+        "Gates net worth",
+        119
+       ]
+      ],
+      "note": "Tax filing, Reuters, Bloomberg"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Which causes the new entity funds.",
+      "Its lobbying activity."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "rbi-s-proactive-warnings-put-banks-on-alert-as-ai-driven-cyb-d79b2",
+  "date": "2026-12-29",
+  "tag": "Operations",
+  "title": "RBI warns banks to strengthen defences as AI-driven cyberattacks rise",
+  "body": "The RBI has urged banks to adopt AI responsibly while preparing for faster, AI-powered cyberattacks and future quantum computing risks. It also flagged growing links between banks and NBFCs as a stability concern. The warnings follow recent incidents, including the ₹92 crore Bank of Maharashtra fraud. Revised customer-protection rules take effect on 1 January 2027.",
+  "why": "Cyber risk is now treated as a threat to financial stability, not just an IT problem.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/info-tech/rbis-proactive-warnings-put-banks-on-alert-as-ai-driven-cyberattacks-test-resilience/article71865573.ece",
+  "auto": true,
+  "orig": "RBI’s proactive warnings put banks on alert as AI-driven cyberattacks test resilience",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Banks are being asked to set clear rules on AI use and to upgrade encryption. Central banks worldwide have issued similar warnings this year.",
+      "Experts say banks should use AI for defence, not treat cybersecurity as a compliance checklist."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Operational resilience: plan to detect, withstand and recover, not just prevent."
+     ],
+     "list": [
+      "AI lets attackers automate phishing and probing.",
+      "Vendors and partners widen the attack surface.",
+      "Board-level oversight of cyber risk is becoming expected."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The recent Bank of Maharashtra breach saw about ₹92 crore siphoned off in days."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "New RBI cyber or AI guidelines.",
+      "Bank spending on security in 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "high-airfares-naidu-says-govt-sensitive-intervenes-in-extrao-3e0c5",
+  "date": "2026-12-29",
+  "tag": "Strategy",
+  "title": "Government will cap airfares only in extraordinary cases, aviation minister says",
+  "body": "Civil Aviation Minister K Rammohan Naidu told the Rajya Sabha that the government watches fares closely and caps them only in extraordinary situations, keeping airlines' finances in mind. He blamed rising jet fuel costs and aircraft shortages for high fares. The government has capped fares before, including after Pahalgam, during the Kumbh Mela and during IndiGo's disruption.",
+  "why": "Fare caps protect travellers but can hurt airlines' viability, a classic regulation trade-off.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/high-airfares-aviation-minister-naidu-says-government-will-cap-ticket-prices-in-extraordinary-situations/articleshow/137105251.cms",
+  "auto": true,
+  "orig": "High Airfares: Naidu says govt 'sensitive', intervenes in extraordinary circumstances",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Naidu said the DGCA keeps a strict watch on fares, which rise in festive seasons because of limited capacity. Talks with airlines on seat-selection charges are ongoing.",
+      "The comments come as the government also weighs easing rules for new airlines to add competition."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Price regulation vs supply: caps treat symptoms; capacity treats causes."
+     ],
+     "list": [
+      "Fuel is the largest single cost for airlines.",
+      "Aircraft delivery delays limit supply growth.",
+      "More airlines would increase price competition."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Jet fuel makes up about 40–43% of ticket prices, the minister said."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any fare caps during peak travel.",
+      "Rules on seat-selection charges."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "gng-group-capri-global-catalyst-fund-to-acquire-auto-compone-e2cb2",
+  "date": "2026-12-29",
+  "tag": "Strategy",
+  "title": "Indian consortium to buy auto parts maker SFC India from Germany's Mutares",
+  "body": "A consortium led by GNG Group, with Capri Global Investment Managers and Catalyst New India Fund as financial investors, has agreed to buy 100% of SFC India from Munich-based Mutares. SFC India makes automotive sealing and fluid-transfer systems, including fuel and brake lines. The deal covers SFC India Sealings and SFC India Fluids and should close in early 2027.",
+  "why": "It pairs a strategic buyer with financial investors, a common structure for mid-sized industrial buyouts.",
+  "image": "",
+  "credit": "",
+  "source": "Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2?oc=5",
+  "auto": true,
+  "orig": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "GNG Group is the strategic investor, bringing industry know-how, while the two funds provide capital. The buyers plan to keep existing management and suppliers.",
+      "Mutares specialises in buying and turning around businesses that large groups no longer want, then selling them."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Strategic plus financial buyer: operations expertise combined with capital."
+     ],
+     "list": [
+      "Local ownership may speed decisions and cut costs.",
+      "Auto component demand tracks vehicle production cycles.",
+      "Exit planning matters for the financial investors."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The consortium is buying 100% of two companies; the price was not disclosed."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Deal closing in Q1 2027.",
+      "New customers or capacity plans."
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "recruiters-feel-the-heat-as-ai-eats-into-hiring-mandates-4eb65",
@@ -23,84 +508,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/recruitment-firms-ai-hiring-mandates-11798451884438.html",
-  "auto": true
- },
- {
-  "id": "more-retail-turns-to-quick-commerce-for-growth-delays-ipo-pl-a63dd",
-  "date": "2026-12-29",
-  "tag": "Market entry",
-  "title": "More Retail turns to quick commerce for growth, delays IPO plans",
-  "body": "The supermarket chain, part-owned by Amazon, has put its listing plans on hold as it prioritizes quick commerce expansion through existing stores, which is reshaping its store network and approach to new markets.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html",
-  "auto": true
- },
- {
-  "id": "ettech-state-of-startups-survey-founders-investors-bet-on-st-db66d",
-  "date": "2026-12-29",
-  "tag": "Strategy",
-  "title": "ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in 2027",
-  "body": "ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in 2027",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeVZMbzZCVnBCNmI0RUhxbjB5R240ZUJiQk1KTno4aVVFaWFNdGtqR2RPYk5ZOTlRcDBOc0wtTmJrTkxjUlRYWEFzaU1HODhIMFFqU0NaVld3WVFObVpIZTFKaWJ1Y1dybDFsZzRDRHg2U3JqX0dVT0RYbXVtUFVYR3hhX1ZsaU9wMG9OTTNNMF9SeFVwOXg4ZnNXZ1NHS3YtT2ZjazBmOGlGTDJBUzVfbE4xX3RBQmVQQVJBZVA2NDctc3lSTE9yRmlUS01CTWVRUW00SXlKWGM4ZUtNWlRBSmdxdDNSWTJtWndJcXJ3cW1RV1ZaVUYtRk5R0gH_AUFVX3lxTE1DckQ0RVZiRGVHOWx2VnR2ME5kMTFoNk1aeTBQTzlKeURyOHRfVTdKTHRydkpfaHBiOHZXNnZBNUdVaTRaMlhITmtZSDBTaTRjYVczSldGNlVfMDcwczV0YkJwQThHYzhOOXBXLWxKemtsT1N6bk9jdTJXRjlmdWt1SERBNjlYOFlGRmhKMzlNNDh5dDRSOUZlUzdLSUFaSW0xRXhMTThFVi1xUnktLVZvS0d0RmtCUkVEWWNTNEdfUTVLZ1VKUE00VmZaZUh0eDdBdmYxSTBzVFVpZE9jNnNiYXZtemp4WHl0S2dHZUx1c3BZQXAydWhRVloxT05HYw?oc=5",
-  "auto": true
- },
- {
-  "id": "4-solar-stocks-with-strong-q2-profit-growth-9d2b2",
-  "date": "2026-12-29",
-  "tag": "Strategy",
-  "title": "4 Solar Stocks with Strong Q2 Profit Growth",
-  "body": "4 Solar Stocks with Strong Q2 Profit Growth",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Financial Express",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWFmamJHbG4yeUlpVDRjenlwbUFmaDFHVFFhVWg3TWxYNWxrSjZnSEx5RkJxZ3FsRDZuN0tEUXk2Vks3anJUUmRjUHA4Q3lUUmswdTdsX3p1bnY3SWhYMFdSTjRFSEdPM0NCVC15RDVBQzU5WEhtNzZobzVQdi1fdzcxay1PcFlDNW56aC1KMDFrX3oySndtMzM2R2ExQ1cxd2ZralNVX053NFHSAbIBQVVfeXFMTUFoNndmWlZxRlV5UTR5WDFXOHVqZkNUMzNIQXlLOGFNX2QtQ2hfX3hGNlJva3p5QlphTEN1WEpNQ2kwQW5tbUpKOEM2cFg2UHh6NE1fMmZQLUtoZWdsWGtPTkExWmgyVm81XzVtdzQxZ21XOHR5eXhmMWJSaFZ4YXpjOWVNTUFvR0c1bHQ1Sk5sUjNPVFZVd3dPUTQxSTNBRDMxM3ZIc2YzWTFKYVpJRHZ4UQ?oc=5",
-  "auto": true
- },
- {
-  "id": "smfg-confirms-stake-talks-yes-bank-up-8-647a5",
-  "date": "2026-12-29",
-  "tag": "M&A",
-  "title": "SMFG confirms stake talks, Yes Bank up 8%",
-  "body": "SMFG confirms stake talks, Yes Bank up 8%",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPanotcWRFN3l6eEllc0J0R3AzQnFtZ0c4N210OE5VNldqSTg5aFRlVHNIVzIwQVJCcF9RcnpjdmtjXzVldzctNjVSRW5pd296RE1sNnV6Wm45VTRyWlRqeExRYlVWYkZmZXY5T0MtOEptVTNkVlh1Ukg4U2t2UEFpWVBER2tXT0Uzd19wQVZOcFBSSWY1SnhKYkswckZqSTNrSXE5cVFaUkNudUJ3MF9TdlBHMkllVW1obWVWNmdyb1ZQbzjSAcgBQVVfeXFMTzg1cEpGTGhzcWZ0MS1wVlo0YmUwVFNwTXhGTFhnZ3BJbzFhU1JDZ1dGdHc1VG9hUlE4d1VHWjctaWlVSElVcWtJUXFqYm5mUjBKNVhjb3pSbktkaDZfZ3Y3cDRpdVA3SkhtNUdQcHFrdXMwbkdQdU9PamQ2cENYQk81cE9tdDlUSERGQWtJdEVPRVR3S3FtUVdzeTV0M3N5bzZ0NS14ek9tQVMwTWxqaVFlRVpYamtBd2VkaGpxN0ZWQjE2eXVuQlo?oc=5",
-  "auto": true
- },
- {
-  "id": "cyient-dlm-shares-tumble-20-hit-lower-circuit-limit-on-q3-fy-43ad3",
-  "date": "2026-12-29",
-  "tag": "Strategy",
-  "title": "Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut",
-  "body": "Cyient DLM shares tumble 20%; hit lower circuit limit on Q3 FY27 revenue growth guidance cut",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "ET Manufacturing",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeWVUOGpyY2liMGQzVHFUTDlET3FOQUVadmpVQmViLUd1eVY2QThOWlpqM0lFSF85UDNnVlFDWDBZODdzUEZ6NG1zQWhWdi04S3FaMFJ6NHU2RlgtYmNvQ2xQY1RaS1ZsVGEyWWZKWHJJNnNRQ2J2aDQ2QWY0dFNfUzhINmtrcG5maWU5YjhWQkJXa3luUHJiMGhpVzFtWnhnZnk1dHJpMGtQcVNsWkl6UzhtX2plUlU0cjBsSFlJSEZWRFN6OHgtU0RyZjFqX3pKRkNYRHRiUE5SRE5Eb1liUXd6alo1QldUU2YzeGZwbl9zNnVGLWxr0gH8AUFVX3lxTE5Ua2tjaGlsbnFxbHJ0bzhXUEpWME1NUWI1a0ZiS1BGOGpYM01QZlhvaXZXdnRFTmF3V0E2MGxVaDczc3hJLTZoS1ZpNE05OHpaV3RJTVBucGRHVEptSlk0bEkxUWw1WWFrUGJSRVFWMEo4MnVVaE5GZ05IbmtrU2dRanRON1VzUlo2alZRM05RVlY0NFE1YzlTcDVNT1lzcXZ1NHBKTFlIeVRQcVB1X3RLSmZEbUwwMXV4SkFMMkMyM0JENS1malF3R2JadEFReFpfWUlnSmxtQzVUb2kzc2hsdWJpOFJXV2ZYR1M0czN1NUNyWjlUVGVvX081Mw?oc=5",
-  "auto": true
- },
- {
-  "id": "gates-expands-philanthropic-reach-with-new-10-billion-nonpro-b2918",
-  "date": "2026-12-29",
-  "tag": "Market entry",
-  "title": "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit",
-  "body": "Bill Gates quietly started a new nonprofit and seeded it with more than $10 billion last year, according to a tax filing for the entity called Gates Global Philanthropy Inc.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
   "auto": true
  },
  {
@@ -156,19 +563,6 @@
   "auto": true
  },
  {
-  "id": "rbi-s-proactive-warnings-put-banks-on-alert-as-ai-driven-cyb-d79b2",
-  "date": "2026-12-29",
-  "tag": "Strategy",
-  "title": "RBI’s proactive warnings put banks on alert as AI-driven cyberattacks test resilience",
-  "body": "Nine banks report cyber incidents in two weeks, raising concerns over the scale and sophistication of emerging threats",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/info-tech/rbis-proactive-warnings-put-banks-on-alert-as-ai-driven-cyberattacks-test-resilience/article71865573.ece",
-  "auto": true
- },
- {
   "id": "a-cancer-stricken-wife-unpaid-salaries-life-on-the-edge-for-afba5",
   "date": "2026-12-29",
   "tag": "Strategy",
@@ -179,19 +573,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/a-cancer-stricken-wife-unpaid-salaries-life-on-the-edge-for-spicejet-staff/articleshow/137114949.cms",
-  "auto": true
- },
- {
-  "id": "tata-trusts-given-january-15-deadline-to-end-feud-as-tata-so-22ea4",
-  "date": "2026-12-29",
-  "tag": "M&A",
-  "title": "Tata Trusts given January 15 deadline to end feud as Tata Sons AGM, Chandrasekaran’s term and IPO hang in the balance",
-  "body": "The deadline raises the stakes for Tata Sons as the internal tussle at the trusts leaves the holding company facing uncertainty over three key issues.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/tata-trusts-given-january-15-deadline-to-end-feud-as-tata-sons-agm-chandrasekaran-s-term-and-ipo-hang-in-balance-11798468484301.html",
   "auto": true
  },
  {
@@ -234,19 +615,6 @@
   "auto": true
  },
  {
-  "id": "tenneco-clean-air-india-share-price-jumps-14-what-s-driving-e58ba",
-  "date": "2026-12-29",
-  "tag": "Pricing",
-  "title": "Tenneco Clean Air India share price jumps 14%: What's driving the surge? Check growth triggers and key levels to watch",
-  "body": "Tenneco Clean Air India share price jumps 14%: What's driving the surge? Check growth triggers and key levels to watch",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWEZSM29UZ2RDUTBKeHA3NnRKa1dWcXdsbEZ0b3lKUm51XzNlOU4wNF93NmxXUDVTY1VIU0lDeENGSHhBWkJFa19RUDJqYXctdHFBR3BZLTI2UDR5NVZ2UU5PQk55MXB3cXROTmFxbDNYNHNORVJ6UUxkaGhLYnhTU3ljeWNyenBrbWdMOFJiZjFXVmFBYy1oQnBpbWpRNFFhRVBrXzN1RmNKVG9qaXN2aG9hT29nMHdEaXQwU1J2VmhpUFQ0UkdjXzZLVTFPNEZUems0RmI4QWx2VEc2ck5lanpLUHRxZ2tYb2Z5WWFHRE1BWElSS1FXZENsbVpkLUo3Nl9KNUNGS19NdEhob0V2RWlR0gGXAkFVX3lxTFBOV2pNY05XdVJ2R3hxMGZnWndhcTR0QmxJazJFeW9peHJNdTdSNWxQeE9uSTRqZzVTVkFiYzI1TlZjLTZQZjVLcWFPZ0VxbVV4X1c1YW14cm5VRzBJSkVnbWZlLThZbFpkQ2N4NlBxWWVXUzZWNVFBUmRRaFk2ODZxQ3lrdWgyZWdEOG9ESUs2NWt1Y0s3SjkzNkFYSF8tX3E4N3J2S3d2TXdWWXJKaExCNlJWZXpCRlpYQVdOcUlkYmJNcVIyQTlFRi1sMm1TMndLVmlNMDAwVzlfdGZJTVMxd0l6TVZjOUVZRmpIQUVhMm1qU2hsd1RqMnUtQl9vTTZvQ1pQZ09OSUVpMmw5ZTR2OThCblJ0Yw?oc=5",
-  "auto": true
- },
- {
   "id": "samsung-hit-by-data-breach-hackers-steal-1-625-employee-reco-8f543",
   "date": "2026-12-29",
   "tag": "Market entry",
@@ -257,32 +625,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/samsung-hit-by-data-breach-hackers-steal-1-625-employee-records-through-vendor-south-korea-launches-probe-11798455243380.html",
-  "auto": true
- },
- {
-  "id": "high-airfares-naidu-says-govt-sensitive-intervenes-in-extrao-3e0c5",
-  "date": "2026-12-29",
-  "tag": "Pricing",
-  "title": "High Airfares: Naidu says govt 'sensitive', intervenes in extraordinary circumstances",
-  "body": "Minister Naidu said government monitors airfares and intervenes during extraordinary circumstances to keep tickets reasonable. He linked fare increases to higher jet fuel costs and limited aircraft capacity amid demand. DGCA communicates with airlines, monitors route-specific spikes, and continues discussions over charges for seat selection.…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/high-airfares-aviation-minister-naidu-says-government-will-cap-ticket-prices-in-extraordinary-situations/articleshow/137105251.cms",
-  "auto": true
- },
- {
-  "id": "gng-group-capri-global-catalyst-fund-to-acquire-auto-compone-e2cb2",
-  "date": "2026-12-29",
-  "tag": "M&A",
-  "title": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
-  "body": "GNG Group, Capri Global, Catalyst fund to acquire auto components maker SFC India from Mutares",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Moneycontrol.com",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW1UbFNQV3JLSWhUQVhzajJ1cUktZ2lYSWthSklBMnJ5TW1Za0NkMXFIYWpOLWVpYUQ1R1ZNVHJKelFyYnFYZWZhUkFUYmZRZktXbFhobnowV2s5cmFTY0lOUWRVb0poTWhvakdjSDRReW1qcGVQRWQ3cTFQemNzRDY4ZlRfNnpWNmhmR2lLWEpTa0hXT294WUFTZGlWcVZwd2d4Z3lDOHZIend5dDZFMkNHYmhlZXFyajJ0TjhPOVRWYklwWWlsb1E3OGZoTUJaUTYtTEd0TDJ3Z1A5UXhVYzc0Z9IB6AFBVV95cUxNdG5OaDdPaVJiaDNKbS1mUTl5TnBYWTFVdS1ZSl9jek56UVgwWEJJM0tNdHoyQ3FjME0zMFRHMzRiUE1wTHN4cU5GblFkODZBWXZ0ZFFMZHlveUs4NVdIWnRFcTVwVEwzZlhkbVRrd25DSnlqcmtuQWJ4dW9OZ0s0a1JBNnpIeWI4SkE3TkZNY1VBeC1LS25lU3ZwLUp0Qlp0OHlwZXU2RkstMW1BYjAtSGdtS283Z1NRTU02REo3cEN3Z0V4TDZBQmwtU1VmSmYyTW5jS09iTVpYNGZiYnVubjBOaHNHeDV2?oc=5",
   "auto": true
  },
  {
@@ -312,45 +654,6 @@
   "auto": true
  },
  {
-  "id": "suzlon-energy-share-price-jumps-7-renewable-energy-stock-dow-811a7",
-  "date": "2026-12-29",
-  "tag": "Pricing",
-  "title": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
-  "body": "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSFlZd1Y2eFVXN0Myekx1YnRRTkZ5YnJWZmtDOGNzMkxXMUJERHJodFhsd0lWR29wdmw1b2swbTF1RWU1bzRkeXZtX1B2UWlJSGpaaC1nU2pYYjMtdmRvLWZwN2NudjNmaWZzRzVqMU8zenNiMkZ5VUtNSjIwN21mTG9ROUdvbHgtLUN3bzBBencwWmxMdC1NR2Y0M21XdUNTR2VINFVrR1kydnRXMHRWaFdIRm15R1hnaDJyUURJa3Bha3FDSldGRXgtb2ZmdE5MWUZBUlJmVkdvdTdBY1hYUW16eC1jYnhMT0dnOXFJMDFQN1ZtMW1QczBLYWdEM28tLUdZdUlGc1MxRHlhVVJJ0gGUAkFVX3lxTE9aM080b0pKZndXSkdDNHUzLW1ubzM4TnlOVzJzb3diZ1pWbzU3bFgySjEtajdROFdSeGdLOC1iMVdRRFJXOEJIS0xIenBNOVRORENTN24yT21McnNURFBPYzFSQTJIU3JTcEFzRExwOFdjdTh6Y1lpdEZIVFdRWUljY1NELW9XcVIzWV9Fbk5VOTBjRlVnRjdvV3Q2UkZsakFjRU1JdGlFYmRBZmZ5N200TTZyTUdmZWlxUDlTQTdtcmliS2NkV2I4cWZ5eHF0bGxlODhPZU1xMW84TDlyNUtXVGZ2c1F3WGdzUWxaZENyMktRaU9tRzhNVFRfRjR4OFdiUHZKOXRxWnVOZlJtbURwT3JOdg?oc=5",
-  "auto": true
- },
- {
-  "id": "nothing-enters-new-market-segment-with-phone-4c-launch-in-in-69deb",
-  "date": "2026-12-29",
-  "tag": "Market entry",
-  "title": "Nothing enters new market segment with Phone 4c launch in India: Details",
-  "body": "Nothing enters new market segment with Phone 4c launch in India: Details",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVFZsZG9ZOXRRVFQ5al9DSmZ2bTFLSURZbkJva2hqenA0OC1ZYmEwbzhIaGFRUEoxZDdfSHhtOXdxTFVVV2Z3XzJyWk0tVG9WM3l3dzBSNk5UOGJMQUlxRVpmWElJZEhWb0IwTG0tS1JGclEwaGtMelRyZEZ2RVRaUVZ2N2poSndRenJTV1FQQ3ZtbDQtVGs2RGJsUUpla2ljZjhWbTdNVEU5OXAzODVaaVF6S2x6YnhyT3IyYXVjLUZWa3hUMldIZmtQTk85aVM5eTNRREQzV2V0a3U10gHiAUFVX3lxTE90WUxPSkF6SG9nUFlRX25lc3VzR0tEYkdMdjhEWi1CeEtQZUlpWXF6UHRfSEdjR1A0R3FNNEZNVFVuZFZPWWpNaVRxREk3NExYd0FDTHhBZFRpV0xmV2FRbGJaQzY2bXRGdTZDTHpNZWI1eW5mYzFLQUpZYWlQeWtDNTh4c1ppSnJXRnRTdE1PWUZnbm95dGxJQU80SUc3cTM2N1BWVGRHaWJMR0ZUdXRLYXNRbTV0ek9aNDdHengySFNVbl90RU00ZEI4c09PRzB6aURJczVHc1BmandwR2tsMHc?oc=5",
-  "auto": true
- },
- {
-  "id": "nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-02a4e",
-  "date": "2026-12-29",
-  "tag": "Pricing",
-  "title": "Nothing Phone (4c) with Google Gemini, 50MP camera launched in India: Check price and sale date",
-  "body": "Nothing Phone (4c) with Google Gemini, 50MP camera launched in India: Check price and sale date",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRkpkdDY1X01lLWlTb1laVE1CVUJFN2FIWjlHeGYxWWQzZDJjV3dVMzg1bDdTakZGWENneUlnelpZTDlxT2lPQlFOZEs5WlhIY0ItSmFpZnQxQVlseEpmQmtCci11UDlBZi1xU21Pc0I2RUdhazlmSUNpMk40RlRaQl9ZVjBjMWRrRWpGZG9EQmhZZUFnTXl0TkE4TDNRb3hlSkZPLWdlb19CSHVWb2owalpBVUtTUkh2SW5PZFhLRlNJdEtNNnN5YjQwZEEtR29Uc2h5amtZX3hSWFJUQTdLNUNhUEFPcm95NEVr0gHwAUFVX3lxTE05UVJxUFlWR3BWdnZHVzVHV3hfQ2RId1NoNWRTekFldGFVUjluWUo0TUp0ZjE3R3BHRE8zSlpvY1RDSWN2SkR1Z0pMZWxJeGVoTmp4ai1HaVlEUEY3VVBJUjVjb3RGcUFYaFdOS0s4MTlzVXdfeFFGMDgxSzI0dmhxODBqLThEZG5LaUxMVFEyQ1NTS24yWUhzTzFsb3VUajNmZUhYUnNfSGZKV3R4d1Jsc19RSEVpc28xS3ZiY0F2em5ZaUJXNjBqNGJpS2tYeHR0UUZadUV2dzJKemJhWXhqa0VDaFdjNDhuMXBKQ210Xw?oc=5",
-  "auto": true
- },
- {
   "id": "why-jindal-steel-s-price-hikes-may-not-support-near-term-ret-33acf",
   "date": "2026-12-29",
   "tag": "Pricing",
@@ -374,19 +677,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/sk-hynix-announces-production-of-eight-layer-hbm4e-chips-pushes-against-growing-competition-from-samsung-micron-11798428382293.html",
-  "auto": true
- },
- {
-  "id": "smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-ba-8812a",
-  "date": "2026-12-29",
-  "tag": "M&A",
-  "title": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
-  "body": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsidiary, with an official announcement…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
   "auto": true
  },
  {
