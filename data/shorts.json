@@ -1,5 +1,541 @@
 [
  {
+  "id": "india-s-data-centre-capacity-to-double-to-3-9-gw-by-2029-att-0ad80",
+  "date": "2026-12-30",
+  "tag": "Strategy",
+  "title": "India's data centre capacity set to double to 3.9 GW by 2029, needing ₹1.7 lakh crore",
+  "body": "India's operational data centre capacity is expected to more than double from about 1.9 GW in September 2026 to 3.85–3.9 GW by March 2029, ICRA says, attracting ₹1.6–1.7 lakh crore of investment. AI computing, cloud services and digital payments are driving demand. India's share of Asia-Pacific capacity could rise from 12% to about 20%, and Hyderabad may become the second-largest hub.",
+  "why": "AI and cloud demand are turning data centres into one of India's biggest infrastructure bets, with power as the key constraint.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indias-data-centre-capacity-to-double-to-3-9-gw-by-2029-attract-rs-1-7-lakh-crore-investment/articleshow/137137227.cms",
+  "auto": true,
+  "orig": "India's data centre capacity to double to 3.9 GW by 2029, attract Rs 1.7 lakh crore investment",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "ICRA says 15 states now have dedicated data centre policies offering incentives on power, land and capital. Mumbai stays the largest hub, while Hyderabad's share of capacity could jump from 4% to 24%.",
+      "The agency expects operators' credit profiles to stay comfortable despite more borrowing, but power and water could limit how fast capacity grows."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Infrastructure economics: capital-heavy assets with long-term contracts."
+     ],
+     "list": [
+      "Reliable, cheap and green power decides where capacity goes.",
+      "Hyperscaler contracts provide steady revenue.",
+      "Debt funding works only while utilisation stays high."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "India's regional weight and Hyderabad's role both rise sharply by 2029."
+     ],
+     "bars": {
+      "title": "Share of operational capacity",
+      "unit": "%",
+      "items": [
+       [
+        "India in APAC, now",
+        12
+       ],
+       [
+        "India in APAC, 2029",
+        20
+       ],
+       [
+        "Hyderabad in India, now",
+        4
+       ],
+       [
+        "Hyderabad in India, 2029",
+        24
+       ]
+      ],
+      "note": "ICRA"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Power purchase deals for new campuses.",
+      "AI-ready, high-density capacity announcements."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "AI is driving a construction boom in buildings full of servers. The real question is whether India has the power to run them.",
+   "sections": [
+    {
+     "h": "The forecast",
+     "p": [
+      "Rating agency ICRA expects India's operational data centre capacity to grow from about 1.9 GW in September 2026 to 3.85–3.9 GW by March 2029. That more-than-doubling will need ₹1.6–1.7 lakh crore of investment. Capacity in this industry is measured in megawatts or gigawatts of power, because electricity is what servers consume and what limits a site's size."
+     ]
+    },
+    {
+     "h": "What is driving demand",
+     "p": [
+      "Three forces stand out. First, AI: training and running AI models needs racks of powerful chips that use far more electricity than ordinary servers. Second, cloud adoption by Indian businesses and government. Third, data localisation and the growth of digital payments, which push companies to store and process data inside India. ICRA expects India's share of Asia-Pacific operational capacity to rise from about 12% to about 20%."
+     ]
+    },
+    {
+     "h": "Where it is being built",
+     "p": [
+      "Mumbai remains the biggest hub, thanks to undersea cable landings and financial-sector demand. Hyderabad is the fastest riser: ICRA projects its share of national capacity could climb from 4% to 24%, making it second after Mumbai. Fifteen states now offer data centre policies with incentives on land, power tariffs and capital investment, so states are competing actively for these projects."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "A data centre is essentially a power and real estate business with a technology tenant. The economics depend on four things: cost and reliability of electricity, access to land near fibre networks, long-term contracts with large cloud and AI customers, and cheap long-term financing. Because the assets are capital-heavy, operators borrow heavily, so high utilisation is essential.",
+      "The main risks are power availability, especially round-the-clock renewable energy, water for cooling, and the pace of AI demand. If AI spending slows, new capacity could sit idle. ICRA nonetheless expects operators' credit profiles to remain comfortable."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For India, data centres could become a major source of infrastructure investment and a base for domestic AI. For power companies, they are large new customers. For students, the sector is a good example of how a technology trend creates demand across real estate, energy, construction and finance."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Data centre capacity",
+     "The electrical power, usually in megawatts, available to run servers at a facility."
+    ],
+    [
+     "Hyperscaler",
+     "A very large cloud provider such as AWS, Microsoft Azure or Google Cloud."
+    ],
+    [
+     "Colocation",
+     "Renting space, power and cooling in a data centre to house a customer's own servers."
+    ],
+    [
+     "Data localisation",
+     "Rules requiring certain data to be stored and processed within a country."
+    ]
+   ],
+   "sources": [
+    [
+     "Upstox: Data centre capacity to more than double by March 2029, ICRA",
+     "https://upstox.com/news/business-news/latest-updates/india-s-data-centre-capacity-to-more-than-double-to-3-9-gw-by-march-2029-icra/article-205767/"
+    ],
+    [
+     "DQ India: Hyderabad to rank second",
+     "https://www.dqindia.com/business-technologies/india-data-centre-capacity-double-3-9-gw-2029-hyderabad-second-largest-hub-12960650"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "consumer-companies-rethink-discounts-ahead-of-new-e-commerce-db6bf",
+  "date": "2026-12-30",
+  "tag": "Strategy",
+  "title": "Brands rethink online discounts as new e-commerce rules force 'prior price' disclosure from 1 January",
+  "body": "Amended consumer protection rules for e-commerce take effect on 1 January 2027. Platforms and brand websites must show a product's earlier price, the lowest in the past 30 days, next to any advertised discount, and explain search rankings more clearly. The rules also target dark patterns. Consumer companies are reviewing how they run online promotions ahead of the change.",
+  "why": "When fake discounts become visible, pricing strategy has to rely on real value rather than inflated list prices.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/consumer-companies-rethink-discounts-ahead-of-new-e-commerce-rules-11798526449539.html",
+  "auto": true,
+  "orig": "Consumer companies rethink discounts ahead of new e-commerce rules",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The government says the aim is to stop sellers raising prices before a sale and then advertising a large discount. The rules cover marketplaces such as Amazon and Flipkart and brands' own websites.",
+      "Since April 2025, around ₹165 crore has been refunded to consumers through government monitoring, including ₹120 crore through e-commerce platforms."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Reference pricing: shoppers judge a deal against a 'was' price."
+     ],
+     "list": [
+      "Honest reference prices reduce the appeal of headline discounts.",
+      "Brands may shift to bundles, loyalty perks or lower everyday prices.",
+      "Compliance systems must track 30-day price histories."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Refunds of about ₹165 crore since April 2025 show how active enforcement has become."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "First enforcement actions in 2027.",
+      "Changes in sale-season discount levels."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "indian-space-startups-scaled-new-funding-peak-in-2026-raised-db2d4",
+  "date": "2026-12-30",
+  "tag": "Strategy",
+  "title": "Indian space startups raise a record $350 million in 2026, more than double last year",
+  "body": "Indian space startups raised $350.19 million in 2026 up to late December, compared with $149.36 million in all of 2025, according to the Indian Space Association. Cumulative investment now stands at about $967.63 million. Big rounds went to companies such as Pixxel and Skyroot Aerospace, helped by government funding and successful private launches.",
+  "why": "Private capital is turning India's space sector from government projects into a commercial industry.",
+  "image": "",
+  "credit": "",
+  "source": "Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRWhuVm9pV3JEMk54b2N6M0FGXzNWYmY2R3pBZGV0WkZBMGl5VjhQN2dQSVE4am9mcW9CMjdkb242aTNBZHJ0NnRzaWo1eXM5b3VhNDAxYXBzUjVJQ3VCSFdvSFlWYkRLdWxWRElLSzFtanFKNExxWXpKdzdHYlBJbFpsbkxpUUg2UnZ1al8xZkZVVzlRcUFBQVBMdUUxdjV4UnA4X3U2OGMwQXQ1Q0E3NDlwYXNxcHFxU1JvM0NOdjFsR1pSbUpwZnVMOVVXclZrNGRUMmkyZkppd9IB3wFBVV95cUxQX25HSW45U2VvVHNhZEE0VlBkWDZFZndoZWNUYTJGeFBHRTdBc0tUNGcwRzAyXzY5akJDYzJZQ2pqSmVKU1lHclp3TUxKUEswNVo1dGExT3RDX012d3ozU1Q1R0xMZFJVbm5BRTBra0REVnlabVZPZXBuSnhjU19wMVhLbGhHRmV3U3hXLTUyaHgzZ2VzVFdpTnJFOXB2dXhIcW96X1B0Y1BmRmhhY3Zod3R4bTFLajl5MmNzRTdaUWJ1RTRaY2drWThjUzNsa1VnRDZEcWFsOUx5YkY1WTA4?oc=5",
+  "auto": true,
+  "orig": "Indian space startups scaled new funding peak in 2026, raised $350 mn",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "India had about 440 registered space-tech startups as of August 2026. IN-SPACe's Technology Adoption Fund also backed several companies.",
+      "The industry body estimates India needs about ₹19,400 crore of private capital a year to meet its space goals."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Deeptech financing: long timelines need patient capital."
+     ],
+     "list": [
+      "Government contracts reduce early revenue risk.",
+      "Satellite data services may monetise faster than rockets.",
+      "Investors now want proof of commercial contracts."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "2026 funding alone was more than a third of all money raised to date."
+     ],
+     "bars": {
+      "title": "Indian space startup funding",
+      "unit": "$ million",
+      "items": [
+       [
+        "CY2025",
+        149.36
+       ],
+       [
+        "CY2026 (to late Dec)",
+        350.19
+       ],
+       [
+        "Cumulative",
+        967.63
+       ]
+      ],
+      "note": "Indian Space Association"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Skyroot's next launches and fundraising.",
+      "Private Earth-observation constellation progress."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-c-ec2b4",
+  "date": "2026-12-30",
+  "tag": "Strategy",
+  "title": "Coca-Cola India's profit falls 15% after a weak summer and rising regional rivals",
+  "body": "Coca-Cola India's net profit fell 14.7% to ₹524 crore in FY26, and revenue from operations dropped 3.3% to ₹4,877 crore, filings show. The company blamed weak summer demand, an early monsoon and competition from regional beverage players. Despite lower sales, it raised advertising and promotion spending by 2.5% to ₹1,343 crore.",
+  "why": "Local brands are competing harder on price, squeezing even global giants in India's soft drinks market.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-crore/article71869060.ece",
+  "auto": true,
+  "orig": "Coca-Cola India posts 15% decline in FY26 net profit to ₹524 crore",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Soft drink demand is highly seasonal, so a short or wet summer hits volumes. Regional brands with lower prices have gained share in several states.",
+      "The fall follows a strong FY25, when profit rose 46%."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Competitive response: incumbents face low-cost challengers."
+     ],
+     "list": [
+      "Higher marketing spend defends share but cuts margins.",
+      "Affordable pack sizes help counter cheaper rivals.",
+      "Weather risk makes annual results volatile."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Profit rose sharply in FY25 before falling back in FY26."
+     ],
+     "line": {
+      "title": "Coca-Cola India net profit",
+      "unit": "₹ crore",
+      "points": [
+       [
+        "FY24",
+        420.3
+       ],
+       [
+        "FY25",
+        615.03
+       ],
+       [
+        "FY26",
+        524.39
+       ]
+      ],
+      "note": "Regulatory filings via PTI"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Summer 2027 volumes.",
+      "Pricing moves against regional brands."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "yokohama-to-invest-1-000-crore-in-vizag-to-expand-passenger-43d3a",
+  "date": "2026-12-30",
+  "tag": "Operations",
+  "title": "Yokohama to invest ₹1,000 crore to expand car tyre output in Visakhapatnam",
+  "body": "Japan's Yokohama Rubber will invest about ₹1,000 crore ($105 million) in a new passenger car tyre line at its Visakhapatnam plant. Starting in the third quarter of 2028, it will add 1.7 million tyres a year, raising the group's Indian capacity from 4.5 million to 6.2 million units and doubling the Vizag plant's output to 3.4 million.",
+  "why": "Foreign manufacturers are betting on India's shift to SUVs and premium cars, which need bigger tyres.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/yokohama-to-invest-1000-crore-in-vizag-to-expand-passenger-car-tyres-factory/article71868373.ece",
+  "auto": true,
+  "orig": "Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyre factory",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The company links the investment to India's move towards SUVs, premium vehicles and larger tyre sizes. It fits a three-year plan set by the Japanese parent.",
+      "Yokohama had earlier expanded Indian capacity from 2.8 million to 4.5 million tyres."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Capacity planning: build ahead of demand in a growing market."
+     ],
+     "list": [
+      "Local production cuts import costs and delivery times.",
+      "Premium tyres earn higher margins.",
+      "Competition from domestic tyre makers remains strong."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Yokohama's Indian passenger tyre capacity has grown in steps."
+     ],
+     "bars": {
+      "title": "Yokohama India passenger car tyre capacity",
+      "unit": "million tyres a year",
+      "items": [
+       [
+        "Earlier",
+        2.8
+       ],
+       [
+        "Current",
+        4.5
+       ],
+       [
+        "After 2028 expansion",
+        6.2
+       ]
+      ],
+      "note": "Company statements"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Construction progress at Vizag.",
+      "Export plans from Indian plants."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "jio-allianz-general-insurance-gets-irdai-approval-prepares-t-aa800",
+  "date": "2026-12-30",
+  "tag": "Strategy",
+  "title": "Jio Allianz wins licence to sell general insurance, becoming India's 30th non-life insurer",
+  "body": "IRDAI has granted a licence to Jio Allianz General Insurance, a 50:50 joint venture of Jio Financial Services and Germany's Allianz, to start general insurance business in India. It becomes the country's 30th general insurer. The licence lets Jio Financial move from selling others' policies as a broker to underwriting its own motor, health and property cover.",
+  "why": "Reliance's reach plus Allianz's insurance expertise could shake up a crowded market.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html",
+  "auto": true,
+  "orig": "Jio Allianz General Insurance gets IRDAI approval, prepares to enter India’s non-life insurance market",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The regulator approved the registration at its board meeting on 29 December. It was the fifth insurance registration IRDAI granted in 2026.",
+      "Jio Financial and Allianz already run a reinsurance joint venture approved earlier."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Distribution advantage: a large customer base lowers the cost of acquiring policyholders."
+     ],
+     "list": [
+      "Jio's digital reach suits simple, low-ticket policies.",
+      "Allianz brings underwriting and claims know-how.",
+      "Price competition in motor and health could intensify."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "India now has 30 general insurers, making it a crowded market for a new entrant."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "First product launches and pricing.",
+      "Distribution through Jio and Reliance Retail channels."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "upl-targets-200-mn-from-non-core-asset-sale-9d176",
+  "date": "2026-12-30",
+  "tag": "Strategy",
+  "title": "UPL plans to raise about $200 million by selling non-core businesses",
+  "body": "Agrochemicals major UPL expects about $200 million (around ₹1,880 crore) from selling non-core businesses. The units came with its $4.2 billion acquisition of Arysta LifeScience in 2019 and include profitable but non-core operations such as health and nutrition sciences and smaller industrial chemicals. The move is part of a wider restructuring of the group.",
+  "why": "Selling side businesses frees cash and focus for the core, a common move for groups carrying debt.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/upl-targets-200-mn-from-non-core-asset-sale/article71868298.ece",
+  "auto": true,
+  "orig": "UPL targets $200 mn from non-core asset sale",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "UPL is simplifying its portfolio to focus on crop protection and seeds. The Arysta deal made it one of the world's biggest crop protection companies but also added debt and unrelated units.",
+      "The agrochemical sector has faced weak prices and high inventories globally."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Portfolio pruning: keep what fits strategy, sell what others value more."
+     ],
+     "list": [
+      "Proceeds can reduce debt and interest costs.",
+      "Profitable but non-core units may fetch good prices.",
+      "A simpler group is easier for investors to value."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The planned $200 million is small next to the $4.2 billion paid for Arysta, but meaningful for debt reduction."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Buyers and valuations for the units.",
+      "UPL's debt levels in 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-n-5d4e9",
+  "date": "2026-12-30",
+  "tag": "Crisis",
+  "title": "Losses on every LPG cylinder hit ₹339 in November, up 78% since August",
+  "body": "State oil companies lost ₹339.40 on every 14.2 kg domestic LPG cylinder sold in November, the third straight monthly rise and 78% more than in August, the government told Parliament. Retail prices are held at ₹942 a cylinder in Delhi. Accumulated LPG under-recoveries exceed ₹74,000 crore, and BusinessLine reports the loss may reach about ₹370 in December.",
+  "why": "It shows how holding retail prices fixed shifts global cost shocks onto state oil companies.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece",
+  "auto": true,
+  "orig": "Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "International LPG prices have risen amid supply disruptions, but the government has kept domestic prices unchanged. The government has also asked companies to keep at least 30 days of LPG stock.",
+      "This adds to the funding gap that ratings agency CareEdge flagged for oil companies this week."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Regulated pricing: someone must absorb the gap between cost and price."
+     ],
+     "list": [
+      "Companies carry the loss unless the government compensates.",
+      "Borrowing rises to fund the shortfall.",
+      "Diversifying import sources reduces supply risk."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Accumulated under-recoveries above ₹74,000 crore are a large burden on oil company balance sheets."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Any government compensation package.",
+      "A possible LPG price increase."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "adaniconnex-bags-65-million-more-in-record-investment-year-f-9959a",
   "date": "2026-12-30",
   "tag": "Strategy",
@@ -10,19 +546,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/adaniconnex600croreccdfundingadanienterprisesedgeconnex8250crore-11798532483184.html",
-  "auto": true
- },
- {
-  "id": "consumer-companies-rethink-discounts-ahead-of-new-e-commerce-db6bf",
-  "date": "2026-12-30",
-  "tag": "Pricing",
-  "title": "Consumer companies rethink discounts ahead of new e-commerce rules",
-  "body": "Companies are revisiting promotional strategies and pricing systems as new e-commerce rules push brands towards greater transparency.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/consumer-companies-rethink-discounts-ahead-of-new-e-commerce-rules-11798526449539.html",
   "auto": true
  },
  {
@@ -52,19 +575,6 @@
   "auto": true
  },
  {
-  "id": "ndtv-profit-live-tv-watch-business-news-stock-market-live-0540c",
-  "date": "2026-12-30",
-  "tag": "Strategy",
-  "title": "NDTV Profit Live TV: Watch Business News & Stock Market Live",
-  "body": "NDTV Profit Live TV: Watch Business News & Stock Market Live",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "NDTV Profit",
-  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-  "auto": true
- },
- {
   "id": "autonomous-driving-tech-startup-minus-zero-shuts-down-amid-f-f6b4a",
   "date": "2026-12-30",
   "tag": "Strategy",
@@ -91,32 +601,6 @@
   "auto": true
  },
  {
-  "id": "aviation-duopoly-may-face-challenges-as-new-players-eye-entr-e911b",
-  "date": "2026-12-30",
-  "tag": "Market entry",
-  "title": "Aviation duopoly may face challenges as new players eye entry",
-  "body": "Aviation duopoly may face challenges as new players eye entry",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Financial Express",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORzVOdTNlOTQtMkxCem41ZkY0TDlVbTZvcGRHWUxwcXZUbGoyUE5neU1nNm5LeU9aYXY2T1NYRVBkM2JJMTNBeG9WWmR3UHBMazc1MHhSRnpuZ3MyLXBzU3BUQ2hBQXNpODNiOE9TZFVoMXVJYkRpaHMtQVpvc05qMFJ0N1BZMlFoeFI1emxLaTZkY3FCcmVaYjNhUG44aWdxSWZlMWN5WXhpdTN4RlZUU1kwUjRPT0E3R3V0cDUxVnZDVlgweHhuLTdB0gHQAUFVX3lxTE5UbnFOdXdzLXcwZkFncms3UFc4MTVGaHRQTms5Ym44M1I3SGRwV05BOFd3SFh3YVppamt5SnUxeFpMRXFEVm5mTXdpVnhhX0p1QXUtaUJsQjNvaTZHLUdwY0FTQkoyQW5lYnVuU1JjX2FadGdUREVHekhsbVFtZ2hDN3lTTS0wQVFWbExaVEg4emFKUWxLMjVOaXRQaGRNc3Mxd1BJSjBCMThWekE5NWt1N3FkNjJ4bWRGUVZzZ054RE9Jc3FKcU15UEdmbGFkdDc?oc=5",
-  "auto": true
- },
- {
-  "id": "indian-space-startups-scaled-new-funding-peak-in-2026-raised-db2d4",
-  "date": "2026-12-30",
-  "tag": "Strategy",
-  "title": "Indian space startups scaled new funding peak in 2026, raised $350 mn",
-  "body": "Indian space startups scaled new funding peak in 2026, raised $350 mn",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Business Standard",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRWhuVm9pV3JEMk54b2N6M0FGXzNWYmY2R3pBZGV0WkZBMGl5VjhQN2dQSVE4am9mcW9CMjdkb242aTNBZHJ0NnRzaWo1eXM5b3VhNDAxYXBzUjVJQ3VCSFdvSFlWYkRLdWxWRElLSzFtanFKNExxWXpKdzdHYlBJbFpsbkxpUUg2UnZ1al8xZkZVVzlRcUFBQVBMdUUxdjV4UnA4X3U2OGMwQXQ1Q0E3NDlwYXNxcHFxU1JvM0NOdjFsR1pSbUpwZnVMOVVXclZrNGRUMmkyZkppd9IB3wFBVV95cUxQX25HSW45U2VvVHNhZEE0VlBkWDZFZndoZWNUYTJGeFBHRTdBc0tUNGcwRzAyXzY5akJDYzJZQ2pqSmVKU1lHclp3TUxKUEswNVo1dGExT3RDX012d3ozU1Q1R0xMZFJVbm5BRTBra0REVnlabVZPZXBuSnhjU19wMVhLbGhHRmV3U3hXLTUyaHgzZ2VzVFdpTnJFOXB2dXhIcW96X1B0Y1BmRmhhY3Zod3R4bTFLajl5MmNzRTdaUWJ1RTRaY2drWThjUzNsa1VnRDZEcWFsOUx5YkY1WTA4?oc=5",
-  "auto": true
- },
- {
   "id": "reliance-s-new-strategy-leader-has-21-years-of-army-experien-4224a",
   "date": "2026-12-30",
   "tag": "Strategy",
@@ -127,32 +611,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/people/reliances-new-strategy-leader-has-21-years-of-army-experience-who-is-colonel-ashutosh-sharma-11798554896853.html",
-  "auto": true
- },
- {
-  "id": "coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-c-ec2b4",
-  "date": "2026-12-30",
-  "tag": "Strategy",
-  "title": "Coca-Cola India posts 15% decline in FY26 net profit to ₹524 crore",
-  "body": "Revenue declined as India’s beverage industry faced a tough year: weak summer demand, early monsoon, and rising competition from regional makers",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/coca-cola-india-posts-15-decline-in-fy26-net-profit-to-524-crore/article71869060.ece",
-  "auto": true
- },
- {
-  "id": "yokohama-to-invest-1-000-crore-in-vizag-to-expand-passenger-43d3a",
-  "date": "2026-12-30",
-  "tag": "Market entry",
-  "title": "Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyre factory",
-  "body": "The new production line, scheduled to commence operations in the third quarter of 2028, will add 1.7 million tyres annually",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/yokohama-to-invest-1000-crore-in-vizag-to-expand-passenger-car-tyres-factory/article71868373.ece",
   "auto": true
  },
  {
@@ -208,32 +666,6 @@
   "auto": true
  },
  {
-  "id": "jio-allianz-general-insurance-gets-irdai-approval-prepares-t-aa800",
-  "date": "2026-12-30",
-  "tag": "Market entry",
-  "title": "Jio Allianz General Insurance gets IRDAI approval, prepares to enter India’s non-life insurance market",
-  "body": "The General insurance covers non-life insurance products, including motor, property and travel insurance, offering financial protection to individuals and businesses against various risks.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/jio-allianz-general-insurance-gets-irdai-approval-prepares-to-enter-india-s-non-life-insurance-market-11798553373609.html",
-  "auto": true
- },
- {
-  "id": "upl-targets-200-mn-from-non-core-asset-sale-9d176",
-  "date": "2026-12-30",
-  "tag": "M&A",
-  "title": "UPL targets $200 mn from non-core asset sale",
-  "body": "Proposed divestment would involve businesses acquired as part of $4.2-billion acquisition of Arysta LifeScience in 2019",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/upl-targets-200-mn-from-non-core-asset-sale/article71868298.ece",
-  "auto": true
- },
- {
   "id": "gland-pharma-to-acquire-19-9-stake-in-singapore-s-jtw-therap-86fd8",
   "date": "2026-12-30",
   "tag": "M&A",
@@ -273,19 +705,6 @@
   "auto": true
  },
  {
-  "id": "india-s-data-centre-capacity-to-double-to-3-9-gw-by-2029-att-0ad80",
-  "date": "2026-12-30",
-  "tag": "Operations",
-  "title": "India's data centre capacity to double to 3.9 GW by 2029, attract Rs 1.7 lakh crore investment",
-  "body": "A fast-growing digital economy is set to reshape India's data centre map: operating capacity could exceed 3.9 GW by March 2029, more than twice today's level. ICRA sees Rs 1.6-1.7 lakh crore of investment ahead, with Hyderabad climbing to second among major hubs. Mumbai remains…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/indias-data-centre-capacity-to-double-to-3-9-gw-by-2029-attract-rs-1-7-lakh-crore-investment/articleshow/137137227.cms",
-  "auto": true
- },
- {
   "id": "trade-deal-to-lift-himadri-speciality-s-us-export-volumes-by-66ceb",
   "date": "2026-12-30",
   "tag": "Pricing",
@@ -296,19 +715,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/trade-deal-to-lift-himadri-specialitys-us-export-volumes-by-15-20-on-tariff-certainty-says-cmd/article71868227.ece",
-  "auto": true
- },
- {
-  "id": "tonbo-imaging-india-ltd-share-price-live-today-2dce9",
-  "date": "2026-12-30",
-  "tag": "Pricing",
-  "title": "Tonbo Imaging India Ltd. Share Price Live Today",
-  "body": "Tonbo Imaging India Ltd. Share Price Live Today",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWlIZWZNQ1RXaVNtRHFMSVZYY0pVNkhJN0ZnYXJtU29kTjIteFFBQ2JqM0FYd0dqeDFORExUdWE2WUg3VUUzaDk1TDBrOFk4NlpSZ0gtWjB2RVAyREc0SGFiVVQyRDhrbW5YX19Ya3ZrQV9TMl95emVFTjhuTlk5VFBjS3c3NXNiOEE?oc=5",
   "auto": true
  },
  {
@@ -335,19 +741,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/consumer-demand-to-expand-beyond-protein-to-fibre-vitamins-and-minerals-cavinkare-cmd/article71868218.ece",
-  "auto": true
- },
- {
-  "id": "monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-n-5d4e9",
-  "date": "2026-12-30",
-  "tag": "Pricing",
-  "title": "Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026",
-  "body": "Elevated Saudi contract prices and winter demand are adding to the burden on oil marketing companies, which sell domestic LPG cylinders below market-determined rates",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece",
   "auto": true
  },
  {
