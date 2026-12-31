@@ -1,5 +1,541 @@
 [
  {
+  "id": "cost-disadvantage-threatens-india-s-battery-manufacturing-am-08f59",
+  "date": "2026-12-31",
+  "tag": "Strategy",
+  "title": "India's battery makers face an 18–61% cost gap with China, threatening the cell-making push",
+  "body": "Indian makers of battery components face costs 18% to 61% higher than landed Chinese prices, a Ministry of Heavy Industries study finds, and building a cell plant costs about 20% more per GWh. Of 40 GWh awarded under the ₹18,100 crore battery PLI scheme, only 1.4 GWh is running. Materials make up about 76% of a cell's cost, so the gap matters.",
+  "why": "Without a competitive supply chain, subsidies alone cannot make Indian battery cells cheaper than imports.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
+  "auto": true,
+  "orig": "Cost disadvantage threatens India’s battery manufacturing ambitions",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The study compared Indian production costs for cathodes, anodes, electrolytes, separators and copper foil with Chinese prices. Synthetic graphite anodes showed the widest gap and NMC cathodes the narrowest.",
+      "India has no domestic separator or copper foil capacity yet, and local value addition in cells remains below the 60% the PLI scheme requires."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Supply-chain depth: assembly is easy to copy, upstream materials are not."
+     ],
+     "list": [
+      "China's scale and integrated mineral refining keep its costs low.",
+      "Higher capex per GWh raises the price Indian cells must charge.",
+      "Policy options include component PLIs, tariffs and joint ventures."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The cost gap varies widely across key materials."
+     ],
+     "bars": {
+      "title": "Indian cost disadvantage vs landed Chinese price",
+      "unit": "%",
+      "items": [
+       [
+        "Synthetic graphite anode",
+        61
+       ],
+       [
+        "Natural graphite anode",
+        51
+       ],
+       [
+        "LFP cathode",
+        47
+       ],
+       [
+        "NMC cathode",
+        18
+       ]
+      ],
+      "note": "Ministry of Heavy Industries study, Oct 2026"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Commissioning of awarded PLI capacity.",
+      "A component-level incentive scheme."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "India wants to make its own EV batteries. A government study shows how far it is from matching China on cost.",
+   "sections": [
+    {
+     "h": "The gap",
+     "p": [
+      "A study by the Ministry of Heavy Industries finds that Indian manufacturers of advanced chemistry cell (ACC) components face costs 18% to 61% higher than the landed price of Chinese equivalents. The widest gap is in synthetic graphite anodes (61%), followed by natural graphite anodes (51%) and LFP cathode materials (47%). NMC cathodes show the smallest gap, at 18%. Separately, the capital cost of setting up a gigawatt-hour of cell capacity is about 20% higher in India: for every ₹100 an Indian firm spends, a Chinese rival needs about ₹83."
+     ]
+    },
+    {
+     "h": "Why it matters",
+     "p": [
+      "Battery materials and components make up about 76% of the cost of a lithium-ion cell. So even an efficient Indian cell factory will struggle to compete if it buys costly local materials or relies on imports. India also has no domestic separator or copper foil capacity yet, and local value addition in cells remains below the 60% threshold the PLI scheme demands."
+     ]
+    },
+    {
+     "h": "The PLI scorecard",
+     "p": [
+      "The ₹18,100 crore PLI scheme for ACC batteries targets 50 GWh of capacity. The government says 40 GWh has been awarded to four companies, but only 1.4 GWh is operational so far. Meanwhile, a government report projects India's annual battery demand at about 92 GWh in 2027, from electric vehicles and grid storage. Most of that demand is currently met by imports, mainly from China."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "This is a classic value-chain problem. Cell assembly is the visible final step, but most of the cost and know-how sits upstream in refined minerals and active materials, where China has built scale over two decades. A consultant would map the cost stack, identify where India can realistically compete, and sequence investments.",
+      "Options include incentives for components rather than just cells, long-term supply deals for minerals, joint ventures that bring in process technology, and targeted tariffs to protect early capacity. Each choice has a trade-off: protection raises EV prices for consumers, while openness keeps India dependent on imports."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For automakers, battery cost decides EV prices and margins. For policymakers, the study suggests that supporting cells alone is not enough. For students, it is a clear example of why industrial policy must look at the whole supply chain, not just the final product."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "ACC",
+     "Advanced chemistry cell: newer battery technologies, mainly lithium-ion, covered by India's PLI scheme."
+    ],
+    [
+     "PLI",
+     "Production-linked incentive: government payments tied to how much a company produces."
+    ],
+    [
+     "Cathode/anode",
+     "The two electrodes in a battery cell; their materials drive much of its cost."
+    ],
+    [
+     "Landed price",
+     "Price of an imported good including freight, insurance and duties."
+    ]
+   ],
+   "sources": [
+    [
+     "pv magazine India: Battery component makers face up to 61% cost disadvantage",
+     "http://www.pv-magazine-india.com/2026/11/03/indian-battery-component-makers-face-up-to-61-cost-disadvantage-against-chinese-benchmarks-study-finds/"
+    ],
+    [
+     "Nation Press: 40 GWh awarded, 1.4 GWh live",
+     "https://www.nationpress.com/national/indias-battery-push-40-gwh-awarded-14-gwh-live"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-c3884",
+  "date": "2026-12-31",
+  "tag": "Strategy",
+  "title": "Ex-Infosys intern's Hugging Face heads to Nvidia in a $12.9 billion deal",
+  "body": "Hugging Face co-founder Julien Chaumond began his career in 2006 with an internship at Infosys in Bengaluru. Now the open-source AI platform he co-founded has agreed to be acquired by Nvidia for about $12.93 billion, announced in September. That is nearly three times its $4.5 billion valuation in 2023. The deal faces scrutiny from US and EU regulators.",
+  "why": "Owning the main hub for open AI models gives Nvidia influence well beyond chips.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
+  "auto": true,
+  "orig": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Nvidia's filing shows about $11.9 billion goes to Hugging Face shareholders, with up to $1 billion for employee retention. All three co-founders will join Nvidia.",
+      "Nvidia has promised Hugging Face will stay open and multi-cloud, so using it will not require Nvidia chips."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Ecosystem strategy: control the platform where developers gather."
+     ],
+     "list": [
+      "Developer loyalty can steer future chip demand.",
+      "Neutrality promises are key to keeping users and regulators onside.",
+      "Retention bonuses protect the value of acquired talent."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Hugging Face's value has risen sharply in three years."
+     ],
+     "bars": {
+      "title": "Hugging Face valuation",
+      "unit": "$ billion",
+      "items": [
+       [
+        "2023 funding round",
+        4.5
+       ],
+       [
+        "Early talks with Nvidia",
+        7
+       ],
+       [
+        "Agreed deal",
+        12.93
+       ]
+      ],
+      "note": "Nvidia filing, media reports"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "US and EU regulatory decisions.",
+      "Any change to Hugging Face's openness."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "real-estate-2026-review-property-prices-rise-8-across-top-7-763ca",
+  "date": "2026-12-31",
+  "tag": "Strategy",
+  "title": "Home prices rose 7–8% in 2026 as luxury homes drove the market",
+  "body": "Residential prices across India's top seven cities rose about 7–8% in 2026, Anarock data show, outperforming volatile gold and equities. But growth was concentrated at the top: more than 40% of homes sold in the first nine months cost over ₹1.5 crore. Affordable and mid-income housing struggled, while Grade A offices and warehousing were strong.",
+  "why": "A market led by premium buyers can show healthy averages while first-time buyers are priced out.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/real-estate/real-estate-2026-review-property-prices-rise-8-across-top-7-cities-launches-jump-17-whats-in-store-for-2027-11798637834617.html",
+  "auto": true,
+  "orig": "Real estate 2026 review: Property prices rise 8% across top 7 cities, launches jump 17%; what's in store for 2027?",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Developers have shifted launches toward premium projects, where margins are higher and buyers less sensitive to interest rates.",
+      "Office demand from global capability centres and warehousing for manufacturing and e-commerce supported commercial real estate."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Market segmentation: averages hide very different segments."
+     ],
+     "list": [
+      "Premium housing benefits from wealth gains and NRI demand.",
+      "Affordable housing faces land and construction cost pressure.",
+      "Commercial assets attract institutional investors and REITs."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Homes above ₹1.5 crore made up over 40% of sales in January–September 2026."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Affordable housing incentives in the Budget.",
+      "Interest rate changes in 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "rbi-flags-rising-rollover-risks-as-the-financial-system-gets-7fe59",
+  "date": "2026-12-31",
+  "tag": "Strategy",
+  "title": "RBI says bad loans are at multi-decade lows but flags rollover, AI and gold-loan risks",
+  "body": "The RBI's Financial Stability Report says banks' gross NPA ratio fell to 1.6% in September 2026, a multi-decade low, and stress tests see it staying there through March 2028 in the base case. But it warns of rising rollover risk as the financial system becomes more interconnected, AI-driven cyber threats and stress in gold loans. One bank could fall short of capital under severe stress.",
+  "why": "A clean banking system today does not remove risks from interconnected funding and new technology.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/rbi-flags-rising-rollover-risks-as-the-financial-system-gets-more-interconnected-11798632265838.html",
+  "auto": true,
+  "orig": "RBI flags rising rollover risks as the financial system gets more interconnected",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Rollover risk is the danger that borrowers cannot refinance maturing debt. Growing links between banks, NBFCs and markets mean stress can spread quickly.",
+      "Geopolitical tensions, high energy prices and slower growth could weigh on asset quality."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Systemic risk: individual strength does not guarantee system stability."
+     ],
+     "list": [
+      "NBFC dependence on bank funding concentrates risk.",
+      "Cyber resilience is now a financial stability issue.",
+      "Collateral-backed loans face stress when prices fall."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Bad loans have fallen and are projected to stay low in the base case."
+     ],
+     "line": {
+      "title": "Banks' gross NPA ratio",
+      "unit": "%",
+      "points": [
+       [
+        "Mar 2026",
+        1.8
+       ],
+       [
+        "Sep 2026",
+        1.6
+       ],
+       [
+        "Mar 2028 (baseline projection)",
+        1.6
+       ]
+      ],
+      "note": "RBI Financial Stability Report"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Gold-loan asset quality.",
+      "New RBI measures on NBFC funding."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-61215",
+  "date": "2026-12-31",
+  "tag": "Operations",
+  "title": "Dixon scraps display JV with China's HKC and will go it alone",
+  "body": "Dixon Technologies has ended its planned 74:26 joint venture with HKC Overseas, an affiliate of China's HKC Corporation, to make display modules in India. Conditions for the deal were not met by the deadline. Dixon will continue through its wholly owned unit, Dixon Display Technologies, using existing facilities, and says there is no financial impact. Its shares fell sharply.",
+  "why": "Partnerships with Chinese firms can bring technology but face approval and execution risks.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-overseas/article71872396.ece",
+  "auto": true,
+  "orig": "Dixon terminates display unit JV pact with Chinese firm HKC Overseas",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The agreement was signed in August 2025, with HKC to take 26% of the display unit. Brokerages flagged risks around technology access, customer approvals and possible delays.",
+      "Display modules are a key part of phones, TVs and laptops, and a target of India's component push."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Make vs partner: going solo keeps control but loses a partner's know-how."
+     ],
+     "list": [
+      "Customer qualification can take months without a proven partner.",
+      "Dixon may seek other technology partners.",
+      "Policy on Chinese investment shapes deal outcomes."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Dixon shares fell about 6–10% after the announcement."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "New technology partnerships for displays.",
+      "Display module volumes in 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "yes-bank-approves-smbc-deal-to-hike-stake-to-62-through-rs-7-4d77f",
+  "date": "2026-12-31",
+  "tag": "Strategy",
+  "title": "Yes Bank board clears SMBC deal: ₹53,180 crore of fresh equity for a 62% stake",
+  "body": "Yes Bank's board has approved Japan's SMBC investing up to ₹53,180 crore in new shares at ₹22.10 each, lifting its stake from 24.9% to a target of 62%. SMBC will also merge its four Indian branches into Yes Bank and make an open offer at the same price. The total deal is valued at up to ₹69,928 crore. Shareholders vote on 23 January.",
+  "why": "The terms are now concrete, setting up the largest equity investment ever in an Indian financial institution.",
+  "image": "",
+  "credit": "",
+  "source": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRFB0ckJBdzI1WVpoemdqdHJQZlVkMzA3UGI0MXFmUEE4SmpXRUJyeDBRNmpjOHdvaEp0S1FiU2Y3VDJVSGRFZWIzTXVEaHQwZjlqa1FrM19UeUFoNHRWLWdPTDBIT2dKeFNSUUg1WmdGNXUxR0x3WTRDZU54Y1pJeVA1aGU3elF2Q0dRRFVMemtWYnUyaUc4OFM1V1dFaWd3ajRkWFRZVXQ2R0JSaXg2Skc2RWVDdkM2dlNTa1NxT2hvdC1FdVhFVm13eUNrSnExUm8tOElmajZodmVTMHdtbF9SdjhaRXI0NjBzZWZ5eDRsbF8tSUFtbdIB_gFBVV95cUxNY0k5Y2Vrc1lmY3ZMY1RHX2pqcU9QUGJuVUVGZ1k5dTYwMGVyc0RHTHJVdVhOSVpPRUpPYzkySGREMFBJWk41Q0lIUkNMVjB1M2lnZG5KU0x4bGdjOGRDcHpNejRnY0NkaW1xWV9aTHhhRjhMY2N5XzlvR0k1bWZFNDh6VFpOM0VDWndIamhOQy1NdTIzLVJSNjd2NWlPWS1QSHRhWmtTMHdubWMxTmRWNmhQODlkZVRaRHFIYXo2QVFYbUV1TkprVEhvMnFGVzZsTUQ1aUxSY2Z0WDc2RnNCV09ydk4tekwyb1J5c3JaTm5fNFF1UGxlSUlpaDBFdw?oc=5",
+  "auto": true,
+  "orig": "Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "SMBC will become Yes Bank's promoter, while the bank stays listed. Its branches in Delhi, Mumbai, Chennai and Bengaluru will be folded in; its GIFT City unit stays separate.",
+      "Reports say SMBC's voting rights would be capped at 26% even if its stake rises further. RBI and other approvals are still needed."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Deal structuring: combining fresh capital, a branch merger and an open offer."
+     ],
+     "list": [
+      "New equity strengthens Yes Bank's capital for growth.",
+      "Merging branches brings SMBC's corporate clients into Yes Bank.",
+      "The ₹22.10 price sets a floor for minority shareholders."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "SMBC's stake would rise in three steps from its first purchase."
+     ],
+     "bars": {
+      "title": "SMBC's stake in Yes Bank",
+      "unit": "%",
+      "items": [
+       [
+        "Sep 2025",
+        20
+       ],
+       [
+        "Now",
+        24.9
+       ],
+       [
+        "Target",
+        62
+       ]
+      ],
+      "note": "Company filings"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "The 23 January shareholder vote.",
+      "RBI approval and open-offer timing."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "air-ayodhya-eyes-march-2027-launch-plans-50-aircraft-fleet-i-25a01",
+  "date": "2026-12-31",
+  "tag": "Strategy",
+  "title": "Air Ayodhya plans March 2027 take-off with small planes on religious tourism routes",
+  "body": "Air Ayodhya, backed by Megamax Group, plans to start flights by March 2027, subject to approvals, connecting religious destinations such as Ayodhya, Varanasi and Gaya on Ramayana and Buddhist circuits. It will begin with seven small aircraft, two Cessna Grand Caravans and five SkyCouriers, and aims for about 50 aircraft within ten years, investing around ₹500 crore over five years.",
+  "why": "Niche regional airlines test whether pilgrimage demand can support low-capacity routes.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-ayodhya-eyes-march-2027-launch-plans-50-aircraft-fleet-in-10-years-targets-ramayana-buddhist-circuits/articleshow/137165611.cms",
+  "auto": true,
+  "orig": "Air Ayodhya eyes March 2027 launch, plans 50-aircraft fleet in 10 years; targets Ramayana, Buddhist circuits",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The airline plans three phases: nine-seat planes first, then 19-seat aircraft, and later 50–70 seat ATR or Embraer jets. It wants partnerships with bigger airlines for last-mile links.",
+      "It joins several newcomers as the government considers easing entry rules for new airlines."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Niche positioning: serve routes big airlines ignore."
+     ],
+     "list": [
+      "Small aircraft suit thin routes and short runways.",
+      "Pilgrimage demand is seasonal and festival-driven.",
+      "Regional connectivity subsidies can support early economics."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "A Cessna Grand Caravan costs about $4 million, far less than a jet."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "DGCA approvals and first routes.",
+      "Load factors in the first year."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "india-opens-path-to-tata-listing-vote-by-easing-curbs-on-tru-407a6",
+  "date": "2026-12-31",
+  "tag": "Crisis",
+  "title": "Charity regulator eases curbs on Sir Ratan Tata Trust, opening a path to the Tata Sons listing vote",
+  "body": "Maharashtra's Charity Commissioner has partly lifted restrictions placed on the Sir Ratan Tata Trust in May, allowing it to meet to appoint three new trustees by 15 January and bring its strength to six. This could unlock shareholder votes at Tata Sons on whether to list and on the chairman's future. Legal experts note the regulator's powers over the trust are limited.",
+  "why": "Unblocking the trust's decisions could finally settle the chairman and listing questions for India's biggest group.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/markets/india-opens-path-to-tata-listing-vote-by-easing-curbs-on-trusts/article71871929.ece",
+  "auto": true,
+  "orig": "India opens path to Tata listing vote by easing curbs on trusts",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "A corrigendum on 29 December relaxed the curbs only for appointing trustees and complying with the regulator's 28 December directions. The regulator has also sought records of the meeting that made Noel Tata's son a trustee.",
+      "Some trustees have publicly backed listing Tata Sons and keeping N Chandrasekaran as chairman."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Governance repair: restore decision-making capacity before tackling strategy."
+     ],
+     "list": [
+      "New trustees could change the balance on key votes.",
+      "The RBI listing requirement adds external pressure.",
+      "Shapoorji Pallonji, an 18.4% shareholder, wants a listing."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The two main trusts hold 51.54% of Tata Sons, so their votes decide most resolutions."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Trustee appointments by 15 January.",
+      "The 21 January court hearing."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "home-centre-targets-double-digit-growth-bets-on-store-expans-18298",
   "date": "2026-12-31",
   "tag": "Market entry",
@@ -49,32 +585,6 @@
   "credit": "",
   "source": "Livemint",
   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjhjQmpyMjR0ZVBoMXhXNmhkUTlES3NNZnhFaWI2ajVLbXVhN29wcm5wSjdoc0NGLWx3ZDU4dDRXTHozTUlXRDY3MjFvSjM3QjNfNVBhUTB4UUdYSGJieU15OHQxUHNUNk5fSVZrVzJ1MGZXRjZSOTJ0d1MyMXY4blhONFFXWDVHemZGVklxNUl5RU9sd3FVYmhoX2tEVzk2SkR2ZW5SUHNzYUh3SVI2a2VSQU5LN0RsbWlJRGpTR3dOdkc3Q09sUHUxOGVHRGlScFlIRDlBcW8wR1Y5cWNsZ0lyanZXdw?oc=5",
-  "auto": true
- },
- {
-  "id": "from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-c3884",
-  "date": "2026-12-31",
-  "tag": "M&A",
-  "title": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
-  "body": "Hugging Face co-founder Julien Chaumond once interned at Infosys in Bengaluru. Now his AI startup is set for a $12.9 billion Nvidia acquisition.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html",
-  "auto": true
- },
- {
-  "id": "yes-bank-smbc-deal-what-investors-need-to-know-d9fbe",
-  "date": "2026-12-31",
-  "tag": "M&A",
-  "title": "Yes Bank-SMBC deal: What investors need to know",
-  "body": "Sumitomo Mitsui Banking Corporation (SMBC) of Japan’s Sumitomo Mitsui Financial Group expects to become Yes Bank’s promoter with a majority stake",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/yes-bank-smbc-deal-what-investors-need-to-know/article71873724.ece",
   "auto": true
  },
  {
@@ -169,19 +679,6 @@
   "auto": true
  },
  {
-  "id": "real-estate-2026-review-property-prices-rise-8-across-top-7-763ca",
-  "date": "2026-12-31",
-  "tag": "Pricing",
-  "title": "Real estate 2026 review: Property prices rise 8% across top 7 cities, launches jump 17%; what's in store for 2027?",
-  "body": "According to Anarock Research, property prices across the top seven cities rose 7-8% this year, while sales edged up about 2% in the first nine months 2026.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/real-estate/real-estate-2026-review-property-prices-rise-8-across-top-7-cities-launches-jump-17-whats-in-store-for-2027-11798637834617.html",
-  "auto": true
- },
- {
   "id": "regulator-seeks-full-records-of-meeting-that-made-noel-tata-9cf64",
   "date": "2026-12-31",
   "tag": "Strategy",
@@ -208,19 +705,6 @@
   "auto": true
  },
  {
-  "id": "rbi-flags-rising-rollover-risks-as-the-financial-system-gets-7fe59",
-  "date": "2026-12-31",
-  "tag": "Strategy",
-  "title": "RBI flags rising rollover risks as the financial system gets more interconnected",
-  "body": "RBI calls for closer monitoring of rollover gaps, funding concentration and funding-liquidity stress across financial entities to identify emerging vulnerabilities",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/rbi-flags-rising-rollover-risks-as-the-financial-system-gets-more-interconnected-11798632265838.html",
-  "auto": true
- },
- {
   "id": "what-is-physicswallah-building-in-noida-on-a-19-acre-plot-in-205f9",
   "date": "2026-12-31",
   "tag": "Market entry",
@@ -231,45 +715,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html",
-  "auto": true
- },
- {
-  "id": "air-ayodhya-targets-march-2027-launch-plans-flights-to-ayodh-f2967",
-  "date": "2026-12-31",
-  "tag": "Market entry",
-  "title": "Air Ayodhya targets March 2027 launch; plans flights to Ayodhya, Varanasi, Gaya and other religious destinations",
-  "body": "Megamax Group Chairman and Managing Director Rajesh Singh outlined the airline’s strategic roadmap, emphasizing its intent to bridge critical connectivity gaps along India’s major spiritual itineraries, including the Ramayana and Buddhist circuits.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/air-ayodhya-targets-march-2027-launch-plans-flights-to-ayodhya-varanasi-gaya-and-other-religious-destinations-11798628683629.html",
-  "auto": true
- },
- {
-  "id": "dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-61215",
-  "date": "2026-12-31",
-  "tag": "M&A",
-  "title": "Dixon terminates display unit JV pact with Chinese firm HKC Overseas",
-  "body": "In August 2025, Dixon had signed the SSHA with HKC Corporation to form a joint venture for manufacturing of electronic displays under a joint venture named Dixon Display Technologies LTD",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-overseas/article71872396.ece",
-  "auto": true
- },
- {
-  "id": "japan-s-sumitomo-mitsui-banking-corporation-to-acquire-62-st-28e61",
-  "date": "2026-12-31",
-  "tag": "M&A",
-  "title": "Japan’s Sumitomo Mitsui Banking Corporation to acquire 62% stake in YES Bank",
-  "body": "Japan’s Sumitomo Mitsui Banking Corporation to acquire 62% stake in YES Bank",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Fortune India",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3dEVVhvY0I3RVBZNG5FLWlmZnJaT0JCdGlCY2UxQk5oTDRSV0ZlZUNDLTdHZzhOZk43dm1sRVVtMTJxWTZ2cWpLSEJEbGlSTFNvVHhEYXI1aHU3cmd6Q3NKRXBpV3QwUDdWNnZlNDhRNHh4emh2RlFHUEdPakRlTTcyWXYxdS1jU2RIcFpRZmlodmZJaERabjJjR3JmRFllbDhXRS1ibTNCYXU0cVptOGk5cGs5dnJpRm1sRjlxMXViTjhQT0JMUFNWa0dXNWJl0gHeAUFVX3lxTE94R09ZdWhROXpIbmJDYkpPdDlEcDdKWWYyVmVUZ0pXWElONWx6LWEzQ1BsVnNKOGF4OTJBcUZ5TEwyUkRWSGViUFEtMGlKQzNnZ1U5dV9PVHVjM1dTSlc1TjFwcmo0UXFzS1ZVMnRFT1Ezd3hGRzBzdU9rbjNWeEFyaDJpR084Mlp4bVpFb2k5U3liY2VZb0N1b2NJSmFwMGJlcVUyVk5ub21vRWVrRUJlSWdUdnUtODF5TjBZdnpSSVlUQThpWmFBYzQwUGk4Vll3THZsTkhiWU93OVp4UQ?oc=5",
   "auto": true
  },
  {
@@ -286,19 +731,6 @@
   "auto": true
  },
  {
-  "id": "yes-bank-approves-smbc-deal-to-hike-stake-to-62-through-rs-7-4d77f",
-  "date": "2026-12-31",
-  "tag": "M&A",
-  "title": "Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment",
-  "body": "Yes Bank approves SMBC deal to hike stake to 62% through Rs 70k crore investment",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRFB0ckJBdzI1WVpoemdqdHJQZlVkMzA3UGI0MXFmUEE4SmpXRUJyeDBRNmpjOHdvaEp0S1FiU2Y3VDJVSGRFZWIzTXVEaHQwZjlqa1FrM19UeUFoNHRWLWdPTDBIT2dKeFNSUUg1WmdGNXUxR0x3WTRDZU54Y1pJeVA1aGU3elF2Q0dRRFVMemtWYnUyaUc4OFM1V1dFaWd3ajRkWFRZVXQ2R0JSaXg2Skc2RWVDdkM2dlNTa1NxT2hvdC1FdVhFVm13eUNrSnExUm8tOElmajZodmVTMHdtbF9SdjhaRXI0NjBzZWZ5eDRsbF8tSUFtbdIB_gFBVV95cUxNY0k5Y2Vrc1lmY3ZMY1RHX2pqcU9QUGJuVUVGZ1k5dTYwMGVyc0RHTHJVdVhOSVpPRUpPYzkySGREMFBJWk41Q0lIUkNMVjB1M2lnZG5KU0x4bGdjOGRDcHpNejRnY0NkaW1xWV9aTHhhRjhMY2N5XzlvR0k1bWZFNDh6VFpOM0VDWndIamhOQy1NdTIzLVJSNjd2NWlPWS1QSHRhWmtTMHdubWMxTmRWNmhQODlkZVRaRHFIYXo2QVFYbUV1TkprVEhvMnFGVzZsTUQ1aUxSY2Z0WDc2RnNCV09ydk4tekwyb1J5c3JaTm5fNFF1UGxlSUlpaDBFdw?oc=5",
-  "auto": true
- },
- {
   "id": "gold-faces-two-way-risk-in-2027-could-decline-15-or-gain-20-275e4",
   "date": "2026-12-31",
   "tag": "Pricing",
@@ -309,71 +741,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-or-gain-20-world-gold-council/articleshow/137167363.cms",
-  "auto": true
- },
- {
-  "id": "foodlink-f-b-holdings-india-ltd-share-price-live-today-87020",
-  "date": "2026-12-31",
-  "tag": "Pricing",
-  "title": "Foodlink F&B Holdings (India) Ltd. Share Price Live Today",
-  "body": "Foodlink F&B Holdings (India) Ltd. Share Price Live Today",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "CNBC TV18",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1JyOV9SZFhGU3E1TnE3WkktTXV6ZHhpMmlFRWJtT05vUlM5aHpZQU1Qa1BLd3dxbGczN0UzZ1o4VS1GOFdXMTBqSVVXM0lucElnTGZnNThOMzM5WVVDd0k5c1AxWTh5Y253ZGk4d0s3N09VVnBiVENjWURSUDJMOV9NR05Zd2lzbW4ydEMzb0ZuaWM?oc=5",
-  "auto": true
- },
- {
-  "id": "air-ayodhya-eyes-march-2027-launch-plans-50-aircraft-fleet-i-25a01",
-  "date": "2026-12-31",
-  "tag": "Market entry",
-  "title": "Air Ayodhya eyes March 2027 launch, plans 50-aircraft fleet in 10 years; targets Ramayana, Buddhist circuits",
-  "body": "Regional airline venture Air Ayodhya is targeting the launch of its operations by March 2027, with plans to build a fleet of around 50 aircraft over the next decade and establish itself as a major player in India's regional aviation connectivity market, Megamax Group Chairman…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-ayodhya-eyes-march-2027-launch-plans-50-aircraft-fleet-in-10-years-targets-ramayana-buddhist-circuits/articleshow/137165611.cms",
-  "auto": true
- },
- {
-  "id": "india-opens-path-to-tata-listing-vote-by-easing-curbs-on-tru-407a6",
-  "date": "2026-12-31",
-  "tag": "Market entry",
-  "title": "India opens path to Tata listing vote by easing curbs on trusts",
-  "body": "Maharashtra Charity Commissioner Amogh Kaloti allows the Sir Ratan Tata Trust, one of two principal trusts that together own a majority of Tata Sons, to appoint three new trustees by Jan. 15",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/markets/india-opens-path-to-tata-listing-vote-by-easing-curbs-on-trusts/article71871929.ece",
-  "auto": true
- },
- {
-  "id": "kaynes-technology-share-price-crashes-10-to-52-week-low-stoc-2d6bc",
-  "date": "2026-12-31",
-  "tag": "Pricing",
-  "title": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
-  "body": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQnB4Vkc1THh1eEprdjZOekVYMXd3dGRUY20wTzFjS2Q2enYzdFg5LXNqQkN4c0o2c0tIQlh4YllCLUpKZlVrRzlMRllSV1RWaHNaa1lrN3BDNzQwT2x6cXhuOGF0UF9pSWlWaDhTSUhidTkxTFRHY3N2WGl3T0ptcG5YaXRaTndRNnNCSGZoZ2hCcnJ2Q2hqbkVRb2JPV3I3U2xZMVBUZDBCSDRaZ0dSeEpYckRnMDVzd0pSZEhHOFdENHdSLWlDbkdib05BTHV5cVM4c2diUFN5NUpFbjVDQlBuQmhBaWZKNjF6SWl6R0xWN0wyU0wwMFVyWlpydlJBMDhwT3ZR0gGLAkFVX3lxTE5KQkZRR3NDVjdqT1ZCQXRuNkZ0MWpfWms4T0hPa2JBNjkyZnZ1bWVIbFFFSk1idGZFYzBqWjdQdVlPRnhtc3MxT2FnRC1NRXJzZFdPdjgzT0tuM2tDMS10a0h6QzdmUlRGSkNWME5DakxrVTlwRlpWTERONTZQUFIydmxOVlc4VTdSN2hyNXFJNHlKemMtOXQtalpVT3NXTy1nSVVHVGtGOVNMOHpQVHRZajJTeHJSRzRNSmNNN2l1OVpaakdPeURCUmxmWVpPVmgwZVZMRnAyN25vSXlEQ1VMMEFpRnl3a1puQkx0THdhVHV0R1MySi1PcnVMVDJoLU1VM2FIT1c0TWJpMA?oc=5",
-  "auto": true
- },
- {
-  "id": "cost-disadvantage-threatens-india-s-battery-manufacturing-am-08f59",
-  "date": "2026-12-31",
-  "tag": "Operations",
-  "title": "Cost disadvantage threatens India’s battery manufacturing ambitions",
-  "body": "Cell manufacturing capex 20% higher than China; incentives available but upstream ecosystem gaps risk limiting indigenous value addition in 2027",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
   "auto": true
  },
  {
