@@ -1,5 +1,541 @@
 [
  {
+  "id": "new-year-relief-phonepe-google-pay-get-another-year-to-meet-4d52b",
+  "date": "2027-01-01",
+  "tag": "Strategy",
+  "title": "NPCI delays UPI's 30% market-share cap for a third time, giving PhonePe and Google Pay until end-2027",
+  "body": "NPCI has again extended the deadline for UPI apps to comply with its 30% market-share cap, now to 31 December 2027. PhonePe handled 45.3% and Google Pay 31.7% of UPI transactions in November, both above the limit. NPCI says their combined share has fallen from 86.45% to 76.81% over two and a half years and promises periodic reviews and a phased approach.",
+  "why": "A rule meant to reduce concentration keeps being postponed because enforcing it could disrupt millions of daily payments.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/banking/new-year-relief-phonepe-google-pay-get-another-year-to-meet-upi-market-share-cap-11798737338609.html",
+  "auto": true,
+  "orig": "New Year relief: PhonePe, Google Pay get another year to meet UPI market share cap",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "NPCI cited ecosystem developments, operational continuity and customer convenience for the extension. The cap was first proposed in November 2020.",
+      "Payments firms also remain in limbo over merchant fees: UPI payments to merchants carry no charge, leaving apps without a direct revenue stream from their core product."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Market concentration vs stability: forcing share down quickly could break a system people rely on."
+     ],
+     "list": [
+      "Network effects make leaders hard to dislodge.",
+      "Smaller apps need incentives, not just caps on rivals.",
+      "Without merchant fees, scale is the main path to profit."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The two leaders' shares have fallen slowly but remain far above the cap."
+     ],
+     "bars": {
+      "title": "UPI transaction share by app",
+      "unit": "%",
+      "items": [
+       [
+        "PhonePe, Dec 2024",
+        47.72
+       ],
+       [
+        "PhonePe, Nov 2026",
+        45.3
+       ],
+       [
+        "Google Pay, Dec 2024",
+        36.7
+       ],
+       [
+        "Google Pay, Nov 2026",
+        31.7
+       ]
+      ],
+      "note": "NPCI data via media reports"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "NPCI's phased compliance plan.",
+      "Any decision on merchant fees for UPI."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "India's payment network wants more competition. It just postponed its main tool for getting it, again.",
+   "sections": [
+    {
+     "h": "The decision",
+     "p": [
+      "The National Payments Corporation of India (NPCI), which runs UPI, has extended the deadline for third-party apps to meet its 30% market-share cap by another year, to 31 December 2027. It is the third extension. In November, PhonePe processed 45.3% of all UPI transactions and Google Pay 31.7%, so both remain above the limit."
+     ]
+    },
+    {
+     "h": "Where the rule came from",
+     "p": [
+      "NPCI proposed the cap in November 2020, worried that too much of India's most important payment system depended on two foreign-owned apps: PhonePe, backed by Walmart, and Google Pay. The idea was that no single app should process more than 30% of monthly UPI volume. But enforcement was pushed back from 2021 to 2024, then to 2026, and now to 2027."
+     ]
+    },
+    {
+     "h": "Why it keeps slipping",
+     "p": [
+      "Enforcing the cap would mean stopping PhonePe and Google Pay from onboarding users or processing some payments, which could inconvenience hundreds of millions of people. NPCI has instead tried to encourage competition: autopay mandate portability, a My UPI feature and a mobile number mapper. It says these helped cut the two leaders' combined share from 86.45% to 76.81% over about two and a half years."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "UPI is a classic network-effects market. Once users and merchants are on an app, switching is rare, and scale brings more data, better features and lower cost per transaction. Caps are a blunt tool against this. More effective levers might be making it easier for banks and new apps to offer distinct features, or allowing a small merchant fee so that challengers can earn money and invest.",
+      "That links to the second problem: UPI payments to merchants carry no charge, so apps earn little from their main service. Payments firms have been lobbying for a fee on large merchants. Without it, only companies with deep pockets or other revenue streams can compete."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For consumers, nothing changes in 2027. For PhonePe, the delay removes a big risk before its planned IPO. For regulators, the question remains how to reduce concentration without harming a system that handles billions of payments a month. For students, it is a live case of competition policy in a digital platform market."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "NPCI",
+     "National Payments Corporation of India, the body that runs UPI and other retail payment systems."
+    ],
+    [
+     "TPAP",
+     "Third-party application provider: a non-bank app such as PhonePe or Google Pay that offers UPI."
+    ],
+    [
+     "Network effects",
+     "When a product becomes more valuable as more people use it."
+    ],
+    [
+     "MDR",
+     "Merchant discount rate: the fee a merchant pays on a digital payment; zero for UPI."
+    ]
+   ],
+   "sources": [
+    [
+     "Business Standard: NPCI extends UPI market share cap deadline to December 2027",
+     "https://www.business-standard.com/finance/news/npci-extends-upi-market-share-cap-deadline-for-third-time-to-december-2027-126123101218_1.html"
+    ],
+    [
+     "The Wire: NPCI likely to defer 30% UPI cap for third time",
+     "https://m.thewire.in/article/banking/npci-likely-to-defer-enforcement-of-30-upi-market-cap-deadline-for-third-time-report"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ola-electric-s-dealer-bet-fails-to-buoy-sales-hit-new-lows-0301d",
+  "date": "2027-01-01",
+  "tag": "Crisis",
+  "title": "Ola Electric's share slides to 3.2% as rivals race ahead in a booming EV scooter market",
+  "body": "Ola Electric sold 5,759 electric two-wheelers in December, down 38.7% from a year earlier, and its market share fell to 3.2%, slipping to eighth place. For 2026, its registrations fell 35% to about 1.34 lakh while the overall market grew 63% to about 21.8 lakh. A shift from company-owned stores to dealers has not reversed the decline.",
+  "why": "Losing share in a fast-growing market signals problems with product, service or trust, not weak demand.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/bhavish-aggarwal-ola-electric-sales-dealers-electric-twowheeler-11798707341520.html",
+  "auto": true,
+  "orig": "Ola Electric's dealer bet fails to buoy, sales hit new lows",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "River and BGauss moved ahead of Ola in December. TVS, Bajaj and Ather lead the market.",
+      "Ola once led Indian electric scooters with about a 30% share, but service complaints hurt its reputation."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Customer experience as strategy: after-sales service drives repeat and referral sales."
+     ],
+     "list": [
+      "Dealer networks add reach but need time and margins.",
+      "Incumbents with service networks have an advantage.",
+      "Brand damage is slow to repair."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Ola's share has collapsed even as the market expanded."
+     ],
+     "bars": {
+      "title": "Ola Electric share of e-two-wheeler registrations",
+      "unit": "%",
+      "items": [
+       [
+        "2025",
+        15.2
+       ],
+       [
+        "2026",
+        6.1
+       ],
+       [
+        "Dec 2026",
+        3.2
+       ]
+      ],
+      "note": "Vahan data via Economic Times, Inc42"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "January 2027 registrations.",
+      "Funding and cash position."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "adani-power-s-2-trillion-expansion-sparks-bonanza-for-l-t-bh-08bc6",
+  "date": "2027-01-01",
+  "tag": "Operations",
+  "title": "Adani Power's ₹2 trillion coal power build-out fills order books at BHEL and L&T",
+  "body": "Adani Power plans to add 23,720 MW of thermal capacity by FY32 at an estimated cost of ₹2 trillion, mostly through 800 MW ultra-supercritical units. That has delivered large equipment orders to BHEL and L&T. BHEL alone won orders for 6,400 MW worth ₹20,000–28,000 crore in November. Adani Power now makes up around 40% of both firms' boiler-turbine-generator order books.",
+  "why": "When one customer becomes a large slice of a supplier's orders, both growth and risk concentrate.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html",
+  "auto": true,
+  "orig": "Adani Power’s ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The plan includes nine brownfield expansions and four greenfield projects. Power purchase agreements and land are already secured for a large part of the capacity.",
+      "India is still adding coal capacity to meet fast-growing peak demand, even as renewables expand."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Customer concentration: big orders bring growth but also dependence."
+     ],
+     "list": [
+      "Execution capacity at suppliers becomes a bottleneck.",
+      "A slowdown at one customer would hit suppliers hard.",
+      "Thermal demand depends on peak power needs and policy."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Adani's plan is dominated by twelve 800 MW ultra-supercritical units, totalling 22,400 MW."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Delivery schedules at BHEL and L&T.",
+      "Adani Power's financing of the capex."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "focus-on-price-stability-impact-of-rate-hike-on-growth-low-e-f0f1b",
+  "date": "2027-01-01",
+  "tag": "Strategy",
+  "title": "RBI governor says price stability comes first and the rate hike will barely dent growth",
+  "body": "RBI Governor Sanjay Malhotra says the central bank is focused on price stability and expects December's rate hike to have little impact on a robust economy. The RBI raised the repo rate by 50 basis points to 6% on 4 December, more than expected, with a 5–1 vote. Inflation has risen to 5.3%, while bank credit growth has reached 19%.",
+  "why": "Central banks raise rates when they believe the economy is strong enough to absorb it.",
+  "image": "",
+  "credit": "",
+  "source": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQzBPblo1Mzd5aEpYUmFZZngzZW4zMmpTRWhyMVMwYkhDU05vWmtGZ2l5d252aEhXdWs1ajh6anBGUUdEdnQ5cnlCblllOFEtX0ZKVUtORXFXQXdqZjhpOHprdl9BeHhYc0w5ZXAzeVlRVXRZV0t1QWQ4bW96Qi1BckN6VjEzMlFMYktfQmN4UUJmYzRxZWhCanlkbVYyUlN2RlVIeU5RSlRUblFTTzdzN29mU0xETWZzZDVKd3BvcW50LTRpWXlXc3hyLWJrYXBBYXdER1lITnpYdEk4V19UMzJIRnJSS08tMjI1WnRtdjlhZnFqS2pLUGtTbDhTYmI0R2RMT055RXlkT1JJLUVGdThGbjVRaTDSAZwCQVVfeXFMTUZGS09mZzI1RC1OUkJWZWFtN1lENUZIYnJWRjdoSlRWckF2SHBNSHNoYkJMZTRUV2dVTHJsYTNoTFFsM0IzcUxmUWtlc3I3RkRFcXBDWFdYZ3BtMFdWR091UTVpSHNEcHdjaEUxSV9Sb1ZFTERKWldwUlJrOFRIQnB1RjNIc1pMelRqSEUwQUVLZ3Zjb3p6SjZUcTlmRDZueWIwdWVuR0pWakZMWVFPZlNWejNjeldBZC1ma21VTXBDLWxlMFc4cVo2SS0yazhIVzlJb0lBcTVFRU9lTDlKbDRRYno1UjFaay1IWE13dTA3ZEtOMmc4V1czT3JWSkF6SEN6ZVlMM09oMXVLWExiZlZqN3N3NHFaTGpzWmE?oc=5",
+  "auto": true,
+  "orig": "'Focus on price stability, impact of rate hike on growth low, economy robust': RBI governor Sanjay Malhot",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The RBI kept its stance of calibrated tightening and raised its FY27 growth forecast to 7.5%. The governor said credit growth should not be judged by bank lending alone.",
+      "Affordable housing is expected to feel the rate rise most."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Monetary policy trade-off: curb inflation without stalling growth."
+     ],
+     "list": [
+      "Higher rates raise EMIs and slow borrowing.",
+      "Strong credit growth gave the RBI room to act.",
+      "Companies may delay debt-funded capex."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The repo rate has moved from cutting to tightening within a year."
+     ],
+     "line": {
+      "title": "RBI repo rate",
+      "unit": "%",
+      "points": [
+       [
+        "Dec 2025",
+        5.25
+       ],
+       [
+        "Before Dec 2026 hike",
+        5.5
+       ],
+       [
+        "After Dec 2026 hike",
+        6.0
+       ]
+      ],
+      "note": "RBI policy announcements"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "February 2027 policy meeting.",
+      "Inflation trend in early 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "us-copper-tariffs-may-raise-costs-for-indian-manufacturers-u-fffbb",
+  "date": "2027-01-01",
+  "tag": "Operations",
+  "title": "US copper tariff of 15%, rising to 30%, lifts prices and costs for Indian manufacturers",
+  "body": "The US has imposed a 15% tariff on imported refined copper from 1 January 2027, rising to 30% in 2028, up from 1% before. Copper prices jumped about 9% to nearly $12,972 a tonne. India's direct exports of refined copper to the US are tiny, but cable, appliance and air-conditioner makers such as Polycab, Havells and Voltas face higher input costs.",
+  "why": "Even when India barely exports a product, a tariff elsewhere can raise global prices and squeeze its manufacturers.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/manufacturing/us-copper-tariffs-may-raise-costs-for-indian-manufacturers-unsettle-supply-chains-11798706975153.html",
+  "auto": true,
+  "orig": "US copper tariffs may raise costs for Indian manufacturers, unsettle supply chains",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The US already levies 50% on semi-finished copper products since August 2025. The new tariff extends protection to refined copper, citing national security.",
+      "Copper producers such as Hindustan Copper and Hindalco saw share gains on higher prices."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Second-order effects: tariffs change global prices, not just trade flows."
+     ],
+     "list": [
+      "Producers gain while copper users face margin pressure.",
+      "Pass-through to consumers depends on competition.",
+      "Hedging and long-term contracts reduce volatility."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The US tariff on refined copper rises in two steps."
+     ],
+     "bars": {
+      "title": "US tariff on refined copper imports",
+      "unit": "%",
+      "items": [
+       [
+        "Before 2027",
+        1
+       ],
+       [
+        "From Jan 2027",
+        15
+       ],
+       [
+        "From Jan 2028",
+        30
+       ]
+      ],
+      "note": "US presidential proclamation"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Copper prices through 2027.",
+      "Price increases on cables and ACs."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consort-73903",
+  "date": "2027-01-01",
+  "tag": "Strategy",
+  "title": "JioStar to sell seven TV channels to a Rahul Johri-led group to meet merger conditions",
+  "body": "A consortium led by former BCCI CEO Rahul Johri has agreed terms to buy seven channels from JioStar: Star Jalsha Movies and HD, Colors Marathi and HD, Colors Super, Hungama and Super Hungama. The sale is required by the CCI's conditions on the 2024 merger of Viacom18 and Star India. CCI approval is expected by March 2027.",
+  "why": "Competition regulators often approve big mergers only if the combined firm sells overlapping assets.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html",
+  "auto": true,
+  "orig": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate – Which are they?",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The divestment addresses overlaps in Bengali, Marathi, Kannada and kids' channels where the merged company would have been dominant.",
+      "Employees of these channels are expected to move to the new owner."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Merger remedies: divest overlaps to preserve competition."
+     ],
+     "list": [
+      "The buyer gets an established channel portfolio at once.",
+      "Regional and kids' TV advertising depends on local reach.",
+      "Linear TV faces pressure from streaming."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Seven channels are being sold; the price has not been disclosed."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "CCI approval by March 2027.",
+      "The consortium's plans for the channels."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "meet-mira-kulkarni-who-started-forest-essentials-with-2-lakh-0c096",
+  "date": "2027-01-01",
+  "tag": "Strategy",
+  "title": "Forest Essentials: from ₹2 lakh start-up to a fully Estée Lauder-owned brand",
+  "body": "Mira Kulkarni started Forest Essentials in 2000 with ₹2 lakh, making Ayurvedic soaps at home. Estée Lauder first invested in 2008, raised its stake to 49% in 2020 and bought the remaining 51% in a deal that closed in October 2026. The luxury Ayurveda brand now runs about 200 stores in India and is expected to grow sales in the low double digits.",
+  "why": "It shows how a patient minority stake can become a full acquisition once a brand proves itself.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html",
+  "auto": true,
+  "orig": "Meet Mira Kulkarni, who started Forest Essentials with ₹2 lakh at 45; her brand now acquired by Estée Lauder",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Estée Lauder plans to use its global distribution to take Forest Essentials to more international consumers. The brand keeps its Indian identity and domestic manufacturing.",
+      "Forest Essentials is seen as India's top prestige skincare brand."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Staged acquisition: minority stake first, control later."
+     ],
+     "list": [
+      "A minority stake lets the buyer learn before committing.",
+      "Premium positioning built on heritage creates pricing power.",
+      "Global distribution can scale an Indian brand abroad."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Estée Lauder's stake went from a minority in 2008 to 49% in 2020 and 100% in 2026."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "International store openings.",
+      "Other global buyers of Indian beauty brands."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "mint-explainer-what-do-the-new-solar-cell-rules-mean-for-pro-25f1b",
+  "date": "2027-01-01",
+  "tag": "Operations",
+  "title": "Solar cell rule bites fully as exemptions end: projects must now use Indian-made cells",
+  "body": "Since 1 June 2026, government-backed, net-metering and open-access solar projects must use modules made with cells from MNRE's approved list of Indian manufacturers, ALMM List-II. An exemption for net-metering and open-access projects ended on 31 December 2026. Domestic cell capacity is far below module capacity, and Indian cells cost more than imported ones, raising project costs.",
+  "why": "Domestic-content rules build local manufacturing but raise costs when supply is limited.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/solar-industry-india-localisation-norms-solar-cells-china-imports-11798696919876.html",
+  "auto": true,
+  "orig": "Mint Explainer | What do the new solar cell rules mean for projects, tariffs and exports",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "ALMM List-I covers modules; List-II, added to the order in 2026, covers the cells inside them. Projects bid before the rule was certain now face costs they did not price in.",
+      "Domestic cell makers are expanding capacity rapidly to meet demand."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Import substitution: protect the market while local capacity scales."
+     ],
+     "list": [
+      "Cell shortages can delay project commissioning.",
+      "Higher costs flow into tariffs and developer margins.",
+      "Integrated module-and-cell makers gain pricing power."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Approved module capacity was about 193 GW against about 31 GW for cells as of April 2026, and domestic cells cost around ₹13 per watt versus about ₹5 for imports."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "New List-II cell capacity additions.",
+      "Any relief for older projects."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "delayed-upi-rules-and-merchant-fees-leave-payments-firms-in-86db6",
   "date": "2027-01-01",
   "tag": "Pricing",
@@ -13,19 +549,6 @@
   "auto": true
  },
  {
-  "id": "ola-electric-s-dealer-bet-fails-to-buoy-sales-hit-new-lows-0301d",
-  "date": "2027-01-01",
-  "tag": "Strategy",
-  "title": "Ola Electric's dealer bet fails to buoy, sales hit new lows",
-  "body": "Once India’s largest electric two-wheeler maker, Ola Electric is losing ground in a booming market despite its optimism over a switch to a dealer-led sales model. With its market share shrinking, cash reserves dwindling and losses mounting, the pressure to turn around is growing.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/bhavish-aggarwal-ola-electric-sales-dealers-electric-twowheeler-11798707341520.html",
-  "auto": true
- },
- {
   "id": "after-shoffr-can-debt-backed-mobility-fleets-make-the-math-w-917a6",
   "date": "2027-01-01",
   "tag": "M&A",
@@ -36,32 +559,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/after-shoffr-can-debt-backed-mobility-fleets-make-the-math-work-11798617556996.html",
-  "auto": true
- },
- {
-  "id": "adani-power-s-2-trillion-expansion-sparks-bonanza-for-l-t-bh-08bc6",
-  "date": "2027-01-01",
-  "tag": "Market entry",
-  "title": "Adani Power’s ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
-  "body": "Adani Power's ₹2 trillion expansion is bringing big orders for equipment makers, with Bhel and L&T alone securing contracts worth around ₹50,000 crore.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html",
-  "auto": true
- },
- {
-  "id": "focus-on-price-stability-impact-of-rate-hike-on-growth-low-e-f0f1b",
-  "date": "2027-01-01",
-  "tag": "Pricing",
-  "title": "'Focus on price stability, impact of rate hike on growth low, economy robust': RBI governor Sanjay Malhot",
-  "body": "'Focus on price stability, impact of rate hike on growth low, economy robust': RBI governor Sanjay Malhot",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQzBPblo1Mzd5aEpYUmFZZngzZW4zMmpTRWhyMVMwYkhDU05vWmtGZ2l5d252aEhXdWs1ajh6anBGUUdEdnQ5cnlCblllOFEtX0ZKVUtORXFXQXdqZjhpOHprdl9BeHhYc0w5ZXAzeVlRVXRZV0t1QWQ4bW96Qi1BckN6VjEzMlFMYktfQmN4UUJmYzRxZWhCanlkbVYyUlN2RlVIeU5RSlRUblFTTzdzN29mU0xETWZzZDVKd3BvcW50LTRpWXlXc3hyLWJrYXBBYXdER1lITnpYdEk4V19UMzJIRnJSS08tMjI1WnRtdjlhZnFqS2pLUGtTbDhTYmI0R2RMT055RXlkT1JJLUVGdThGbjVRaTDSAZwCQVVfeXFMTUZGS09mZzI1RC1OUkJWZWFtN1lENUZIYnJWRjdoSlRWckF2SHBNSHNoYkJMZTRUV2dVTHJsYTNoTFFsM0IzcUxmUWtlc3I3RkRFcXBDWFdYZ3BtMFdWR091UTVpSHNEcHdjaEUxSV9Sb1ZFTERKWldwUlJrOFRIQnB1RjNIc1pMelRqSEUwQUVLZ3Zjb3p6SjZUcTlmRDZueWIwdWVuR0pWakZMWVFPZlNWejNjeldBZC1ma21VTXBDLWxlMFc4cVo2SS0yazhIVzlJb0lBcTVFRU9lTDlKbDRRYno1UjFaay1IWE13dTA3ZEtOMmc4V1czT3JWSkF6SEN6ZVlMM09oMXVLWExiZlZqN3N3NHFaTGpzWmE?oc=5",
   "auto": true
  },
  {
@@ -88,32 +585,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html",
-  "auto": true
- },
- {
-  "id": "new-year-relief-phonepe-google-pay-get-another-year-to-meet-4d52b",
-  "date": "2027-01-01",
-  "tag": "Strategy",
-  "title": "New Year relief: PhonePe, Google Pay get another year to meet UPI market share cap",
-  "body": "NPCI extended PhonePe and Google Pay’s deadline to meet UPI’s 30% market-share cap by a year, until December 31, 2027. Their combined share has fallen to 76.81%, but they still held 44.9% and 31.4%, respectively, in November 2026.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/banking/new-year-relief-phonepe-google-pay-get-another-year-to-meet-upi-market-share-cap-11798737338609.html",
-  "auto": true
- },
- {
-  "id": "anubhav-singh-bassi-buys-7-crore-mumbai-home-meet-the-other-80db7",
-  "date": "2027-01-01",
-  "tag": "Strategy",
-  "title": "Anubhav Singh Bassi buys ₹7 crore Mumbai home: Meet the other celebrities investing in DLF The Westpark",
-  "body": "Comedian Anubhav Singh Bassi has reportedly bought a ₹7 crore apartment at DLF The Westpark in Mumbai. He joins Bhumi Pednekar and other celebrities who have invested in the luxury project in Andheri West.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/real-estate/anubhav-singh-bassi-buys-rs-7-crore-mumbai-home-meet-the-other-celebrities-investing-in-dlf-the-westpark-11798736661758.html",
   "auto": true
  },
  {
@@ -182,19 +653,6 @@
   "auto": true
  },
  {
-  "id": "eco-fuel-systems-india-q4-results-2026-find-eco-fuel-systems-ae48f",
-  "date": "2027-01-01",
-  "tag": "Strategy",
-  "title": "Eco Fuel Systems India Q4 Results 2026 - Find Eco Fuel Systems India Q4 Earnings Result | ECOFUEL Q4 results",
-  "body": "Eco Fuel Systems India Q4 Results 2026 - Find Eco Fuel Systems India Q4 Earnings Result | ECOFUEL Q4 results",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Livemint",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1ZxZXdKQW50Yk5vRi1Dd3lNTGJaU29iV3R5elhXZ3drWlRjTnhJOFlFMVhKSnF1Z1Y5OE5CaDgxSkx4Mmt1S1ZmaGhZNHotcjktODA0LUdtb0t0VW4wOENmdXBGM0V2N0RNWVlkUFFLODRQd3o3QTZ4OWJnWFRIN1ktcFJOb3hMNllmcHJVWGk?oc=5",
-  "auto": true
- },
- {
   "id": "axis-group-max-financial-extend-listing-timeline-for-insuran-05654",
   "date": "2027-01-01",
   "tag": "M&A",
@@ -218,19 +676,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/crucial-to-grasp-genzs-consumer-trends-says-bajaj-scion/article71876895.ece",
-  "auto": true
- },
- {
-  "id": "us-copper-tariffs-may-raise-costs-for-indian-manufacturers-u-fffbb",
-  "date": "2027-01-01",
-  "tag": "Pricing",
-  "title": "US copper tariffs may raise costs for Indian manufacturers, unsettle supply chains",
-  "body": "India's exposure is primarily indirect, through global price volatility, with higher copper costs potentially raising expenses for infrastructure, renewable energy, data centres and semiconductor investments.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/manufacturing/us-copper-tariffs-may-raise-costs-for-indian-manufacturers-unsettle-supply-chains-11798706975153.html",
   "auto": true
  },
  {
@@ -260,19 +705,6 @@
   "auto": true
  },
  {
-  "id": "jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consort-73903",
-  "date": "2027-01-01",
-  "tag": "M&A",
-  "title": "JioStar to sell seven TV channels to Rahul Johri-led consortium under CCI mandate – Which are they?",
-  "body": "A consortium led by former BCCI CEO Rahul Johri has reportedly agreed to acquire seven JioStar channels, subject to CCI approval expected by March 2027. The reported sale follows divestment conditions tied to the Reliance-Disney media merger; financial terms have not been disclosed.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/news/jiostar-to-sell-seven-tv-channels-to-rahul-johri-led-consortium-under-cci-mandate-says-report-which-are-they-11798717517535.html",
-  "auto": true
- },
- {
   "id": "india-s-first-hydrogen-train-set-for-delhi-entry-after-sonip-257c8",
   "date": "2027-01-01",
   "tag": "Market entry",
@@ -283,19 +715,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/industry/infrastructure/indias-first-hydrogen-train-set-for-delhi-entry-after-sonipat-trials-crs-clearance-awaited-11798719062103.html",
-  "auto": true
- },
- {
-  "id": "meet-mira-kulkarni-who-started-forest-essentials-with-2-lakh-0c096",
-  "date": "2027-01-01",
-  "tag": "M&A",
-  "title": "Meet Mira Kulkarni, who started Forest Essentials with ₹2 lakh at 45; her brand now acquired by Estée Lauder",
-  "body": "Mira Kulkarni's brand initially offered handmade candles and soaps before launching its skincare range, made from natural ingredients. In March 2026, Estée Lauder took full ownership of the multi-crore brand.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html",
   "auto": true
  },
  {
@@ -325,19 +744,6 @@
   "auto": true
  },
  {
-  "id": "polycab-ends-8-higher-as-copper-stocks-rally-on-us-tariff-86242",
-  "date": "2027-01-01",
-  "tag": "Pricing",
-  "title": "Polycab ends 8% higher as copper stocks rally on US tariff",
-  "body": "US President Donald Trump signed a proclamation on December 30 imposing a 15% tariff on refined copper imports starting January 1, 2027",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece",
-  "auto": true
- },
- {
   "id": "refex-industries-bags-243-cr-ash-management-contract-secures-ac356",
   "date": "2027-01-01",
   "tag": "Operations",
@@ -361,19 +767,6 @@
   "credit": "",
   "source": "Economic Times",
   "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-explores-sale/lease-of-51-mw-hazira-gas-power-plant/articleshow/137192981.cms",
-  "auto": true
- },
- {
-  "id": "mint-explainer-what-do-the-new-solar-cell-rules-mean-for-pro-25f1b",
-  "date": "2027-01-01",
-  "tag": "Pricing",
-  "title": "Mint Explainer | What do the new solar cell rules mean for projects, tariffs and exports",
-  "body": "Approved list of models and manufacturers (ALMM-II) for solar cells takes effect on 1 January. The mandate will extend the government's localization push beyond solar modules to cells, a key component of the solar supply chain.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/solar-industry-india-localisation-norms-solar-cells-china-imports-11798696919876.html",
   "auto": true
  },
  {
