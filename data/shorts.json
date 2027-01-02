@@ -1,5 +1,594 @@
 [
  {
+  "id": "acc-merges-with-ambuja-cements-in-328-100-share-swap-ratio-c6988",
+  "date": "2027-01-02",
+  "tag": "Strategy",
+  "title": "ACC is now part of Ambuja as Adani folds its cement brands into one company",
+  "body": "ACC's merger into Ambuja Cements took effect on 1 January 2027 after the NCLT approved it in December. ACC shareholders will get 328 Ambuja shares for every 100 ACC shares held on the 13 January record date. Orient Cement has also been merged into Ambuja. Before the deal, Ambuja owned 50.05% of ACC and other Adani entities another 6.64%.",
+  "why": "Merging group companies removes duplicate costs and gives one balance sheet for the next phase of expansion.",
+  "image": "",
+  "credit": "",
+  "source": "BusinessLine",
+  "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece",
+  "auto": true,
+  "orig": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The NCLT Ahmedabad bench sanctioned the scheme on 18 December 2026, with 1 January 2026 as the appointed date. Ambuja takes over all of ACC's assets and liabilities.",
+      "Adani bought Holcim's controlling stakes in Ambuja and ACC in 2022 and has since added several smaller cement makers."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Post-merger integration: one company, one cost base."
+     ],
+     "list": [
+      "Shared procurement, logistics and plants cut costs.",
+      "A single listed entity simplifies the group structure.",
+      "Brand decisions matter: ACC is a well-known name with dealers."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Adani entities already controlled most of ACC before the merger."
+     ],
+     "bars": {
+      "title": "ACC shareholding before merger",
+      "unit": "%",
+      "items": [
+       [
+        "Ambuja Cements",
+        50.05
+       ],
+       [
+        "Other Adani entities",
+        6.64
+       ],
+       [
+        "Public and others (derived)",
+        43.31
+       ]
+      ],
+      "note": "Company filings; public share derived"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Cost savings in the next few quarters.",
+      "Whether ACC stays as a brand."
+     ]
+    }
+   ]
+  },
+  "article": {
+   "dek": "Adani's cement empire has gone from several listed companies to one. Here is why groups simplify.",
+   "sections": [
+    {
+     "h": "The merger",
+     "p": [
+      "ACC Ltd has been amalgamated into Ambuja Cements with effect from 1 January 2027. The NCLT in Ahmedabad approved the scheme on 18 December 2026, and the merger took effect once the order was filed with the Registrar of Companies. ACC shareholders on the 13 January record date will receive 328 Ambuja shares of ₹2 face value for every 100 ACC shares of ₹10 face value. Orient Cement, which Adani bought more recently, has also been merged into Ambuja."
+     ]
+    },
+    {
+     "h": "How we got here",
+     "p": [
+      "In 2022, the Adani Group bought Swiss company Holcim's controlling stakes in Ambuja Cements and ACC, instantly becoming India's second-largest cement maker after UltraTech. It then acquired several smaller players, including Sanghi Industries, Penna Cement and Orient Cement. Before the merger, Ambuja owned 50.05% of ACC and other Adani entities another 6.64%, so the two companies were already under common control but listed separately."
+     ]
+    },
+    {
+     "h": "Why merge",
+     "p": [
+      "Running two listed companies in the same business means two boards, two sets of accounts, related-party transactions between them, and questions about which company gets new projects. A single company removes those frictions. It can plan plant capacity, buy coal and fuel, and run logistics as one network, which matters in cement because transport is a large share of cost."
+     ]
+    },
+    {
+     "h": "The consultant's view",
+     "p": [
+      "Post-merger integration is where value is won or lost. Savings come from procurement scale, optimising which plant serves which market, and sharing sales and distribution. Risks include culture clashes, losing dealers loyal to one brand, and disruption during systems integration.",
+      "Investors will watch cost per tonne, capacity utilisation and debt. Cement is a cyclical, capital-heavy business, so a simpler structure should also make fundraising easier as Adani pursues aggressive capacity targets and competes with UltraTech for market leadership."
+     ]
+    },
+    {
+     "h": "What it means",
+     "p": [
+      "For ACC shareholders, they now own part of a larger company. For the industry, consolidation continues, with the top two players gaining share. For students, the deal shows how groups use mergers to clean up structures after a series of acquisitions."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "Amalgamation",
+     "Combining two companies so that one absorbs the other's assets and liabilities."
+    ],
+    [
+     "Swap ratio",
+     "How many shares of the acquiring company are given for each share of the target."
+    ],
+    [
+     "Record date",
+     "The date used to decide which shareholders receive new shares."
+    ],
+    [
+     "NCLT",
+     "National Company Law Tribunal, which approves mergers and insolvency cases."
+    ]
+   ],
+   "sources": [
+    [
+     "DSIJ: ACC merger with Ambuja becomes effective",
+     "https://insights.dsij.in/dsijarticledetail/acc-merger-with-ambuja-becomes-effective-january-13-fixed-as-share-swap-record-date-61324"
+    ],
+    [
+     "Nation Press: ACC merges into Ambuja as Adani unifies cement",
+     "https://www.nationpress.com/national/acc-merges-into-ambuja-as-adani-unifies-cement"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "india-s-it-firms-face-shrinking-large-deal-pie-as-ai-reshape-ceb79",
+  "date": "2027-01-02",
+  "tag": "Strategy",
+  "title": "AI is shrinking the value of big IT contract renewals, squeezing Indian outsourcers",
+  "body": "Indian IT firms are seeing large renewal deals come back smaller as clients expect AI to cut the cost of running their systems, Mint reports. Vendors must win new work to replace lost renewal value. Infosys, for example, reported large-deal wins of $5.2 billion in the July–September quarter, including a mega deal of over $2 billion, with 62% of it net new.",
+  "why": "When clients expect AI to do more of the work, the same contract is worth less to the vendor.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/infotech/indias-it-firms-face-shrinking-large-deal-pie-as-ai-reshapes-renewals-11798638441196.html",
+  "auto": true,
+  "orig": "India's IT firms face shrinking large-deal pie as AI reshapes renewals",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Clients renegotiating long-term contracts increasingly demand productivity gains from AI and automation. That reduces the headcount-based revenue vendors earn.",
+      "Companies are responding by selling AI transformation work and outcome-based pricing rather than billing by effort."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Business model shift: from billing hours to selling outcomes."
+     ],
+     "list": [
+      "AI deflation hits maintenance and support work first.",
+      "Net new deals matter more than renewals.",
+      "Pricing by results rewards vendors who automate well."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Infosys' quarterly large-deal wins vary widely."
+     ],
+     "bars": {
+      "title": "Infosys large-deal TCV by quarter",
+      "unit": "$ billion",
+      "items": [
+       [
+        "Q3 FY26",
+        4.8
+       ],
+       [
+        "Q1 FY27",
+        3.6
+       ],
+       [
+        "Q2 FY27",
+        5.2
+       ]
+      ],
+      "note": "Infosys filings"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Q3 FY27 results in January.",
+      "Deal pricing trends in renewals."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "atf-price-for-domestic-flights-cut-by-rs-19-6-litre-ea1d0",
+  "date": "2027-01-02",
+  "tag": "Operations",
+  "title": "Jet fuel price cut by ₹19.68 a litre, the second monthly drop, easing airline costs",
+  "body": "Oil companies cut the price of jet fuel for domestic flights by ₹19.68 a litre from 1 January, to ₹95,327 per kilolitre in Delhi from ₹1,15,008. It follows a ₹23.50-a-litre cut on 1 December, reversing four straight monthly increases between August and November. LPG prices were left unchanged. The cuts reflect softer international fuel prices.",
+  "why": "Fuel is an airline's biggest cost, so falling jet fuel prices directly improve profits and fares.",
+  "image": "",
+  "credit": "",
+  "source": "The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ3ZFZWF3TkFXZnlDNldlSGZoaVpuZlBXbG1aVGNBM1lsQkNYTTB2UUFVV0xzMmJaU1FzdFVMbVJwbkVJOUJneFY4cFJxcFR1bWcyTjREUHdvN2dZWElnTkxZSXhPb0FZUWJhNnBDck54RFlFNWtmT2xKM3ctYkZFc29KVHRhRmMxSU0xNU9mbm1EbGVLQ1JlSmtzb3czUndDOEtLWEY3dnQxeG5SS0t2eEVwRUFwZ2ZTLW8xcGpraTg3V251SGFfWHhscVVWRFBHMVNN0gHYAUFVX3lxTE1oWm5GbHQyTy1lV1g5X1VmNDVSYks2SHdIYWZDMWwtUUs0UGhJSDBCN0JWaEtaQkRZT2ZMSC1GUkR0TnZ2QjJWTDZaXzZPQnBXQ3B4VmxOZVN2bEdfTHlvVjlGbUNVd0dtQ1ZtcUVILW5HaGd4NUVNOXlHeUg2MEpDU0JQMjBTVno2LXB1ck9yTHpzQzc4VmFWeHBiaE9hSTBuVEQtalNHTzg3YTBKYm5vWG95X3U0dWFEQkUzamx0T1RzYkJzbWd6M3QxUnNFT3d3czl4NUREQQ?oc=5",
+  "auto": true,
+  "orig": "ATF price for domestic flights cut by Rs 19.6/litre",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Jet fuel prices are revised monthly based on international benchmarks and the exchange rate.",
+      "Airlines added fuel surcharges in October when prices spiked; lower prices may lead to their removal."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Cost pass-through: how fast input savings reach customers."
+     ],
+     "list": [
+      "Lower fuel costs improve airline margins first.",
+      "Competition decides whether fares fall.",
+      "Airlines may hedge to lock in lower prices."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Jet fuel has fallen by about ₹43 a litre in two months."
+     ],
+     "line": {
+      "title": "Delhi jet fuel price",
+      "unit": "₹ per litre",
+      "points": [
+       [
+        "Nov 2026 (derived)",
+        138.51
+       ],
+       [
+        "Dec 2026",
+        115.01
+       ],
+       [
+        "Jan 2027",
+        95.33
+       ]
+      ],
+      "note": "Oil companies; November derived from December cut"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Removal of fuel surcharges.",
+      "February price revision."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "fmcg-grows-at-its-best-in-seven-quarters-last-quarter-remain-215ac",
+  "date": "2027-01-02",
+  "tag": "Strategy",
+  "title": "FMCG sales grew 10.8% in October–December, the fastest in seven quarters",
+  "body": "India's FMCG market grew 10.8% in October–December, its strongest quarter in seven, according to retail data firm Bizom. Growth was helped by companies restoring prices after passing on GST cuts to consumers. For the full year, growth was 7.4%, below 8.2% in 2025, as the early months were weak and shoppers stuck to essentials.",
+  "why": "Consumer spending on everyday goods is a real-time read on household demand.",
+  "image": "",
+  "credit": "",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbC02Vmk2Q3psTDUtVjVIZ2xjSV9GaWxkZ2VvbXdoS2R4QThtaFNMbFN6RkRUa0I3LUdZdFA2TUYySG4wZHppZlU3MDRmbjhwMGUzWXNqWTU3cng0OVgtX3RhS2xXRUVYQS1QMUs5ZjlCWnEtWG9TcHY3TVlpdndZVEZmVXhXd0lsLU9VYlBFOF9BM0RuNGJvSmt5T2VPM2R6bWdYQ2JWRC11dXR1aXVJZEw2TUZNM3pUcEJIbEl6WUVOMExZYzdHcGJtNFBlYy1UaVF2T01CY1h6djTSAeABQVVfeXFMTlNDdmx0MkIzdEdDVGNFUV9WWHdIbVJiSlBUMmVQMmVNbkpIRTNqOUM4cFVXM3NHNnpiWENSTWRZb0VaSldaWlhFSWlZaG40bk9Vb0hGTWpEQ190ZV9pSkVFTVFiQXRQMFExZkJnZFZqclBYYzhqT2ZqNS1hSzA4eFlUaktwVGp2VFV2SVlPSUlzbzNRZl9yUHZ6YUdwMnRjWUtKRUtPcUxYUkZxS1FoRnNROEpta2VYeG5RbUk0Q0cxUWdJSzNGTUpoTjFaMlJmZVljNEUwNEFmWC1jbWpISWY?oc=5",
+  "auto": true,
+  "orig": "FMCG grows at its best in seven quarters; last quarter remains",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "After GST rates were cut, companies first lowered prices, then gradually restored pack sizes and prices. Festival demand also helped.",
+      "Consumers continued to focus on essentials rather than discretionary products."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Price vs volume: separate how much people buy from what they pay."
+     ],
+     "list": [
+      "Price restoration boosts value growth but not always volume.",
+      "Rural and small-town demand drives staples.",
+      "Quick commerce is changing urban buying habits."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "A strong final quarter could not lift the full year above 2025."
+     ],
+     "bars": {
+      "title": "FMCG sales growth",
+      "unit": "%",
+      "items": [
+       [
+        "2025 full year",
+        8.2
+       ],
+       [
+        "2026 full year",
+        7.4
+       ],
+       [
+        "Oct–Dec 2026",
+        10.8
+       ]
+      ],
+      "note": "Bizom retail data"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "December-quarter results from HUL, ITC and others.",
+      "Volume growth in early 2027."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "totalenergies-inks-pact-to-invest-rs-1-550-cr-more-in-adani-c432f",
+  "date": "2027-01-02",
+  "tag": "Strategy",
+  "title": "TotalEnergies puts ₹1,550 crore more into Adani Green JV and maps 7 GW of future projects",
+  "body": "TotalEnergies will invest a further ₹1,550 crore in its 50:50 renewable joint venture with Adani Green Energy, which currently has 1,150 MW. Adani Green will add 1,250 MW of assets, half operating and half under construction. A separate framework covers about 7 GW of new projects through 2031, with TotalEnergies funding half the equity. TotalEnergies already owns about 17% of Adani Green.",
+  "why": "A global partner funding half the equity lets Adani Green grow faster without raising all the capital itself.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms",
+  "auto": true,
+  "orig": "TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "The two signed binding term sheets on 31 December. Adani Green will offer 1,350–1,500 MW of assets a year to joint ventures through 2031.",
+      "TotalEnergies invested $444 million in September 2024 to form the existing joint venture."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Capital recycling: sell stakes in projects to fund new ones."
+     ],
+     "list": [
+      "Partner equity reduces the developer's debt needs.",
+      "Operating assets give the partner immediate returns.",
+      "Long frameworks lock in a funding pipeline."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "The framework is much larger than the current venture."
+     ],
+     "bars": {
+      "title": "Adani Green–TotalEnergies JV capacity",
+      "unit": "GW",
+      "items": [
+       [
+        "Current JV",
+        1.15
+       ],
+       [
+        "New addition",
+        1.25
+       ],
+       [
+        "Framework to 2031",
+        7
+       ]
+      ],
+      "note": "Company filings"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Projects offered under the framework.",
+      "Adani Green's progress to its 2030 target."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "byd-s-global-sales-growth-hits-six-year-low-as-competition-s-b534a",
+  "date": "2027-01-02",
+  "tag": "Strategy",
+  "title": "BYD's sales barely grew in 2026 as China's price war offset booming exports",
+  "body": "BYD sold 4.61 million vehicles in 2026, only about 3,300 more than in 2025, its weakest growth in six years, Reuters reports. Intense competition in China held back domestic sales, while overseas sales jumped 76.5% to 1.85 million. The US has just passed a law banning Chinese cars until at least 2042, limiting one of the biggest markets.",
+  "why": "Even the world's biggest EV maker is feeling saturation at home and trade barriers abroad.",
+  "image": "",
+  "credit": "",
+  "source": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
+  "auto": true,
+  "orig": "BYD's global sales growth hits six-year low as competition squeezes EV giant",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "December sales rose 15.1% to 483,860, a stronger finish. Export growth, however, slowed from 150.7% the previous year.",
+      "Rivals such as Geely and Leapmotor are competing hard in China's budget segment."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Growth strategy: when home markets saturate, go abroad."
+     ],
+     "list": [
+      "Exports help but face tariffs and bans.",
+      "Local factories abroad reduce trade barriers.",
+      "Price wars erode margins across the industry."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Annual growth has slowed sharply."
+     ],
+     "line": {
+      "title": "BYD global vehicle sales",
+      "unit": "million",
+      "points": [
+       [
+        "2024",
+        4.3
+       ],
+       [
+        "2025",
+        4.6
+       ],
+       [
+        "2026",
+        4.61
+       ]
+      ],
+      "note": "Company disclosures via Reuters"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "BYD's 2027 sales target.",
+      "New overseas plants."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "battery-storage-tariffs-may-shoot-up-amid-war-china-constrai-166a1",
+  "date": "2027-01-02",
+  "tag": "Operations",
+  "title": "Battery storage costs rise as China trims export support and conflict lifts prices",
+  "body": "Tariffs for battery energy storage projects in India may rise further as the West Asia conflict and Chinese supply constraints push up costs, Mint reports. China cut its export rebate on battery products from 9% to 6% in April, raising cell prices. India has about 260 GWh of storage projects in development, and installed capacity jumped to about 8.7 GWh by mid-2026.",
+  "why": "Storage makes solar and wind power available round the clock, so its cost shapes India's clean energy plans.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/energy/bess-costs-tariffs-battery-pack-prices-rise-supply-constraints-11798778813429.html",
+  "auto": true,
+  "orig": "Battery storage tariffs may shoot up amid war, China constraints",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Cell prices landed in India rose from about $42 to $55 per kWh earlier this year. Developers who bid very low tariffs now struggle to make projects work.",
+      "Most storage cells come from China, leaving India exposed to its policy changes."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Bid discipline: aggressive auctions can leave projects unviable."
+     ],
+     "list": [
+      "Input cost risk should be priced into bids.",
+      "Domestic cell making reduces dependence on imports.",
+      "Regulators may need price adjustment clauses."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "Installed storage has grown very fast from a small base."
+     ],
+     "bars": {
+      "title": "India installed battery storage",
+      "unit": "GWh",
+      "items": [
+       [
+        "End-2025",
+        0.78
+       ],
+       [
+        "Mid-2026",
+        8.7
+       ],
+       [
+        "End-2026 (expected)",
+        10
+       ]
+      ],
+      "note": "India Energy Storage Alliance"
+     }
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Tariffs in upcoming storage auctions.",
+      "Project delays or cancellations."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "airlines-seek-up-to-35-500-cr-to-stay-aloft-not-add-jets-18968",
+  "date": "2027-01-02",
+  "tag": "Crisis",
+  "title": "Air India, SpiceJet and Akasa seek about ₹36,000 crore just to stay afloat",
+  "body": "Air India, SpiceJet and Akasa Air are together seeking over ₹35,500 crore in fresh equity, mainly to cover losses and repair balance sheets rather than buy aircraft, Mint reports. ICRA expects Indian airlines to lose ₹40,000–42,000 crore in FY27 as high fuel costs, the West Asia conflict and weaker traffic hit finances. IndiGo holds about 65% of the domestic market.",
+  "why": "Raising money to cover losses rather than grow signals deep stress in the industry.",
+  "image": "",
+  "credit": "",
+  "source": "Mint",
+  "url": "https://www.livemint.com/industry/airlines-seek-up-to-35-500-cr-to-stay-aloft-not-add-jets-11798690762241.html",
+  "auto": true,
+  "orig": "Airlines seek up to ₹35,500 cr to stay aloft, not add jets",
+  "analysis": {
+   "sections": [
+    {
+     "h": "What happened",
+     "p": [
+      "Airlines introduced fuel surcharges in October to recover costs. Jet fuel prices have since fallen for two months.",
+      "SpiceJet's flights are suspended and it is seeking new investors."
+     ]
+    },
+    {
+     "h": "The consultant's lens",
+     "p": [
+      "Balance sheet repair: fund losses before growth."
+     ],
+     "list": [
+      "Equity raised for losses dilutes owners without adding capacity.",
+      "The strongest airline gains share when rivals cut back.",
+      "Lower fuel prices could ease the pressure."
+     ]
+    },
+    {
+     "h": "The numbers",
+     "p": [
+      "ICRA raised its FY27 industry loss estimate from ₹36,000–38,000 crore to ₹40,000–42,000 crore."
+     ]
+    },
+    {
+     "h": "What to watch",
+     "list": [
+      "Tata's funding for Air India.",
+      "SpiceJet investor talks."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "of-a-law-tweak-and-adani-s-cement-mega-merger-0e08e",
   "date": "2027-01-02",
   "tag": "M&A",
@@ -10,71 +599,6 @@
   "credit": "",
   "source": "Mint",
   "url": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html",
-  "auto": true
- },
- {
-  "id": "india-s-it-firms-face-shrinking-large-deal-pie-as-ai-reshape-ceb79",
-  "date": "2027-01-02",
-  "tag": "Strategy",
-  "title": "India's IT firms face shrinking large-deal pie as AI reshapes renewals",
-  "body": "According to ISG, a Connecticut-based IT research and advisory services firm, about $50 billion worth of big-ticket contracts are up for renewal in 2027, down 8% from last year. Analysts attribute the decline to clients reassessing contract values as AI tools increasingly automate work.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/infotech/indias-it-firms-face-shrinking-large-deal-pie-as-ai-reshapes-renewals-11798638441196.html",
-  "auto": true
- },
- {
-  "id": "atf-price-for-domestic-flights-cut-by-rs-19-6-litre-ea1d0",
-  "date": "2027-01-02",
-  "tag": "Pricing",
-  "title": "ATF price for domestic flights cut by Rs 19.6/litre",
-  "body": "ATF price for domestic flights cut by Rs 19.6/litre",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ3ZFZWF3TkFXZnlDNldlSGZoaVpuZlBXbG1aVGNBM1lsQkNYTTB2UUFVV0xzMmJaU1FzdFVMbVJwbkVJOUJneFY4cFJxcFR1bWcyTjREUHdvN2dZWElnTkxZSXhPb0FZUWJhNnBDck54RFlFNWtmT2xKM3ctYkZFc29KVHRhRmMxSU0xNU9mbm1EbGVLQ1JlSmtzb3czUndDOEtLWEY3dnQxeG5SS0t2eEVwRUFwZ2ZTLW8xcGpraTg3V251SGFfWHhscVVWRFBHMVNN0gHYAUFVX3lxTE1oWm5GbHQyTy1lV1g5X1VmNDVSYks2SHdIYWZDMWwtUUs0UGhJSDBCN0JWaEtaQkRZT2ZMSC1GUkR0TnZ2QjJWTDZaXzZPQnBXQ3B4VmxOZVN2bEdfTHlvVjlGbUNVd0dtQ1ZtcUVILW5HaGd4NUVNOXlHeUg2MEpDU0JQMjBTVno2LXB1ck9yTHpzQzc4VmFWeHBiaE9hSTBuVEQtalNHTzg3YTBKYm5vWG95X3U0dWFEQkUzamx0T1RzYkJzbWd6M3QxUnNFT3d3czl4NUREQQ?oc=5",
-  "auto": true
- },
- {
-  "id": "fmcg-grows-at-its-best-in-seven-quarters-last-quarter-remain-215ac",
-  "date": "2027-01-02",
-  "tag": "Strategy",
-  "title": "FMCG grows at its best in seven quarters; last quarter remains",
-  "body": "FMCG grows at its best in seven quarters; last quarter remains",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbC02Vmk2Q3psTDUtVjVIZ2xjSV9GaWxkZ2VvbXdoS2R4QThtaFNMbFN6RkRUa0I3LUdZdFA2TUYySG4wZHppZlU3MDRmbjhwMGUzWXNqWTU3cng0OVgtX3RhS2xXRUVYQS1QMUs5ZjlCWnEtWG9TcHY3TVlpdndZVEZmVXhXd0lsLU9VYlBFOF9BM0RuNGJvSmt5T2VPM2R6bWdYQ2JWRC11dXR1aXVJZEw2TUZNM3pUcEJIbEl6WUVOMExZYzdHcGJtNFBlYy1UaVF2T01CY1h6djTSAeABQVVfeXFMTlNDdmx0MkIzdEdDVGNFUV9WWHdIbVJiSlBUMmVQMmVNbkpIRTNqOUM4cFVXM3NHNnpiWENSTWRZb0VaSldaWlhFSWlZaG40bk9Vb0hGTWpEQ190ZV9pSkVFTVFiQXRQMFExZkJnZFZqclBYYzhqT2ZqNS1hSzA4eFlUaktwVGp2VFV2SVlPSUlzbzNRZl9yUHZ6YUdwMnRjWUtKRUtPcUxYUkZxS1FoRnNROEpta2VYeG5RbUk0Q0cxUWdJSzNGTUpoTjFaMlJmZVljNEUwNEFmWC1jbWpISWY?oc=5",
-  "auto": true
- },
- {
-  "id": "totalenergies-inks-pact-to-invest-rs-1-550-cr-more-in-adani-c432f",
-  "date": "2027-01-02",
-  "tag": "M&A",
-  "title": "TotalEnergies inks pact to invest Rs 1,550 cr more in Adani Green Energy JV",
-  "body": "TotalEnergies has agreed to invest Rs 1,550 crore in a 50:50 joint venture with Adani Green Energy, which will contribute 1,250 MWac of operating and under-development assets. TotalEnergies will fund half the equity value of construction-stage projects upon commercial operation. Subject to approvals and due…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms",
-  "auto": true
- },
- {
-  "id": "byd-s-global-sales-growth-hits-six-year-low-as-competition-s-b534a",
-  "date": "2027-01-02",
-  "tag": "Strategy",
-  "title": "BYD's global sales growth hits six-year low as competition squeezes EV giant",
-  "body": "BYD sold 4.6 million vehicles in 2026, its weakest global sales growth in six years. December sales rose 15.1%, but the annual total barely changed and remained below 2025's 7.7% growth. Exports grew 76.5%, down from 150.7% in 2025, as BYD sought overseas growth against…",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Economic Times",
-  "url": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
   "auto": true
  },
  {
@@ -247,45 +771,6 @@
   "auto": true
  },
  {
-  "id": "battery-storage-tariffs-may-shoot-up-amid-war-china-constrai-166a1",
-  "date": "2027-01-02",
-  "tag": "Pricing",
-  "title": "Battery storage tariffs may shoot up amid war, China constraints",
-  "body": "The price rebound exposes projects bid at aggressive tariffs without firm battery-supply arrangements to procurement-price and currency risks.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/energy/bess-costs-tariffs-battery-pack-prices-rise-supply-constraints-11798778813429.html",
-  "auto": true
- },
- {
-  "id": "acc-merges-with-ambuja-cements-in-328-100-share-swap-ratio-c6988",
-  "date": "2027-01-02",
-  "tag": "M&A",
-  "title": "ACC merges with Ambuja Cements in 328:100 share-swap ratio",
-  "body": "The merger scheme became effective on January 1, 2027, bringing ACC under Ambuja Cements as part of the Adani Group’s ‘One Cement Platform’ strategy.",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/companies/acc-merges-with-ambuja-cements-in-328100-share-swap-ratio/article71879615.ece",
-  "auto": true
- },
- {
-  "id": "bse-shares-rise-as-new-fees-kick-in-78e7d",
-  "date": "2027-01-02",
-  "tag": "Pricing",
-  "title": "BSE shares rise as new fees kick in",
-  "body": "About 18.13 lakh shares worth ₹758.22 crore had been traded, at an average price of ₹4,182.87",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-as-new-fees-kick-in/article71879509.ece",
-  "auto": true
- },
- {
   "id": "audi-india-retails-4-136-units-in-2026-eyes-next-phase-of-gr-7164f",
   "date": "2027-01-02",
   "tag": "Market entry",
@@ -322,58 +807,6 @@
   "credit": "",
   "source": "BusinessLine",
   "url": "https://www.thehindubusinessline.com/companies/skoda-auto-india-posts-record-sales-of-77172-units-in-2026-registers-62-growth/article71879449.ece",
-  "auto": true
- },
- {
-  "id": "aviation-turbine-fuel-prices-cut-for-second-straight-month-l-ddfaf",
-  "date": "2027-01-02",
-  "tag": "Pricing",
-  "title": "Aviation turbine fuel prices cut for second straight month; LPG rates unchanged",
-  "body": "Aviation turbine fuel prices cut for second straight month; LPG rates unchanged",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Times of India",
-  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZU5lYTdLa25GdnNKUDh2a2dFRGllMTVpTS1icENUUDZ4X19IS2N5Q1BnaTRZUG9IakZPZUxCVnBFRVVwSXFFMDJCYzBzQkZzX0pLTUVIVm4wd3JWczlqLWpnSHktdnF2ZmlDS1p6dmFldlRINktfQ3RoMjJPN3hCSDZQLWtZdWRmYzlEaE5fSjhJSTJiYlJyXzRwb1VWQndkRWx4dWtVQ1FYQXAxOFdRVk1NYUJJY2pYeFVsVmNJdzQ4Y005ZHNNVE1vOE9PMVhtOE1NLTNaWTBRQ1poTXQ4dTBYcU96UmFzdFZodk9CLTl1c29HV2NpRGtnREJwNTBoZVJ6UVBxd0FlYnJha3FiZXhuUGfSAZoCQVVfeXFMT0V4QVU1azhJd3lLb3RKWEY4TzZTeXcwVFFtM0JLdVNrOEV3OTFUWUg5MDhVaTRaVDZIRkVNLVU1RGkxUzhQMW12NFpWRlM4aFZIa0VKczNPamlucVJXMnVIbXpCdkxoc3ZBN2dPSUxubUduOVRZcnJUOGR3VjZscmx0M0t3ZEFkUjlVbkY4dTcwVnZ2TUJjdjRaOU03YXBPZnJEd0otNk84cVZZWWY1aGdFZFAwUTZZVEtMVWZDWUFYdjFraC1ka2dpQndmeHEzbV9PVjVaU2NSd1k5UktXcUxWZ0JkejhwOXZBTHhSbnd5ZHp2bW1kMXdpTEJZd2VlTjNiUGJ3cUtvLUdDYjhRaUlpMWktZ2FNRHJR?oc=5",
-  "auto": true
- },
- {
-  "id": "jet-fuel-prices-cut-by-rs-19-68-per-litre-second-straight-mo-b4aa0",
-  "date": "2027-01-02",
-  "tag": "Pricing",
-  "title": "Jet fuel prices cut by Rs 19.68 per litre, second straight monthly reduction",
-  "body": "Jet fuel prices cut by Rs 19.68 per litre, second straight monthly reduction",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "The Economic Times",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVUVVZWdMMnRaX0dhNTdkamE2MjhQSy1tQm04aXZwOFgyU3kxc05kY3ZueFZhLW5WMkpPbGVjRWIwVTJFTGxMOHJId1IzMEJ0RlI1UFlVeGxWQ05sY25KRGhlZUZsM09KTldybXE4ZTJ4aW5YUlpLLVdoNmpfNDJmX0lTbGdaaU56aFNkbjhoZWVlTjVIWmktaVNHQzJTRkNLOVI0dUdpQU1BSm9EcTc3V2R5OTBqLVgxdVZfSEhIUU4zV21ROTBjVUdHV293VzRFVUJodWE3WHhYVFUtLWp1SG15czdHaF9H0gHuAUFVX3lxTE9tc2l4cVVVZGlIZXlOa0M3MVdxeVVNMFZoNVpMaWRlSVNYNXdGV08tVktwZXptNE9lWmxrcHpERXpGbmptOG5SQTg0X3phUUp0bFFHamE3QS1nQkVrRDNZaC0wMXVsWVpRRXM2YmtDRmhmSUdlRlhsRkNQd2lRU2R0NldvclJORlVzNjl6Wk1qNlhSckRHckFxaFV4TWoxeTZDcG4xSk9zc2g1bE9mQm1CS0dQSDBuSlo0a1lEanF1VTFXaXZHcTZFcXU3M0NqaTlOTHc5N3pYdXhGdGp6VktDWG01d2U0NlZ4NFVVTVE?oc=5",
-  "auto": true
- },
- {
-  "id": "atf-price-cut-by-19-68-per-litre-no-change-in-lpg-rates-c3b41",
-  "date": "2027-01-02",
-  "tag": "Pricing",
-  "title": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
-  "body": "ATF price cut by ₹19.68 per litre; no change in LPG rates",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "BusinessLine",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFdZam55VnNuSnVOYThqUUFTaXU4UGpaeGNYVlhzU2FtQ2ZQZmpfY3cxVEJJcnNXVG9wYlVNUW5uLS1YdmVIX24yUGotNWdSanBEN2UzZTRrcHpPNmtZcFVPcGdjOUEzWEVfRXNBMzRiczNweUNZODN6Z25SbEgtRE1WZGpFcndQNzgwbURSNFhWRlVfYWVKc0RSb2o2REstWGRCc0RMQTVmSFV4cmdjbHZqSEt6djdicGpB0gHCAUFVX3lxTFBjRDFIV2RnVElqc1pLNGx2dWZJdFZoRXlEOTh5dXYtXzhrTlNXNmNPNWxPYzYwNUNwVVBtUzE4UmVCM2I3RUJXZjNvaHpRVEMxNnBPNnZIMUt5dmVQYnNkSmQydnlZNTRTdl9WUjdHZlpMTWVSNXhPQkxsMG5JV3ItMjBVNEZ6bHNlRG5PYkpTbnQyOElUZTVlemx0aHMtd2tVZGlvTVY0UXJvZVB2R29EM1Iwdlo4WUNQRlNPTWFIbC1R?oc=5",
-  "auto": true
- },
- {
-  "id": "airlines-seek-up-to-35-500-cr-to-stay-aloft-not-add-jets-18968",
-  "date": "2027-01-02",
-  "tag": "Market entry",
-  "title": "Airlines seek up to ₹35,500 cr to stay aloft, not add jets",
-  "body": "Air India, SpiceJet, and Akasa Air combined are lining up over ₹35,950 crore in fresh equity not to fuel expansion, but largely to plug losses, repair balance sheets, and absorb soaring operating costs",
-  "why": "",
-  "image": "",
-  "credit": "",
-  "source": "Mint",
-  "url": "https://www.livemint.com/industry/airlines-seek-up-to-35-500-cr-to-stay-aloft-not-add-jets-11798690762241.html",
   "auto": true
  },
  {
